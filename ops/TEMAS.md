@@ -42,6 +42,10 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 2-dic · Ahorro · 3 suscripciones olvidadas = $372 al año · ink (programado)
 - 3-dic · Crédito · seguro voluntario $12/mes = $432 y 23,9 % → 29,6 % · bone (programado)
 - 4-dic · Banco · remesas $200/mes: agencia $168 vs app $36 al año · split (programado)
+- 5-dic · Compras · garantía extendida 15 %: TV $600 → $90; 5 aparatos $510 · orange (programado)
+- 6-dic · Tarjeta · viaje $1.200 a 12 cuotas = $204 de intereses · ink (programado)
+- 7-dic · Ahorro · $3.000 quietos al 0,5 % con 5 % de inflación: −$129 real; vs plazo fijo 9 %: $255 · bone (programado)
+- 8-dic · Tarjeta · tarjeta del almacén: descuento $40 cuesta $170 (neto −$130) · split (programado, E2-A)
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
-Sin tocar todavía: “mejora tu historial” con tarjetas, compras a meses en Black Friday/Navidad, prima de diciembre, viajes a cuotas, matrícula a cuotas, gota a gota, garantía extendida, leasing vs crédito, arriendo vs compra, CDT vs cuenta, inflación de diciembre, cuota de manejo de cuenta de ahorros.
+Sin tocar todavía: “mejora tu historial” con tarjetas, prima de diciembre (ojo: parecido al bono del 26-nov), matrícula a cuotas, gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, inflación de diciembre, cuota de manejo de cuenta de ahorros, compras en dólares con tarjeta, cesantías/aguinaldo, regalos de Navidad con tarjeta.

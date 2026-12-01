@@ -27,5 +27,6 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - Instagram y YouTube se mantienen mientras no cuesten nada; no se optimizan para ellos.
 
 ## Registro
+- 1-dic: E1 en curso (sin datos a 72 h todavía). Revisión 17–28 nov: mediana TikTok 230, 0 compartidos; retención promedio <3,5 s. E2 arranca el 8-dic (día par = A, afirmación con cifra).
 - 27-nov: E3 cambia de “10–12 s más rápido” a “menos slides con el mismo tiempo por slide”, por la regla de legibilidad.
 - 24-nov: experimentos definidos a partir de la línea base (ver METRICAS.md).

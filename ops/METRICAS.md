@@ -2,6 +2,29 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Revisión · martes 1-dic-2026 (posts del 17 al 28-nov con 72 h o más)
+Script: `produccion/2026-12-01-nube/metricas_1dic.py`. Buffer no reporta guardados de TikTok ni seguidores por post; los seguidores nuevos no se pueden atribuir con este conector.
+
+| Canal | Posts | Media | Mediana | Máx. |
+|---|---|---|---|---|
+| TikTok | 12 | 225 | 230 | 372 |
+| TikTok, solo 22 al 28-nov | 7 | 260 | 275 | 372 |
+| YouTube Short | 12 | 69 | 68 | 112 |
+| Instagram Reel | 12 | 6 | 4 | 19 |
+
+Interacción: TikTok 13 me gusta, **0 compartidos**, 0 comentarios. Instagram 12 reacciones, 0 compartidos, 0 guardados. YouTube 2 me gusta.
+
+Top 5 TikTok: abono a capital, reducir plazo vs cuota (372, gancho “¿Abonas a capital?”) · carro 100 % financiado “bajo el agua” (320) · cena a 36 cuotas (314, “¿Difieres la cena…?”) · bono de $1.000 tarjeta vs ahorro (284, “Te llegó un bono”) · gasto hormiga $5/día (275, “¿$5 al día importan?”).
+
+Lectura:
+- La mediana de TikTok subió de 179 (14–22 nov) a 230, y a 275 en la última semana. Sigue sin haber compartidos: ningún video pasó la prueba inicial.
+- Retención muy baja: la gente mira entre 0,8 y 3,2 s en promedio. El primer video de 31,7 s (28-nov, carro nuevo vs usado) tuvo menos vistas (108) pero la mejor retención (5,0 s). Con n=1 no se concluye nada.
+- Instagram vía API sigue en ~4 vistas; YouTube estable (~70).
+
+**Cifra clave:** mediana TikTok 230 vistas (línea base 179), 0 compartidos.
+
+**Experimento:** E1 (situaciones concretas) empezó hoy; todavía no hay posts de E1 con 72 h. Decisión: E1 sigue sin cambios hasta el 7-dic y E2 (gancho) arranca el 8-dic como está en el calendario. Primera lectura de E1 el martes 8-dic; lectura completa el 15-dic.
+
 ## Línea base · 24-nov-2026 (26-oct a 22-nov, 95 posts)
 | Canal y formato | Posts | Media de vistas | Mediana | Máx. |
 |---|---|---|---|---|
