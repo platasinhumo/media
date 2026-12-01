@@ -32,6 +32,15 @@ IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94
 
 Nunca escribas contraseñas, crees cuentas ni resuelvas captchas. No borres publicaciones ya publicadas. Puedes editar o borrar publicaciones **programadas por ti** si están mal (no se publicaron, es reversible).
 
+## Mejora continua (regla del dueño, 1-dic-2026)
+El objetivo es crecer hasta que el medio se monetice. Cada sesión deja el sistema un poco mejor que como lo encontró; no basta con publicar.
+- **Cada martes**, con los datos (METRICAS.md): decide **un** cambio para la semana siguiente según EXPERIMENTOS.md. El ganador de cada experimento pasa a regla vigente; lo que pierde se retira y se anota por qué.
+- **Métrica que manda:** compartidos + guardados por cada 1.000 vistas, y el % del video que se ve (averageTimeWatched ÷ duración). Las vistas solas no deciden nada.
+- **Si dos semanas seguidas no mejora la métrica que manda**, el siguiente cambio debe ser más grande (formato, estructura o ángulo), no un ajuste pequeño.
+- **Cuando se acabe el calendario de experimentos**, propón y agenda los siguientes 4 en EXPERIMENTOS.md a partir de lo aprendido. Nunca te quedes sin experimento en curso.
+- **Lo que no se puede hacer automático y sin costo** (por ejemplo, música en tendencia) no se propone; ver DECISIONES.md.
+- Cada martes, el mensaje final incluye: cifra clave, qué se aprendió, qué cambia y qué se espera ver.
+
 ## Producción
 **Desde el 9-dic-2026 se usa el kit v4** (`kit/psh_v4.py`); v3 (`psh_render.py` + `make_video_v3.py`) queda solo como referencia. Motivo en DECISIONES.md (1-dic).
 - Un video por día (TikTok, Reel y Short usan el mismo mp4). Proceso: spec JSON del día → `python3 kit/psh_v4.py kit/Archivo.ttf spec.json OUT/AAAA-MM-DD.mp4 SEED`. La fuente está en el repo. Specs de ejemplo listos y probados: `kit/ejemplos_v4/` (recibo y quiz). Trabaja en una carpeta fuera del repo (por ejemplo /tmp/psh) y copia al repo solo lo que se guarda.
