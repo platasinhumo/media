@@ -49,3 +49,7 @@ Fondo TikTok: deuda $5.000 con $150/mes (87) · inicial 10 vs 30 % (92) · avanc
 Hipótesis (n pequeño, varianza alta; no es conclusión): funcionan mejor las **situaciones concretas en el momento de decidir** (“te llegó”, “vas a diferir”, “tu carro”) que las comparaciones abstractas de porcentajes o de inversión a 20 años.
 
 Nota 27-nov: desde el 28-nov los videos duran 31,7 s (antes 17 s). Al comparar con la línea base, tenlo en cuenta: cambió el ritmo, no solo el tema.
+
+## Nota · 1-dic-2026 (chat): señal temprana sobre los videos de 31,7 s
+Datos de Buffer a las 2 p. m. del 1-dic. TikTok: 28-nov 108 vistas (5,0 s vistos en promedio), 29-nov 138 (1,8 s), 30-nov 139 (2,1 s), contra una mediana de ~275 del 22 al 27-nov (videos de 17 s, ~2,9 s vistos). Solo el del 28-nov tiene 72 h: **no es conclusión**. Hipótesis: la gente sigue mirando ~2 s, pero sobre 31,7 s eso es ~6 % del video contra ~17 % antes, y TikTok reparte según el porcentaje visto. Por eso v4 baja a ~21 s sin acelerar la lectura (menos texto, no más rápido).
+Lo que mejor ha funcionado en TikTok desde el 30-oct: preaprobado (396), abono a capital (372), carrusel del avance en efectivo (360, el mejor promedio visto de octubre-noviembre: 3,9 s), “tu carro cuesta $635” (339), carro “bajo el agua” (320), cena a 36 cuotas (314). Todos son un momento de decisión con un objeto concreto, y la mitad abren con pregunta en segunda persona. Los peores (87–94): inversión o comparaciones abstractas (aumento invertido, $150 vs $200 al mes, inicial 10 vs 30 %).

@@ -1,6 +1,6 @@
 # Plata Sin Humo · Manual de operación (nube)
 
-Versión 2 · 27-nov-2026. Este archivo manda sobre cualquier instrucción anterior. Cambio frente a la versión 1: todo vive en un solo repo público, `platasinhumo/media`, que la tarea programada trae conectado y clonado desde el inicio. Ya no se usa `add_repo` ni el repo privado `platasinhumo/operacion` (quedó archivado).
+Versión 2.1 · 1-dic-2026 (kit v4: formatos con movimiento). Versión 2 · 27-nov-2026. Este archivo manda sobre cualquier instrucción anterior. Cambio frente a la versión 1: todo vive en un solo repo público, `platasinhumo/media`, que la tarea programada trae conectado y clonado desde el inicio. Ya no se usa `add_repo` ni el repo privado `platasinhumo/operacion` (quedó archivado).
 
 ## Objetivo y forma de trabajo
 Plata Sin Humo es un medio independiente de finanzas personales en español (LatAm + hispanos de EE. UU.). Muestra cuánto le cobran de más a la gente y cómo dejar de pagarlo, con números reales y sin gurús. Meta: crecer y monetizar con **cero tiempo operativo del dueño**. Claude produce, publica, mide y ajusta, **100 % en la nube**.
@@ -33,14 +33,21 @@ IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94
 Nunca escribas contraseñas, crees cuentas ni resuelvas captchas. No borres publicaciones ya publicadas. Puedes editar o borrar publicaciones **programadas por ti** si están mal (no se publicaron, es reversible).
 
 ## Producción
-- Un video por día (TikTok, Reel y Short usan el mismo mp4). Proceso: spec JSON del día → `python3 kit/psh_render.py kit/Archivo.ttf OUT spec.json` → `python3 kit/make_video_v3.py OUT DIA OUT/AAAA-MM-DD.mp4 kit/Archivo.ttf "GANCHO" SEED`. La fuente está en el repo (`kit/Archivo.ttf`). Formato de spec: `kit/ejemplo_spec.json`. Trabaja en una carpeta fuera del repo (por ejemplo /tmp/psh) y copia al repo solo lo que se guarda.
-- Estructura fija de 8 slides: portada, frase, 3–5 datos, comparación, cifra grande, pasos, supuestos, llamado a compartir. Identidad: naranja #FF5B1F, negro #121212, hueso #F2EEE6; Archivo 600–900.
+**Desde el 9-dic-2026 se usa el kit v4** (`kit/psh_v4.py`); v3 (`psh_render.py` + `make_video_v3.py`) queda solo como referencia. Motivo en DECISIONES.md (1-dic).
+- Un video por día (TikTok, Reel y Short usan el mismo mp4). Proceso: spec JSON del día → `python3 kit/psh_v4.py kit/Archivo.ttf spec.json OUT/AAAA-MM-DD.mp4 SEED`. La fuente está en el repo. Specs de ejemplo listos y probados: `kit/ejemplos_v4/` (recibo y quiz). Trabaja en una carpeta fuera del repo (por ejemplo /tmp/psh) y copia al repo solo lo que se guarda.
+- **Formatos (rotan día a día, nunca el mismo dos días seguidos):**
+  - `recibo`: un recibo de papel que se imprime línea por línea con el costo escondido y un TOTAL que corre; sello naranja con la consecuencia. Escenas: recibo → compara → pasos → cta.
+  - `quiz`: pregunta con dos opciones A/B que entran desde los lados y “Comenta A o B antes de ver la respuesta”; luego la respuesta con cifras que corren. Escenas: quiz → revela → pasos → cta. Es el formato que pide comentarios.
+  - Si se agrega un formato nuevo, va como función `esc_*` en `psh_v4.py` y con un ejemplo en `kit/ejemplos_v4/`.
+- **Fondos (rotan): verde #0F3D2E → crema #F2EEE6 → ink #121212.** El naranja #FF5B1F es acento (cifras, sello, opción, barra), no fondo. Así el feed deja de ser un bloque naranja. Archivo 600–900.
+- **Movimiento desde el frame 0** (regla dura): algo tiene que estar entrando o corriendo en el primer segundo (el recibo sube, las opciones entran, las cifras cuentan). Nada de cuadros quietos al inicio.
+- Duración: 4 escenas, ~20–23 s en total.
 - **Toda cifra se calcula con código** (guarda el script de cálculo junto al spec) y se explica en la slide de supuestos. Moneda genérica “$”. Nada inventado. Aviso: “Contenido educativo, no es asesoría financiera personalizada.”
-- Portadas rotan orange → ink → bone → split; nunca dos días seguidos del mismo color (la siguiente está en ESTADO.md).
-- Revisa con la vista: la hoja de contacto (`sheet-DD.jpg`) y un fotograma de cada slide del video. Si un texto se corta, se sale o se monta sobre una cifra, corrige y vuelve a renderizar.
-- **Legibilidad (regla dura, 27-nov):** cada slide debe poder leerse con calma. Tiempos en `kit/make_video_v3.py` (DUR, 31,7 s en total); no los acortes. Máximo ~18 palabras por slide (sin contar la de supuestos); si un texto no cabe, divide la idea o recórtala, nunca aceleres el video. Antes de programar, revisa: palabras de la slide ÷ segundos en pantalla ≤ 4.
+- El siguiente formato y fondo están en ESTADO.md.
+- Revisa con la vista: saca con ffmpeg un fotograma a los 0,1 s y otro al final de cada escena, y míralos. Si un texto se corta, se sale, se monta sobre una cifra o queda en el tercio de abajo (la zona que tapa la interfaz de TikTok), corrige y vuelve a renderizar.
+- **Legibilidad (regla dura, 27-nov):** cada escena debe poder leerse con calma. En el spec, `dur` de cada escena ≥ palabras de la escena ÷ 4 (sin contar los supuestos de la escena cta). Si no cabe, recorta el texto; nunca bajes `dur` por debajo de esa regla.
 - Gancho (`hook`): máximo ~30 caracteres, visible desde el frame 0. Reglas de gancho y temas en EXPERIMENTOS.md.
-- Guarda en `produccion/AAAA-MM-DD/`: spec.json, calculo.py, copys.md. No guardes PNG en el repo.
+- Guarda en `produccion/AAAA-MM-DD/` (o una carpeta por sesión): spec.json, calculo.py, copys.md. No guardes PNG en el repo.
 
 ## Alojamiento (carpeta v/)
 - Ruta: `v/AAAA-MM-DD.mp4` (fecha de publicación). Videos de ~2,5 MB (CRF 26).
@@ -54,7 +61,7 @@ Comunes: `mode customScheduled`, `dueAt "AAAA-MM-DDT12:00:00-05:00"`, `schedulin
 - Instagram: `metadata.instagram {type:"reel", shouldShareToFeed:true, isAiGenerated:false}`, `assets[0].video.metadata.thumbnailOffset 1000`. Texto: 2–4 frases + llamado a compartir con alguien concreto + pregunta + aviso + 5 hashtags.
 - YouTube: `metadata.youtube {type:"short", title (≤90), categoryId:"27", privacy:"public", madeForKids:false}`. Texto: resumen con cifras + supuestos + aviso + hashtags.
 - Los gráficos hechos con código no se marcan como IA.
-- Después de crear, confirma que cada post quedó `scheduled` y que Buffer leyó la duración del video (assets[0].video.durationMs ≈ 31700).
+- Después de crear, confirma que cada post quedó `scheduled` y que Buffer leyó la duración del video (assets[0].video.durationMs coincide con la suma de `dur` del spec, ~20.000–23.000 con v4).
 
 ## Hashtags base
 #finanzaspersonales #educacionfinanciera #platasinhumo + 2 del tema (#tarjetadecredito, #deudas, #credito, #ahorro, #bancos, #prestamos, #inversion…).

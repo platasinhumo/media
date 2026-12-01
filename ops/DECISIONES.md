@@ -1,5 +1,10 @@
 # Decisiones · Plata Sin Humo
 
+## 1-dic-2026 · Kit v4: movimiento, formatos y colores nuevos
+Pedido del dueño: el feed se ve todo naranja y blanco; variar y probar otro tipo de contenido. Datos: la gente mira 1–3 s y se va; el primer cuadro de v3 era un slide quieto; los videos de 31,7 s muestran una caída temprana de vistas (ver la nota del 1-dic en METRICAS.md).
+Elegido: `kit/psh_v4.py`, con dos formatos que se ven distintos en el feed (recibo de papel que se imprime y quiz A/B que pide comentar), movimiento desde el frame 0, fondos verde/crema/ink con el naranja como acento, ~21 s en 4 escenas con la misma regla de lectura (≤4 palabras por segundo). Arranca el 9-dic; se mide como E2 (EXPERIMENTOS.md). Sin costo y sin tiempo del dueño.
+Descartadas por ahora: voz sintética (sumar audio narrado cambia dos variables a la vez; queda para después de E2) y caras o avatares (más riesgo de que se vea falso; se revisa en el punto de decisión del 5-ene).
+
 ## 27-nov-2026 · Un solo repo público, conectado a la tarea
 Problema: la primera sesión en la nube (27-nov) no produjo nada. La tarea programada no traía repos conectados y debía agregarlos con `add_repo` en plena ejecución; eso no está permitido en una ejecución programada. El repo público de videos se pudo clonar; el privado de operación no.
 

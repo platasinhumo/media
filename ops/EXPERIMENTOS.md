@@ -9,14 +9,15 @@ Regla: una variable a la vez, una semana por experimento, decisión con datos de
 4. Cierre del texto con una pregunta que se responda en una palabra o un número (“¿A cuántas cuotas lo sacaste tú?”). Así cuestan poco los comentarios.
 5. La slide de CTA pide **compartir con alguien concreto** (“mándaselo a quien…”), no solo guardar.
 6. Dos de cada siete días, temas fuera de deuda: lo que el banco no te dice, comparaciones brutales, errores por edad. Inversión a largo plazo solo si es una situación concreta (“te llegó la prima”).
-7. **Legibilidad (27-nov):** videos de 31,7 s con ≤18 palabras por slide (ver OPERACION.md). Ningún experimento acelera la lectura.
+7. **Legibilidad (27-nov):** cada escena se lee con calma (≤4 palabras por segundo, ver OPERACION.md). Ningún experimento acelera la lectura.
+8. **Movimiento y variedad (1-dic):** desde el 9-dic, kit v4: algo se mueve desde el frame 0, formatos recibo/quiz alternados y fondos verde/crema/ink (el naranja es acento). ~20–23 s.
 
 ## Calendario de experimentos
 | Semana | Variable | A | B | Cómo se lee |
 |---|---|---|---|---|
 | E1 · 1 a 7-dic | Tema (aplica la regla 1) | Línea base 14–22 nov: TikTok media 216, 0 compartidos | Solo situaciones concretas, sin repetir | ¿Sube la mediana de TikTok y aparecen compartidos? |
-| E2 · 8 a 14-dic | Gancho | Afirmación con cifra (“Tu carro cuesta $635”) | Pregunta directa (“¿Te llegó un preaprobado?”) | Días pares A, impares B; mediana de vistas a 72 h |
-| E3 · 15 a 21-dic | Largo del video | 8 slides, 31,7 s (actual) | 5 slides (portada, cifra, comparación, pasos, CTA), mismos segundos por slide (~20 s) | Vistas, % de reproducción completa y compartidos |
+| E2 · 9 a 15-dic (cambiado el 1-dic) | Formato y movimiento | v3: 8 slides quietas, 31,7 s (posts 28-nov a 8-dic) | v4: recibo y quiz con movimiento desde el frame 0, ~21 s | Mediana de vistas TikTok, segundos vistos en promedio (averageTimeWatched) y % visto (= promedio ÷ duración); comentarios en los quiz |
+| E3 · 16 a 22-dic | Gancho (dentro de v4) | Afirmación con cifra (“Pagas esta Navidad hasta 2027”) | Pregunta directa (“¿Cuál pagas tú?”) | Días pares A, impares B; mediana de vistas a 72 h |
 | E4 · 22 a 28-dic | Formato de serie | Post suelto | Serie numerada (“Trampas del banco #1, #2…”) con cierre “sigue para la #N” | Seguidores nuevos |
 
 Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts con más compartidos+guardados (o vistas, si no hay) reciben variantes con otro ángulo y otra portada.
@@ -27,6 +28,7 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - Instagram y YouTube se mantienen mientras no cuesten nada; no se optimizan para ellos.
 
 ## Registro
+- 1-dic (chat, con el dueño): E2 pasa a ser formato v4 vs v3. Motivo: la gente mira 1–3 s (se va en el primer cuadro, que era quieto) y el feed se veía todo naranja. La prueba de gancho pasa a E3 y la de “largo del video” sale (v4 ya es más corto con el mismo tiempo de lectura por escena). El 8-dic ya estaba programado con v3 y gancho A: cuenta como v3.
 - 1-dic: E1 en curso (sin datos a 72 h todavía). Revisión 17–28 nov: mediana TikTok 230, 0 compartidos; retención promedio <3,5 s. E2 arranca el 8-dic (día par = A, afirmación con cifra).
 - 27-nov: E3 cambia de “10–12 s más rápido” a “menos slides con el mismo tiempo por slide”, por la regla de legibilidad.
 - 24-nov: experimentos definidos a partir de la línea base (ver METRICAS.md).
