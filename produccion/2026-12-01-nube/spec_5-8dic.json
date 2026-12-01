@@ -1,0 +1,363 @@
+[
+{
+"day": 5,
+"fecha": "2026-12-05",
+"hook": "¿Te venden garantía extendida?",
+"slides": [
+{
+"type": "cover",
+"variant": "orange",
+"tag": "En la caja",
+"pre": "Televisor de $600. Garantía:",
+"big": "$90",
+"post": "15 % del precio."
+},
+{
+"type": "statement",
+"bg": "ink",
+"a": "Te la ofrecen justo al pagar.",
+"b": "Con prisa, se dice que sí sin hacer cuentas."
+},
+{
+"type": "rows",
+"title": "Televisor de $600:",
+"rows": [
+[
+"Garantía extendida",
+"$90",
+true
+],
+[
+"Porcentaje del precio",
+"15 %",
+false
+],
+[
+"Por mes, en 2 años",
+"$3,75",
+false
+]
+],
+"vsize": 96
+},
+{
+"type": "cards",
+"title": "Si siempre la compras:",
+"cards": [
+[
+"5 aparatos",
+"$510",
+"",
+true
+],
+[
+"En un sobre",
+"$510",
+"tuyos",
+false
+]
+],
+"legend": "TV, celular, nevera, portátil y lavadora"
+},
+{
+"type": "bigstat",
+"bg": "ink",
+"pre": "Por 5 compras pagarías",
+"big": "$510",
+"post": "solo en garantías extra."
+},
+{
+"type": "steps",
+"title": "Antes de pagar:",
+"steps": [
+"Pregunta qué cubre la de fábrica.",
+"Mira si tu tarjeta la extiende.",
+"Si no, guárdalo."
+],
+"tsize": 46
+},
+{
+"type": "assumptions",
+"text": "Garantía extendida al 15 % del precio. Televisor $600 → $90. Cinco compras (TV $600, celular $400, nevera $900, portátil $800, lavadora $700 = $3.400) → $510.\n\nPrecios ilustrativos; la cobertura y el costo cambian por tienda."
+},
+{
+"type": "cta",
+"bg": "orange",
+"a": "Mándaselo a quien va a estrenar televisor.",
+"b": "¿Te la vendieron? Responde sí o no."
+}
+]
+},
+{
+"day": 6,
+"fecha": "2026-12-06",
+"hook": "Pagas el viaje hasta noviembre",
+"slides": [
+{
+"type": "cover",
+"variant": "ink",
+"tag": "Viaje a cuotas",
+"pre": "Viaje de $1.200 a 12 cuotas.",
+"big": "$204",
+"post": "de intereses."
+},
+{
+"type": "statement",
+"bg": "ink",
+"a": "El viaje dura una semana.",
+"b": "La cuota te sigue hasta noviembre."
+},
+{
+"type": "rows",
+"title": "Viaje de $1.200 a 12 cuotas:",
+"rows": [
+[
+"Cuota mensual",
+"$117",
+false
+],
+[
+"Total pagado",
+"$1.404",
+false
+],
+[
+"Intereses",
+"$204",
+true
+]
+],
+"vsize": 100
+},
+{
+"type": "cards",
+"title": "El mismo viaje:",
+"cards": [
+[
+"A 12 cuotas",
+"$1.404",
+"",
+true
+],
+[
+"Ahorrando $100 al mes antes",
+"$1.200",
+"",
+false
+]
+],
+"legend": "Tasa ilustrativa 2,5 % mensual"
+},
+{
+"type": "bigstat",
+"bg": "ink",
+"pre": "Pagar después te cuesta",
+"big": "$204",
+"post": "más por el mismo viaje."
+},
+{
+"type": "steps",
+"title": "Si ya viajas:",
+"steps": [
+"Difiere a menos cuotas.",
+"Paga en efectivo lo que puedas.",
+"Ahorra desde enero el próximo."
+],
+"tsize": 46
+},
+{
+"type": "assumptions",
+"text": "Viaje de $1.200 con tarjeta al 2,5 % mensual a 12 cuotas: cuota de $116,98, total $1.404, intereses $204.\n\nAhorrando $100 al mes durante 12 meses antes del viaje: $1.200, sin intereses. Tasa ilustrativa."
+},
+{
+"type": "cta",
+"bg": "orange",
+"a": "Mándaselo a quien planea el viaje.",
+"b": "¿A cuántas cuotas viajas? Responde con un número."
+}
+]
+},
+{
+"day": 7,
+"fecha": "2026-12-07",
+"hook": "Tu plata quieta pierde $129",
+"slides": [
+{
+"type": "cover",
+"variant": "bone",
+"tag": "Plata quieta",
+"pre": "$3.000 un año ahorrados.",
+"lead": "Pierdes",
+"big": "$129",
+"post": "de poder de compra."
+},
+{
+"type": "statement",
+"bg": "ink",
+"a": "El saldo no baja.",
+"b": "Pero con él compras menos cada mes."
+},
+{
+"type": "rows",
+"title": "$3.000 en un año:",
+"rows": [
+[
+"Cuenta 0,5 %",
+"+$15",
+false
+],
+[
+"Plazo fijo 9 %",
+"+$270",
+true
+],
+[
+"Inflación 5 %",
+"−$150",
+false
+]
+],
+"vsize": 92
+},
+{
+"type": "cards",
+"title": "Lo que puedes comprar después:",
+"cards": [
+[
+"Cuenta de ahorros",
+"$2.871",
+"",
+true
+],
+[
+"Plazo fijo",
+"$3.114",
+"",
+false
+]
+],
+"legend": "En plata de hoy"
+},
+{
+"type": "bigstat",
+"bg": "ink",
+"pre": "Diferencia en un año:",
+"big": "$255",
+"post": "por mover la plata que no usas."
+},
+{
+"type": "steps",
+"title": "Antes de moverla:",
+"steps": [
+"Deja tu fondo de emergencias.",
+"Compara lo que no usarás.",
+"Revisa tasa, plazo y protección."
+],
+"tsize": 44
+},
+{
+"type": "assumptions",
+"text": "$3.000 un año. Cuenta al 0,5 % efectivo anual: $3.015. Depósito a plazo fijo al 9 %: $3.270. Inflación 5 %: valen $2.871 y $3.114 en plata de hoy.\n\nTasas ilustrativas; cambian por país y entidad."
+},
+{
+"type": "cta",
+"bg": "orange",
+"a": "Mándaselo a quien tiene ahorros quietos.",
+"b": "¿Cuánto te paga tu cuenta? Responde un número."
+}
+]
+},
+{
+"day": 8,
+"fecha": "2026-12-08",
+"hook": "Tu descuento de $40 cuesta $170",
+"slides": [
+{
+"type": "cover",
+"variant": "split",
+"pre": "Tarjeta del almacén: 10 % menos.",
+"big": "$170",
+"post": "cuesta el descuento de $40."
+},
+{
+"type": "statement",
+"bg": "ink",
+"a": "El descuento es por un día.",
+"b": "La tarjeta, sus cobros y su tasa se quedan."
+},
+{
+"type": "rows",
+"title": "Compra de $400 a 12 cuotas:",
+"rows": [
+[
+"Descuento",
+"−$40",
+false
+],
+[
+"Intereses",
+"$74",
+false
+],
+[
+"Manejo, 1 año",
+"$96",
+false
+],
+[
+"Costo",
+"$170",
+true
+]
+],
+"vsize": 88
+},
+{
+"type": "cards",
+"title": "Lo que pasa con tu plata:",
+"cards": [
+[
+"Te ahorras",
+"$40",
+"",
+false
+],
+[
+"Te cuesta",
+"$170",
+"",
+true
+]
+],
+"legend": "Primer año"
+},
+{
+"type": "bigstat",
+"bg": "ink",
+"pre": "Terminas pagando",
+"big": "$130",
+"post": "más que sin descuento."
+},
+{
+"type": "steps",
+"title": "En la caja:",
+"steps": [
+"Pregunta tasa y manejo.",
+"Si la abres, paga a una cuota.",
+"Si no la usas, ciérrala."
+],
+"tsize": 46
+},
+{
+"type": "assumptions",
+"text": "Compra de $400 con 10 % de descuento: $360 a 12 cuotas al 3 % mensual (42,6 % anual) = cuota de $36,17 e intereses de $74. Cuota de manejo de $8 al mes: $96. Costo $170 − $40 = $130.\n\nCifras ilustrativas."
+},
+{
+"type": "cta",
+"bg": "orange",
+"a": "Mándaselo a quien sale de compras navideñas.",
+"b": "¿Te la ofrecieron? Responde sí o no."
+}
+]
+}
+]
