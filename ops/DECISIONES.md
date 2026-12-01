@@ -1,5 +1,8 @@
 # Decisiones · Plata Sin Humo
 
+## 1-dic-2026 · Música en tendencia: no, por ahora
+El dueño pidió música en tendencia sin voz. Verificado: Buffer no puede poner sonidos en tendencia de TikTok al publicar solo (solo por notificación, terminando a mano en la app), y el conector de Buffer que usa la nube no tiene campo de audio para Instagram. Meter una canción con derechos dentro del mp4 arriesga que la silencien y no cuenta como sonido en tendencia. Las APIs de terceros con la biblioteca comercial de TikTok son de pago y probablemente no se alcanzan desde la nube (no verificado). Decisión del dueño: **seguir 100 % automático con la música generada del kit**. No volver a proponerlo salvo que aparezca una forma automática y sin costo.
+
 ## 1-dic-2026 · Kit v4: movimiento, formatos y colores nuevos
 Pedido del dueño: el feed se ve todo naranja y blanco; variar y probar otro tipo de contenido. Datos: la gente mira 1–3 s y se va; el primer cuadro de v3 era un slide quieto; los videos de 31,7 s muestran una caída temprana de vistas (ver la nota del 1-dic en METRICAS.md).
 Elegido: `kit/psh_v4.py`, con dos formatos que se ven distintos en el feed (recibo de papel que se imprime y quiz A/B que pide comentar), movimiento desde el frame 0, fondos verde/crema/ink con el naranja como acento, ~21 s en 4 escenas con la misma regla de lectura (≤4 palabras por segundo). Arranca el 9-dic; se mide como E2 (EXPERIMENTOS.md). Sin costo y sin tiempo del dueño.
