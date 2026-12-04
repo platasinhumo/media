@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Tu domicilio de $20 cuesta $27",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 6.0,
+   "titulo_recibo": "DOMICILIO",
+   "lineas": [
+    [
+     "Comida",
+     "$20"
+    ],
+    [
+     "Recargo del menú",
+     "$3"
+    ],
+    [
+     "Envío + servicio",
+     "$4"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    27
+   ],
+   "sello": "35 % MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Al año, pidiendo 2 veces por semana:",
+   "filas": [
+    [
+     "En el local",
+     "$2.080",
+     false
+    ],
+    [
+     "En la app",
+     "$2.808",
+     true
+    ]
+   ],
+   "nota": "$728 más al año."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pedir:",
+   "pasos": [
+    "Compara el menú de la app y el del local.",
+    "Pide directo si el local tiene domicilio.",
+    "Si puedes, recoge tú."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien pide domicilio a diario.",
+   "b": "¿Cuántos domicilios pides a la semana?",
+   "supuestos": "Comida de $20 en el local. En la app: menú 15 % más caro ($3), envío $2 y tarifa de servicio $2 = $27 (35 % más). 2 pedidos por semana, 104 al año: $2.080 vs $2.808. Sin propina. Precios y tarifas ilustrativos; cambian por app, ciudad y restaurante."
+  }
+ ]
+}

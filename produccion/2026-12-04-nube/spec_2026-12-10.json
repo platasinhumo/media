@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "¿Cuál pagas tú?",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Matrícula de $2.000 a 24 meses. ¿Cuál cobra menos?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Crédito educativo",
+     "detalle": "1,2 % mensual"
+    },
+    {
+     "letra": "B",
+     "titulo": "Tarjeta de crédito",
+     "detalle": "2,5 % mensual"
+    }
+   ],
+   "pide": "Comenta A o B antes de seguir."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Intereses en 24 meses:",
+   "filas": [
+    [
+     "A · Crédito educativo",
+     313.7,
+     true
+    ],
+    [
+     "B · Tarjeta de crédito",
+     683.82,
+     false
+    ]
+   ],
+   "nota": "Con tarjeta pagas $370 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pagar la matrícula:",
+   "pasos": [
+    "Pregunta por financiación sin interés.",
+    "Compara la tasa, no la cuota.",
+    "Elige el plazo más corto que aguantes."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien paga matrícula en enero.",
+   "b": "¿Tú cuál escogiste: A o B?",
+   "supuestos": "Matrícula de $2.000 a 24 cuotas fijas. A: 1,2 % mensual, cuota $96,40, intereses $313,70. B: 2,5 % mensual, cuota $111,83, intereses $683,82. Sin seguros ni comisiones. Tasas varían por entidad y país."
+  }
+ ]
+}

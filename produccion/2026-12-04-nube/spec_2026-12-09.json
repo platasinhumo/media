@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "Pagas esta Navidad hasta 2027",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 6.0,
+   "titulo_recibo": "REGALOS DE NAVIDAD",
+   "lineas": [
+    [
+     "Regalos",
+     "$800"
+    ],
+    [
+     "Tarjeta a 12 cuotas",
+     "2,5 %/mes"
+    ],
+    [
+     "Intereses",
+     "$136"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    936
+   ],
+   "sello": "ÚLTIMA CUOTA: DIC 2027"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Los mismos $800 en regalos:",
+   "filas": [
+    [
+     "En 1 cuota",
+     "$800",
+     false
+    ],
+    [
+     "A 12 cuotas",
+     "$936",
+     true
+    ]
+   ],
+   "nota": "La última cuota llega la próxima Navidad."
+  },
+  {
+   "type": "pasos",
+   "dur": 5.5,
+   "titulo": "Antes de pasar la tarjeta:",
+   "pasos": [
+    "Fija un tope.",
+    "Con tarjeta, paga a 1 cuota.",
+    "¿Ya diferiste? Abona en enero."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien ya está comprando regalos.",
+   "b": "¿A cuántas cuotas difieres la Navidad?",
+   "supuestos": "Compra de $800 con tarjeta al 2,5 % mensual, 12 cuotas fijas de $77,99: pagas $935,88, $135,88 de intereses. 1 cuota sin intereses si pagas a tiempo. Primera cuota en enero; la 12.ª, en diciembre de 2027. Tasas varían por banco y país."
+  }
+ ]
+}
