@@ -5,8 +5,8 @@
  "escenas": [
   {
    "type": "quiz",
-   "dur": 6.5,
-   "pregunta": "Matrícula de $2.000 a 24 meses. ¿Cuál te cobra menos?",
+   "dur": 7.0,
+   "pregunta": "Matrícula de $2.000 a 24 meses. ¿Cuál cobra menos?",
    "opciones": [
     {
      "letra": "A",
@@ -19,7 +19,7 @@
      "detalle": "2,5 % mensual"
     }
    ],
-   "pide": "Comenta A o B antes de ver la respuesta"
+   "pide": "Comenta A o B antes de seguir."
   },
   {
    "type": "revela",
@@ -37,15 +37,15 @@
      false
     ]
    ],
-   "nota": "Con la tarjeta pagas $370 más por lo mismo."
+   "nota": "Con tarjeta pagas $370 más."
   },
   {
    "type": "pasos",
    "dur": 6.0,
    "titulo": "Antes de pagar la matrícula:",
    "pasos": [
-    "Pregunta si la universidad financia sin interés.",
-    "Compara la tasa mensual, no la cuota.",
+    "Pregunta por financiación sin interés.",
+    "Compara la tasa, no la cuota.",
     "Elige el plazo más corto que aguantes."
    ]
   },

@@ -54,15 +54,15 @@ El objetivo es crecer hasta que el medio se monetice. Cada sesión deja el siste
 - **Toda cifra se calcula con código** (guarda el script de cálculo junto al spec) y se explica en la slide de supuestos. Moneda genérica “$”. Nada inventado. Aviso: “Contenido educativo, no es asesoría financiera personalizada.”
 - El siguiente formato y fondo están en ESTADO.md.
 - Revisa con la vista: saca con ffmpeg un fotograma a los 0,1 s y otro al final de cada escena, y míralos. Si un texto se corta, se sale, se monta sobre una cifra o queda en el tercio de abajo (la zona que tapa la interfaz de TikTok), corrige y vuelve a renderizar.
-- **Legibilidad (regla dura, 27-nov):** cada escena debe poder leerse con calma. En el spec, `dur` de cada escena ≥ palabras de la escena ÷ 4 (sin contar los supuestos de la escena cta). Si no cabe, recorta el texto; nunca bajes `dur` por debajo de esa regla.
+- **Legibilidad (regla dura, 27-nov):** cada escena debe poder leerse con calma. En el spec, `dur` de cada escena ≥ palabras de la escena ÷ 4 (sin contar los supuestos de la escena cta). Si no cabe, recorta el texto; nunca bajes `dur` por debajo de esa regla. Compruébalo con `python3 kit/legibilidad.py spec.json` (cuenta todo el texto visible, gancho incluido en recibo y quiz; debe decir OK en cada escena).
 - Gancho (`hook`): máximo ~30 caracteres, visible desde el frame 0. Reglas de gancho y temas en EXPERIMENTOS.md.
 - Guarda en `produccion/AAAA-MM-DD/` (o una carpeta por sesión): spec.json, calculo.py, copys.md. No guardes PNG en el repo.
 
 ## Alojamiento (carpeta v/)
-- Ruta: `v/AAAA-MM-DD.mp4` (fecha de publicación). Videos de ~2,5 MB (CRF 26).
+- Ruta: `v/AAAA-MM-DD.mp4` (fecha de publicación). Videos v4 de ~0,8 MB (CRF 26).
 - Para que el repo no crezca de más, en cada sesión borra con `git rm` los mp4 de `v/` cuya fecha sea anterior a hoy − 3 días (ya los copió cada red). Commit normal: **no** reescribas la historia ni uses `push -f`. Nunca borres un video de una fecha que todavía no se publicó.
 - Haz `git push origin main`. Si el push a `main` es rechazado, sube la rama `claude/videos-AAAA-MM-DD`, **no programes nada** (las URL no existirían en main) y avisa en el mensaje final con el error exacto.
-- Espera ~1 minuto después del push y verifica cada URL con `curl -sI` (200 y tamaño > 1 MB).
+- Espera ~1 minuto después del push y verifica cada URL con `curl -sI` (200 y `content-length` igual al tamaño del mp4 local; los v4 pesan ~0,8 MB).
 
 ## Publicación (Buffer, `create_post`)
 Comunes: `mode customScheduled`, `dueAt "AAAA-MM-DDT12:00:00-05:00"`, `schedulingType automatic`, `assets [{video:{url}}]`.

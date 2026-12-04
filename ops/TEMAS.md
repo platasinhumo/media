@@ -47,9 +47,10 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 7-dic · Ahorro · $3.000 quietos al 0,5 % con 5 % de inflación: −$129 real; vs plazo fijo 9 %: $255 · bone (programado)
 - 8-dic · Tarjeta · tarjeta del almacén: descuento $40 cuesta $170 (neto −$130) · split (programado, E2-A)
 
-- 9-dic · Navidad · regalos de $800 a 12 cuotas = $936, última cuota en dic-2027 · recibo/verde (spec listo, falta programar)
-- 10-dic · Educación · matrícula $2.000 a 24 meses: crédito educativo $314 vs tarjeta $684 de intereses · quiz/crema (spec listo, falta programar)
+- 9-dic · Navidad · regalos de $800 a 12 cuotas = $936, última cuota en dic-2027 · recibo/verde (programado, E2-B)
+- 10-dic · Educación · matrícula $2.000 a 24 meses: crédito educativo $314 vs tarjeta $684 de intereses · quiz/crema (programado, E2-B)
+- 11-dic · Gastos · domicilio en app: $20 → $27 (35 % más); 2 por semana = $728 al año · recibo/ink (programado, E2-B, fuera de deuda)
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
-Sin tocar todavía: “mejora tu historial” con tarjetas, prima de diciembre (ojo: parecido al bono del 26-nov), matrícula a cuotas, gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, inflación de diciembre, cuota de manejo de cuenta de ahorros, compras en dólares con tarjeta, cesantías/aguinaldo, regalos de Navidad con tarjeta.
+Sin tocar todavía: “mejora tu historial” con tarjetas, prima de diciembre (ojo: parecido al bono del 26-nov; no antes del 17-dic), gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, inflación de diciembre, cuota de manejo de cuenta de ahorros, compras en dólares con tarjeta, cesantías/aguinaldo, boletas de conciertos con cargos por servicio, útiles escolares a cuotas, cuesta de enero.
