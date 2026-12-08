@@ -2,6 +2,31 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Revisión · martes 8-dic-2026 (posts del 24-nov al 5-dic con 72 h o más)
+Script: `produccion/2026-12-08-nube/metricas_8dic.py` (métricas de Buffer al 7-dic 21:48 UTC). Buffer no da guardados de TikTok ni seguidores por post.
+
+| Canal | Posts | Media | Mediana | Máx. |
+|---|---|---|---|---|
+| TikTok (24-nov a 5-dic) | 12 | 197 | 182 | 347 |
+| TikTok antes de E1 (24 a 30-nov) | 7 | 253 | 285 | 347 |
+| TikTok E1 (1 a 5-dic, todos v3 de 31,7 s) | 5 | 119 | 103 | 220 |
+| YouTube Short | 12 | 56 | 43 | 112 |
+| Instagram Reel | 12 | 4 | 4 | 8 |
+
+Interacción: TikTok 10 me gusta, **0 compartidos**, 0 comentarios. Instagram 13 reacciones, 0 compartidos, 0 guardados. YouTube 0. Seguidores nuevos: no atribuibles con este conector.
+Retención TikTok: 2,0 s vistos en promedio (igual antes y durante E1). % visto: 9,3 % en los videos de 17 s y 7,0 % en los de 31,7 s.
+
+Top 5 TikTok: mínimo + seguir comprando (347, “Debes $2.000”) · carro 100 % financiado (320) · mínimo vs doble mínimo (296, “Solo el mínimo”) · bono de $1.000 (285, “Te llegó un bono”) · gasto hormiga (275, “¿$5 al día importan?”). Ninguno de E1 entra al top 5; el mejor de E1 fue remesas (220).
+
+Lectura:
+- E1 (situaciones concretas, sin repetir) **no mejoró**: mediana 103 contra 285 la semana anterior y 0 compartidos. Pero está confundido con el largo: todos los de E1 son de 31,7 s y los tres de 31,7 s previos (28 a 30-nov) tuvieron mediana 139. La caída coincide con el video largo, no con el tema. Los temas saturados (mínimo, carro) siguen siendo los que más vistas sacan.
+- La gente sigue mirando ~2 s sin importar tema ni largo: el problema es el primer segundo. Eso es lo que ataca v4 (movimiento desde el frame 0, ~22 s).
+- Métrica que manda (compartidos + guardados por 1.000 vistas): 0 por tercera semana seguida.
+
+**Cifra clave:** mediana TikTok 103 vistas en E1 (antes 285), 0 compartidos; 2,0 s vistos en promedio.
+
+**Decisión:** E1 no se declara ganador ni perdedor (confundido con el largo); la regla 1 se mantiene porque no hay evidencia en contra y los ganadores históricos son situaciones concretas. Como van dos semanas sin mejorar la métrica que manda, el cambio siguiente tiene que ser grande: ya lo es E2 (kit v4, formato y movimiento), que arranca mañana 9-dic y se lee el 15 (mirada temprana) y el 22-dic. Se espera ver: segundos vistos > 3 s y % visto > 15 %, mediana TikTok ≥ 200 y comentarios en los quiz.
+
 ## Revisión · martes 1-dic-2026 (posts del 17 al 28-nov con 72 h o más)
 Script: `produccion/2026-12-01-nube/metricas_1dic.py`. Buffer no reporta guardados de TikTok ni seguidores por post; los seguidores nuevos no se pueden atribuir con este conector.
 

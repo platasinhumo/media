@@ -51,6 +51,11 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 10-dic · Educación · matrícula $2.000 a 24 meses: crédito educativo $314 vs tarjeta $684 de intereses · quiz/crema (programado, E2-B)
 - 11-dic · Gastos · domicilio en app: $20 → $27 (35 % más); 2 por semana = $728 al año · recibo/ink (programado, E2-B, fuera de deuda)
 
+- 12-dic · Compras · TV $1.000: 12 cuotas sin interés ($951 neto con ahorro al 9 %) vs contado −10 % ($900) · quiz/verde (programado, E2-B)
+- 13-dic · Gastos · boleta de concierto $80 → $101 con cargos; 4 boletas = $84 en cargos · recibo/crema (programado, E2-B, fuera de deuda)
+- 14-dic · Banco · en el exterior, cobro “en tu moneda” (+6 %) vs moneda local (+2,5 %): $1.590 vs $1.538 · quiz/ink (programado, E2-B, fuera de deuda)
+- 15-dic · Gastos · celular “gratis” en plan $45×24: pagas $480 por un equipo de $350 · recibo/verde (programado, E2-B)
+
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
-Sin tocar todavía: “mejora tu historial” con tarjetas, prima de diciembre (ojo: parecido al bono del 26-nov; no antes del 17-dic), gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, inflación de diciembre, cuota de manejo de cuenta de ahorros, compras en dólares con tarjeta, cesantías/aguinaldo, boletas de conciertos con cargos por servicio, útiles escolares a cuotas, cuesta de enero.
+Sin tocar todavía: “mejora tu historial” con tarjetas, prima de diciembre (ojo: parecido al bono del 26-nov; no antes del 17-dic), gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, inflación de diciembre, cuota de manejo de cuenta de ahorros, cesantías/aguinaldo, útiles escolares a cuotas, cuesta de enero.
