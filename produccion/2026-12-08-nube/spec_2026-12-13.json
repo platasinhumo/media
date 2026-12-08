@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "Tu boleta de $80 cuesta $101",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 6.0,
+   "titulo_recibo": "CONCIERTO",
+   "lineas": [
+    [
+     "Boleta",
+     "$80"
+    ],
+    [
+     "Cargo por servicio",
+     "$14"
+    ],
+    [
+     "Procesamiento + envío",
+     "$7"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    101
+   ],
+   "sello": "26 % MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Cuatro boletas para ir en grupo:",
+   "filas": [
+    [
+     "Precio anunciado",
+     "$320",
+     false
+    ],
+    [
+     "Lo que pagas",
+     "$404",
+     true
+    ]
+   ],
+   "nota": "$84 se van en cargos."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de comprar:",
+   "pasos": [
+    "Mira el precio final antes de elegir.",
+    "Compra todas en una sola orden.",
+    "Pregunta si hay taquilla sin cargos."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va contigo al concierto.",
+   "b": "¿Cuánto te cobraron de cargos? Dinos el número.",
+   "supuestos": "Boleta de $80. Cargo por servicio $14, procesamiento $4 y entrega digital $3 = $101 (26 % más). 4 boletas: $320 anunciados vs $404 pagados, $84 en cargos. Cargos ilustrativos; cambian por evento, país y vendedor."
+  }
+ ]
+}

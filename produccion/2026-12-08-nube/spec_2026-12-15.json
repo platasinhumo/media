@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "Tu celular gratis cuesta $480",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 6.0,
+   "titulo_recibo": "PLAN CON CELULAR",
+   "lineas": [
+    [
+     "Celular",
+     "$0"
+    ],
+    [
+     "Plan $45 x 24 meses",
+     "$1.080"
+    ],
+    [
+     "Plan sin celular",
+     "−$600"
+    ]
+   ],
+   "total": [
+    "CELULAR",
+    480
+   ],
+   "sello": "VALE $350"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "En 24 meses pagas:",
+   "filas": [
+    [
+     "Plan solo + celular",
+     "$950",
+     false
+    ],
+    [
+     "Plan con celular",
+     "$1.080",
+     true
+    ]
+   ],
+   "nota": "El gratis te cuesta $130 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar el plan:",
+   "pasos": [
+    "Pregunta el plan sin equipo.",
+    "Resta y compara con el precio del celular.",
+    "Mira la cláusula de permanencia."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a cambiar de celular.",
+   "b": "¿Cuánto pagas de plan al mes? Dinos el número.",
+   "supuestos": "Plan con celular $45 al mes por 24 meses = $1.080. Mismo plan sin equipo $25 al mes = $600. Diferencia $480 por un celular que cuesta $350 de contado: $950 vs $1.080, $130 más. Precios ilustrativos; cambian por operador y país."
+  }
+ ]
+}

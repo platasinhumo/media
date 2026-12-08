@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "¿Te cobro en tu moneda?",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Gastas $1.500 afuera. ¿Cómo pagas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "En tu moneda",
+     "detalle": "Cambio del datáfono"
+    },
+    {
+     "letra": "B",
+     "titulo": "En moneda local",
+     "detalle": "Cambio de tu banco"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Pagas por $1.500:",
+   "filas": [
+    [
+     "A · Tu moneda (+6 %)",
+     1590,
+     false
+    ],
+    [
+     "B · Moneda local (+2,5 %)",
+     1537.5,
+     true
+    ]
+   ],
+   "nota": "Con A pagas $52 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "En el exterior:",
+   "pasos": [
+    "Paga en la moneda del país.",
+    "Rechaza la conversión del datáfono.",
+    "Pregunta a tu banco su comisión."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien viaja este diciembre.",
+   "b": "¿Tú cuál escoges: A o B?",
+   "supuestos": "Compras de $1.500 al cambio oficial. A: conversión del comercio con 6 % de recargo, $1.590. B: cobro en moneda local; tu banco cobra 2,5 % entre comisión y cambio, $1.537,50. Diferencia $52,50. Recargos ilustrativos; cambian por banco, país y comercio."
+  }
+ ]
+}

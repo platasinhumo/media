@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "¿Cuotas sin interés o contado?",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Televisor de $1.000. ¿Cuál te sale más barato?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Sin interés",
+     "detalle": "12 cuotas de $83"
+    },
+    {
+     "letra": "B",
+     "titulo": "De contado",
+     "detalle": "10 % menos: $900"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Costo real:",
+   "filas": [
+    [
+     "A · 12 cuotas",
+     950.61,
+     false
+    ],
+    [
+     "B · Contado",
+     900,
+     true
+    ]
+   ],
+   "nota": "Las cuotas te cuestan $51 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de elegir cuotas:",
+   "pasos": [
+    "Pregunta el precio de contado.",
+    "Compara el descuento con lo que rinde tu ahorro.",
+    "No uses el fondo de emergencias."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a estrenar televisor.",
+   "b": "¿Tú cuál escogiste: A o B?",
+   "supuestos": "Televisor de $1.000. A: 12 cuotas de $83,33 sin interés; el dinero no pagado queda en una cuenta al 9 % efectivo anual y rinde $49,39, costo neto $950,61. B: 10 % de descuento de contado, $900. Tasas ilustrativas; cambian por entidad y país."
+  }
+ ]
+}
