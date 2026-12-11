@@ -56,6 +56,10 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 14-dic · Banco · en el exterior, cobro “en tu moneda” (+6 %) vs moneda local (+2,5 %): $1.590 vs $1.538 · quiz/ink (programado, E2-B, fuera de deuda)
 - 15-dic · Gastos · celular “gratis” en plan $45×24: pagas $480 por un equipo de $350 · recibo/verde (programado, E2-B)
 
+- 16-dic · Sueldo · aumento 5 % con inflación 6 %: $1.000 compran $991, −$113 al año · quiz/crema (programado, E3-A, fuera de deuda)
+- 17-dic · Deuda · prima de $500 gastada con $500 en tarjeta al 2,5 %: $172 de intereses en 12 meses · recibo/ink (programado, E3-B)
+- 18-dic · Impuestos · impuesto de la casa $600: enero −10 % vs abril con plata al 9 %: $48 · quiz/verde (programado, E3-A, fuera de deuda)
+
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
-Sin tocar todavía: “mejora tu historial” con tarjetas, prima de diciembre (ojo: parecido al bono del 26-nov; no antes del 17-dic), gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, inflación de diciembre, cuota de manejo de cuenta de ahorros, cesantías/aguinaldo, útiles escolares a cuotas, cuesta de enero.
+Sin tocar todavía: “mejora tu historial” con tarjetas, gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, cuota de manejo de cuenta de ahorros, cesantías/aguinaldo, útiles escolares a cuotas, cuesta de enero.
