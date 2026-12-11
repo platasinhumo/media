@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "Tu aumento te deja $113 menos",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Te suben el sueldo 5 %; los precios, 6 %.",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Ganas más",
+     "detalle": "$50 más al mes"
+    },
+    {
+     "letra": "B",
+     "titulo": "Ganas menos",
+     "detalle": "Compras menos"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Tus $1.000 compran:",
+   "filas": [
+    [
+     "Antes del aumento",
+     1000,
+     false
+    ],
+    [
+     "Después del aumento",
+     990.57,
+     true
+    ]
+   ],
+   "nota": "Pierdes $113 al año."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Cuando te anuncien el aumento:",
+   "pasos": [
+    "Compáralo con la inflación del año.",
+    "Si es menor, tu sueldo bajó.",
+    "Ajusta tu presupuesto en enero."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien espera aumento en enero.",
+   "b": "¿Cuánto te subieron este año? Dinos el %.",
+   "supuestos": "Sueldo de $1.000 al mes con aumento de 5 %: $1.050. Con inflación de 6 %, $1.050 compran lo que hoy compran $990,57: $9,43 menos al mes, $113,21 al año. Inflación ilustrativa; cambia por país y año."
+  }
+ ]
+}

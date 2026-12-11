@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "¿Tu prima se va en compras?",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU PRIMA",
+   "lineas": [
+    [
+     "Prima gastada en compras",
+     "$500"
+    ],
+    [
+     "Sigues debiendo",
+     "$500"
+    ],
+    [
+     "Intereses 12 meses",
+     "$172"
+    ]
+   ],
+   "total": [
+    "DEBES EN 2027",
+    672
+   ],
+   "sello": "+$172 DE INTERESES"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Con la misma prima:",
+   "filas": [
+    [
+     "Pagas la tarjeta",
+     "$0",
+     false
+    ],
+    [
+     "Gastas y sigues debiendo",
+     "$172",
+     true
+    ]
+   ],
+   "nota": "Pagarla te rinde 34 %."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de gastar la prima:",
+   "pasos": [
+    "Paga primero la deuda más cara.",
+    "Separa algo para emergencias.",
+    "Con lo que sobre, date un gusto."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien recibe prima este mes.",
+   "b": "¿Cuánto de tu prima va a deudas? Dinos el %.",
+   "supuestos": "Prima o aguinaldo de $500. Deuda de $500 en tarjeta al 2,5 % mensual (34,5 % efectivo anual) que sigue 12 meses sin abonos: $672,44, $172,44 de intereses. Si usas la prima para pagarla, no pagas esos intereses. Tasa ilustrativa; varía por banco y país."
+  }
+ ]
+}

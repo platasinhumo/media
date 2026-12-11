@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Pagar en abril te cuesta $48",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Impuesto de tu casa: $600. ¿Cuándo pagas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "En enero",
+     "detalle": "10 % menos: $540"
+    },
+    {
+     "letra": "B",
+     "titulo": "En abril",
+     "detalle": "La plata rinde 9 %"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "En abril te sobra:",
+   "filas": [
+    [
+     "A · Pagas en enero",
+     61.31,
+     true
+    ],
+    [
+     "B · Pagas en abril",
+     13.07,
+     false
+    ]
+   ],
+   "nota": "Esperar te cuesta $48."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pagar impuestos:",
+   "pasos": [
+    "Revisa la fecha del descuento.",
+    "Compara el descuento con tu ahorro.",
+    "No uses el fondo de emergencias."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien paga el impuesto de su casa.",
+   "b": "¿Tu ciudad da descuento? Responde sí o no.",
+   "supuestos": "Impuesto de $600 y tienes la plata en enero. A: pagas $540 con 10 % de descuento por pronto pago y los $60 restantes rinden 3 meses al 9 % efectivo anual: $61,31. B: los $600 rinden 3 meses ($13,07) y en abril pagas $600: te quedan $13,07. Diferencia $48,24. Descuento y tasa ilustrativos; cambian por ciudad y entidad."
+  }
+ ]
+}
