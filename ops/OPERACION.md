@@ -19,12 +19,20 @@ URL de los videos: `https://raw.githubusercontent.com/platasinhumo/media/main/v/
 
 IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. Facebook: fuera de Buffer (no hay cupo); ver DECISIONES.md.
 
-## Sesión (martes y viernes)
+## Cadencia (desde el 14-dic-2026, decidido por el dueño el 13-dic)
+- **Sesión diaria**, 1:40 p. m. hora Bogotá (antes martes y viernes). Motivo: más intentos (cada video recibe una prueba de 150–300 vistas en TikTok; más videos = más oportunidades de que uno despegue) y el tope de Buffer gratis (10 en cola por canal) obliga a reponer a diario.
+- **TikTok: 2 videos al día.** 12:00 p. m. = video del experimento en curso (lo mismo que va a Instagram y YouTube). **7:00 p. m. = serie de búsqueda** (solo TikTok): temas que la gente escribe en el buscador, con la frase de búsqueda como gancho en pantalla y al inicio del título. Ruta del mp4: `v/AAAA-MM-DD-pm.mp4`. Specs en `produccion/<carpeta>/spec_AAAA-MM-DD-pm.json`.
+- Instagram y YouTube siguen con 1 al día (12:00 p. m.).
+- **Horizonte**: Instagram y YouTube, hasta hoy + 7 días. TikTok, todo lo que quepa en 10: cada día publica 2 y se liberan 2 cupos; prioridad al video de las 12:00 (experimento) y luego a los de las 7:00 p. m. en orden de fecha. Si hay mp4 y textos ya producidos y pendientes (ver `copys.json` con estado “pendiente”), prográmalos antes de producir nuevos.
+- Serie de búsqueda: un tema por día con alta intención de búsqueda (mora, compra de cartera, tasa efectiva anual, salir de deudas, fecha de corte, cuota de manejo, reportado en centrales de riesgo, CDT o plazo fijo, préstamo de libranza, leasing, crédito de vivienda, cesantías, prima, retiro de efectivo…). Regla de 21 días sin repetir también aplica. Formato y fondo distintos al video de las 12:00 del mismo día.
+- Mensaje final: los días sin errores y que no son martes, una sola línea (“Programado hasta …, sin errores”). Martes: el informe completo.
+
+## Sesión (diaria)
 1. **Repo**: el repo ya está clonado en tu directorio de trabajo (si no lo ves, búscalo con `git rev-parse --show-toplevel` o `ls`). Configura `git config user.name "Plata Sin Humo"` y `git config user.email platasinhumo@gmail.com`. No uses `add_repo`. Si no encuentras el repo, avisa en 2 líneas y termina.
 2. **Leer**: este manual, `ops/ESTADO.md`, `ops/EXPERIMENTOS.md`, `ops/TEMAS.md` y la última sección de `ops/METRICAS.md`.
 3. **Verificar lo publicado**: `list_posts` (organización arriba) con `dueAt` desde la sesión anterior hasta ahora. Todo debe estar `sent`. Si hay `error`, lee el mensaje, corrige (URL caída → vuelve a subir el mp4; texto largo → acórtalo) y reprograma para hoy 7:00 p. m. sin duplicar. Anótalo en ESTADO.md.
 4. **Medir (solo martes)**: `list_posts` con `status ["sent"]` e `includeMetrics: true` de los últimos 14 días; procesa con Python (no a mano). Solo cuentan posts con 72 h o más. Agrega a `ops/METRICAS.md` una sección con: vistas por canal (media, mediana, máx.), top 5 de TikTok con tema y gancho, guardados, compartidos y seguidores nuevos, y el resultado del experimento en curso. Decide el experimento siguiente según EXPERIMENTOS.md.
-5. **Horizonte**: programa todos los días que falten desde mañana hasta **7 días después de hoy**, sin pasar de 10 publicaciones programadas por canal (cuenta las que ya hay con `list_posts status ["scheduled"]`). Es idempotente: si una fecha ya tiene post en un canal, no la vuelvas a programar en ese canal.
+5. **Horizonte**: ver “Cadencia” (TikTok 2 al día; Instagram y YouTube hasta 7 días después de hoy), sin pasar de 10 publicaciones programadas por canal (cuenta las que ya hay con `list_posts status ["scheduled"]`). Es idempotente: si una fecha ya tiene post en un canal, no la vuelvas a programar en ese canal.
 6. **Producir** cada día que falte (ver “Producción”).
 7. **Subir los mp4** (ver “Alojamiento”) y comprobar con `curl -sI` que cada URL responde 200 antes de programar.
 8. **Programar** en los 3 canales (ver “Publicación”).

@@ -1,5 +1,10 @@
 # Decisiones · Plata Sin Humo
 
+## 13-dic-2026 · Más volumen, búsqueda y voz
+Datos (TikTok Studio, 13-dic): 33 seguidores, 0 compartidos en 7 semanas, ~2 s vistos por video, 6,5 % del tráfico por búsqueda (concentrado en un tema viejo que sigue sumando). Tres semanas sin mejorar la métrica que manda.
+Decidido por el dueño: (1) sesión diaria y 2 videos al día en TikTok; (2) serie de búsqueda a las 7:00 p. m.; (3) adelantar la prueba de voz narrada (sin esperar al 5-ene); (4) compartir los Reels de Instagram en la página de Facebook, si Meta lo permite sin pasos manuales.
+Descartado: plan pago de Buffer (para 2 al día basta con reponer a diario; si la cola de 10 se queda corta, se revisa).
+
 ## 1-dic-2026 · Música en tendencia: no, por ahora
 El dueño pidió música en tendencia sin voz. Verificado: Buffer no puede poner sonidos en tendencia de TikTok al publicar solo (solo por notificación, terminando a mano en la app), y el conector de Buffer que usa la nube no tiene campo de audio para Instagram. Meter una canción con derechos dentro del mp4 arriesga que la silencien y no cuenta como sonido en tendencia. Las APIs de terceros con la biblioteca comercial de TikTok son de pago y probablemente no se alcanzan desde la nube (no verificado). Decisión del dueño: **seguir 100 % automático con la música generada del kit**. No volver a proponerlo salvo que aparezca una forma automática y sin costo.
 
