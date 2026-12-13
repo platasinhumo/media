@@ -24,6 +24,8 @@ Diaria desde el 14-dic, 1:40 p. m. hora Bogotá, en la nube (tarea programada de
 - 25-oct al 12-nov: Metricool + Chrome + TikTok Studio + Business Suite (retirado).
 
 ## Pendientes
+- Dueño: cambiar el horario de la tarea “Plata Sin Humo · sesión NUBE v2” a todos los días, 1:40 p. m. Mientras no lo haga, sigue martes y viernes (los pendientes de TikTok 7 p. m. se programan esos días si hay cupo).
+- Dueño: permitir huggingface.co en Settings › Capabilities para la prueba de voz (ver DECISIONES.md, 13-dic).
 - Claude (diaria desde el 14-dic): programar en TikTok 7:00 p. m. los videos ya hechos y alojados de la serie de búsqueda 15, 16 y 17-dic (`produccion/2026-12-13-busqueda/copys.json`, estado “pendiente”) a medida que se liberen cupos. El 14-dic 7 p. m. ya está programado. Producir la serie de búsqueda desde el 18-dic.
 - Dueño: elegir herramienta de lista de correo cuando haya tracción (no antes de 1.000 seguidores en TikTok).
 - Claude (martes 15-dic): mirada temprana a E2 (9 al 12-dic con 72 h: segundos vistos y % visto vs v3). El horizonte de las 12:00 ya está cubierto hasta el 22-dic. Lectura completa de E2 el 22-dic. Revisar si algún otro TikTok queda con <10 vistas a 24 h como el del 11-dic.
