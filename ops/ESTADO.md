@@ -8,7 +8,7 @@
 - Videos: 31,7 s desde el 28-nov (antes 17 s y no se alcanzaban a leer).
 
 ## Sesiones
-Diaria desde el 14-dic, 1:40 p. m. hora Bogotá, en la nube (tarea programada de Claude Code con este repo conectado). TikTok 2 al día (12:00 experimento, 7:00 p. m. serie de búsqueda); ver OPERACION.md › Cadencia.
+Diaria desde el 14-dic (tarea “Plata Sin Humo · sesión NUBE diaria (1:40 pm)”, cambiada el 13-dic), 1:40 p. m. hora Bogotá, en la nube (tarea programada de Claude Code con este repo conectado). TikTok 2 al día (12:00 experimento, 7:00 p. m. serie de búsqueda); ver OPERACION.md › Cadencia.
 
 ## Registro (lo más reciente arriba)
 - 13-dic (chat con el dueño, domingo): verificado 8 al 13-dic `sent` en los 3 canales, sin errores. Lectura con el navegador de TikTok Studio (datos que Buffer no da, ver METRICAS.md): 33 seguidores en total, 1.800 vistas en 7 días, 0 compartidos, 6,5 % del tráfico por búsqueda (80 % de esas búsquedas: “retiro efectivo tarjeta crédito”). El TikTok del 11-dic (domicilios, recibo/ink) tiene 1 vista en 2 días y es público, sin aviso de restricción: anomalía, vigilar si se repite. Producidos y programados 19 al 22-dic (12 posts `scheduled`, durationMs 23000, URL 200 con tamaño igual al local), con regla nueva de títulos de búsqueda (OPERACION.md). Borrados de `v/` los mp4 del 8 y 9-dic.
@@ -24,7 +24,6 @@ Diaria desde el 14-dic, 1:40 p. m. hora Bogotá, en la nube (tarea programada de
 - 25-oct al 12-nov: Metricool + Chrome + TikTok Studio + Business Suite (retirado).
 
 ## Pendientes
-- Dueño: cambiar el horario de la tarea “Plata Sin Humo · sesión NUBE v2” a todos los días, 1:40 p. m. Mientras no lo haga, sigue martes y viernes (los pendientes de TikTok 7 p. m. se programan esos días si hay cupo).
 - Dueño: permitir huggingface.co en Settings › Capabilities para la prueba de voz (ver DECISIONES.md, 13-dic).
 - Claude (diaria desde el 14-dic): programar en TikTok 7:00 p. m. los videos ya hechos y alojados de la serie de búsqueda 15, 16 y 17-dic (`produccion/2026-12-13-busqueda/copys.json`, estado “pendiente”) a medida que se liberen cupos. El 14-dic 7 p. m. ya está programado. Producir la serie de búsqueda desde el 18-dic.
 - Dueño: elegir herramienta de lista de correo cuando haya tracción (no antes de 1.000 seguidores en TikTok).
