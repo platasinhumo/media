@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "Pagar mes a mes te cuesta $20",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Tu plataforma favorita: ¿cómo la pagas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Mensual",
+     "detalle": "$10 al mes"
+    },
+    {
+     "letra": "B",
+     "titulo": "Anual",
+     "detalle": "$100 una vez"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "En 12 meses pagas:",
+   "filas": [
+    [
+     "A · Mensual",
+     120,
+     false
+    ],
+    [
+     "B · Anual",
+     100,
+     true
+    ]
+   ],
+   "nota": "Si la usas menos de 10 meses, mensual."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de renovar:",
+   "pasos": [
+    "Revisa cuántos meses la usas.",
+    "Si es todo el año, paga anual.",
+    "Cancela las que no abres."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien comparte plataformas contigo.",
+   "b": "¿Cuántas plataformas pagas? Responde con el número.",
+   "supuestos": "A: $10 al mes durante 12 meses = $120. B: plan anual de $100: $20 menos. Con el anual pagas 10 meses de mensual; si la usas menos de 10 meses, el mensual sale más barato. Precios ilustrativos; cambian por plataforma y país."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "¿Sacas efectivo con la tarjeta?",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "AVANCE",
+   "lineas": [
+    [
+     "Retiras",
+     "$200"
+    ],
+    [
+     "Comisión",
+     "$8"
+    ],
+    [
+     "Cajero",
+     "$2"
+    ],
+    [
+     "Interés desde día 1",
+     "$5"
+    ]
+   ],
+   "total": [
+    "PAGAS EN UN MES",
+    215
+   ],
+   "sello": "7,5 % EN UN MES"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Los mismos $200:",
+   "filas": [
+    [
+     "Compra, pago total",
+     "$0",
+     false
+    ],
+    [
+     "Sacas efectivo",
+     "$15",
+     true
+    ]
+   ],
+   "nota": "Interés desde el día uno."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de sacar efectivo:",
+   "pasos": [
+    "Usa la tarjeta débito.",
+    "Paga con la tarjeta, no saques.",
+    "Si sacas, paga todo ya."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien saca plata con la tarjeta.",
+   "b": "¿Cuánto te cobraron? Dinos el número.",
+   "supuestos": "Retiro de $200 con tarjeta de crédito: comisión por avance $8, cajero $2 e interés desde el día 1 al 2,5 % mensual ($5) pagando todo al mes siguiente: $215, $15 de costo (7,5 % en un mes). Una compra de $200 pagada completa en la fecha de pago no genera intereses. Cargos y tasa ilustrativos; cambian por banco y país."
+  }
+ ]
+}

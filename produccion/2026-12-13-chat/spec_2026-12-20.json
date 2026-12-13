@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "Tu cuenta te cobra $108 al año",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "¿Qué cuenta te cobra menos?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "La de siempre",
+     "detalle": "$5 al mes"
+    },
+    {
+     "letra": "B",
+     "titulo": "Sin cuota",
+     "detalle": "Retiros gratis"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Te cobran al año:",
+   "filas": [
+    [
+     "A · La de siempre",
+     108,
+     true
+    ],
+    [
+     "B · Sin cuota",
+     0,
+     false
+    ]
+   ],
+   "nota": "En 5 años son $540."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Revisa tu cuenta hoy:",
+   "pasos": [
+    "Busca la cuota de manejo.",
+    "Cuenta los retiros que pagas.",
+    "Pregunta por una sin cuota."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene la cuenta de siempre.",
+   "b": "¿Tu cuenta cobra cuota? Responde sí o no.",
+   "supuestos": "A: cuota de manejo de $5 al mes y 2 retiros al mes en cajero ajeno a $2: $9 al mes, $108 al año, $540 en 5 años. B: cuenta sin cuota de manejo y con retiros gratis: $0. Cargos ilustrativos; cambian por banco y país."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "¿Viste el total de la reserva?",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "3 NOCHES A $80",
+   "lineas": [
+    [
+     "Tarifa",
+     "$240"
+    ],
+    [
+     "Impuestos 19 %",
+     "$45,60"
+    ],
+    [
+     "Limpieza",
+     "$25"
+    ],
+    [
+     "Servicio 12 %",
+     "$31,80"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    342.4
+   ],
+   "sello": "43 % MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Precio por noche:",
+   "filas": [
+    [
+     "El que viste",
+     "$80",
+     false
+    ],
+    [
+     "El que pagas",
+     "$114",
+     true
+    ]
+   ],
+   "nota": "Compara siempre el total."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de reservar:",
+   "pasos": [
+    "Activa ver precio total.",
+    "Compara el total, no la noche.",
+    "Pregunta si hay más cargos."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien está reservando el viaje.",
+   "b": "¿Cuánto subió tu última reserva? Dinos el %.",
+   "supuestos": "3 noches a $80 ($240). Impuestos de 19 % sobre la tarifa ($45,60), limpieza $25 y tarifa de servicio de 12 % sobre tarifa más limpieza ($31,80): $342,40 en total, 42,7 % más, $114,13 por noche. Cargos ilustrativos; cambian por plataforma, país y alojamiento."
+  }
+ ]
+}
