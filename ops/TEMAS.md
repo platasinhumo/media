@@ -60,6 +60,11 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 17-dic · Deuda · prima de $500 gastada con $500 en tarjeta al 2,5 %: $172 de intereses en 12 meses · recibo/ink (programado, E3-B)
 - 18-dic · Impuestos · impuesto de la casa $600: enero −10 % vs abril con plata al 9 %: $48 · quiz/verde (programado, E3-A, fuera de deuda)
 
+- 19-dic · Tarjeta · retiro de efectivo (avance) de $200: $215 en un mes (7,5 %) · recibo/crema (programado, E3-B, título de búsqueda)
+- 20-dic · Banco · cuenta de ahorros con cuota de manejo $5 + 2 retiros $2: $108 al año, $540 en 5 años · quiz/ink (programado, E3-A, fuera de deuda)
+- 21-dic · Viajes · reserva 3 noches a $80 → $342 con impuestos, limpieza y servicio (43 % más) · recibo/verde (programado, E3-B, fuera de deuda)
+- 22-dic · Gastos · plataforma $10/mes vs $100/año: $20; equilibrio a 10 meses · quiz/crema (programado, E3-A, fuera de deuda)
+
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
 Sin tocar todavía: “mejora tu historial” con tarjetas, gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, cuota de manejo de cuenta de ahorros, cesantías/aguinaldo, útiles escolares a cuotas, cuesta de enero.

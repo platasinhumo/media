@@ -69,6 +69,7 @@ Comunes: `mode customScheduled`, `dueAt "AAAA-MM-DDT12:00:00-05:00"`, `schedulin
 - TikTok: `metadata.tiktok {title (≤90 car.), isAiGenerated:false}`. Texto: gancho + 1 frase + pregunta para comentar + aviso educativo + 4–5 hashtags.
 - Instagram: `metadata.instagram {type:"reel", shouldShareToFeed:true, isAiGenerated:false}`, `assets[0].video.metadata.thumbnailOffset 1000`. Texto: 2–4 frases + llamado a compartir con alguien concreto + pregunta + aviso + 5 hashtags.
 - YouTube: `metadata.youtube {type:"short", title (≤90), categoryId:"27", privacy:"public", madeForKids:false}`. Texto: resumen con cifras + supuestos + aviso + hashtags.
+- **Títulos de búsqueda (13-dic-2026):** el título de TikTok y el de YouTube empiezan con la frase que la gente escribe en el buscador (“retiro de efectivo con tarjeta de crédito”, “cuenta de ahorros sin cuota de manejo”, “plan anual o mensual”), seguida de la cifra. Motivo: en TikTok el 6,5 % de las vistas llega por búsqueda y se concentra en un tema viejo que sigue sumando; un video encontrable sigue trayendo vistas después de su prueba inicial. El texto del post sigue abriendo con el gancho (no cambia la variable de E3) y menciona la frase de búsqueda en la segunda oración.
 - Los gráficos hechos con código no se marcan como IA.
 - Después de crear, confirma que cada post quedó `scheduled` y que Buffer leyó la duración del video (assets[0].video.durationMs coincide con la suma de `dur` del spec, ~20.000–23.000 con v4).
 

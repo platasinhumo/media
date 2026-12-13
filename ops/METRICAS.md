@@ -2,6 +2,14 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Lectura con el navegador · domingo 13-dic-2026 (TikTok Studio, datos que Buffer no da)
+- **Seguidores TikTok: 33 en total** (+1 en 7 días). TikTok no muestra edad, país ni horas activas por debajo de 100 seguidores.
+- Últimos 7 días: 1.800 vistas (−5,9 %), 4 me gusta, 1 comentario, **0 compartidos**, 1 visita al perfil.
+- Fuente de tráfico: Para ti 93,1 %, **Búsqueda 6,5 %**, perfil 0,3 %. Consultas: “retiro efectivo tarjeta crédito” 79,8 %, “dinero efectivo” 3,4 % y variantes de “sacar plata con tarjeta”. Es el tema del carrusel del 3-nov (avance en efectivo): sigue trayendo vistas por búsqueda seis semanas después.
+- E2 temprano (Buffer, sin 72 h en todos): v4 9-dic 198 vistas (1,66 s, 8 % visto), 10-dic 170 (1,85 s, 8 %), 12-dic 159 → 245 en Studio (2,63 s, 11 %, 1 comentario: primer comentario en un quiz). v3 1 al 8-dic: % visto 2–10 %, mediana ~5 %. Señal: v4 sube el % visto (por ser más corto), pero los segundos vistos siguen en ~2 s. Lectura formal el 15 y el 22-dic.
+- Anomalía: TikTok del 11-dic (domicilios, recibo/ink) con 1 vista en 2 días; público, sin aviso de restricción en Studio. No se republica (un duplicado se penaliza). Si se repite, revisar qué tienen en común (fondo ink con primer cuadro casi vacío es la hipótesis).
+- Decisión: regla de títulos de búsqueda (OPERACION.md) desde el 19-dic; el 19-dic ataca directo la consulta que más busca la gente.
+
 ## Revisión · martes 8-dic-2026 (posts del 24-nov al 5-dic con 72 h o más)
 Script: `produccion/2026-12-08-nube/metricas_8dic.py` (métricas de Buffer al 7-dic 21:48 UTC). Buffer no da guardados de TikTok ni seguidores por post.
 
