@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "Pagar tarde la tarjeta: $18",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "PAGO 10 DÍAS TARDE",
+   "lineas": [
+    [
+     "Tu pago",
+     "$300"
+    ],
+    [
+     "Cargo por pago tardío",
+     "$15"
+    ],
+    [
+     "Interés de mora",
+     "$3"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    318
+   ],
+   "sello": "+$18 POR 10 DÍAS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "El mismo pago de $300:",
+   "filas": [
+    [
+     "A tiempo",
+     "$0",
+     false
+    ],
+    [
+     "10 días tarde",
+     "$18",
+     true
+    ]
+   ],
+   "nota": "Y queda en tu historial."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para no pagar mora:",
+   "pasos": [
+    "Anota la fecha límite.",
+    "Programa el pago automático.",
+    "Paga unos días antes."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien siempre paga tarde.",
+   "b": "¿Te han cobrado mora? Responde sí o no.",
+   "supuestos": "Pago de $300 hecho 10 días después de la fecha límite: cargo por pago tardío de $15 e interés de mora de 3 % mensual por 10 días sobre $300 ($3): $18 de más. Cargos y tasa ilustrativos; cambian por banco y país."
+  }
+ ]
+}

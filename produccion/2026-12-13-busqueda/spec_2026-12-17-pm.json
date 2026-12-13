@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "Cómo salir de deudas rápido",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Dos deudas, $250 al mes. ¿Cuál primero?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "La más chica",
+     "detalle": "$800 al 1,5 %"
+    },
+    {
+     "letra": "B",
+     "titulo": "La más cara",
+     "detalle": "$2.000 al 3 %"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Pagas de intereses:",
+   "filas": [
+    [
+     "A · La más chica",
+     619.02,
+     false
+    ],
+    [
+     "B · La más cara",
+     523.6,
+     true
+    ]
+   ],
+   "nota": "Primero la más cara: $95 menos."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para salir más rápido:",
+   "pasos": [
+    "Paga el mínimo en todas.",
+    "Lo extra, a la tasa más alta.",
+    "Al saldarla, pasa a la siguiente."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien quiere salir de deudas.",
+   "b": "¿Cuántas deudas tienes? Responde con el número.",
+   "supuestos": "Deudas de $800 al 1,5 % mensual y $2.000 al 3 % mensual. Pagas $250 al mes: $50 a una y el resto a la otra; al saldar una, todo va a la otra. Pagando primero la chica: $619,02 de intereses; primero la cara: $523,60. Ambas terminan en 14 meses. Tasas ilustrativas."
+  }
+ ]
+}

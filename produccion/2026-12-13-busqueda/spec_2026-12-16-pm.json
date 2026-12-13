@@ -1,0 +1,66 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "2 % mensual no es 24 % al año",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "$1.000 AL 2 % MES",
+   "lineas": [
+    [
+     "Debes",
+     "$1.000"
+    ],
+    [
+     "Crees que pagas",
+     "$240"
+    ],
+    [
+     "Pagas",
+     "$268"
+    ]
+   ],
+   "total": [
+    "EN UN AÑO",
+    1268
+   ],
+   "sello": "26,8 % AL AÑO"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Un año sin abonar:",
+   "filas": [
+    [
+     "Lo que te dicen",
+     "24 %",
+     false
+    ],
+    [
+     "Lo que pagas",
+     "26,8 %",
+     true
+    ]
+   ],
+   "nota": "El interés cobra interés."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pide la tasa efectiva anual.",
+    "Compara siempre la anual.",
+    "Desconfía del 'solo 2 %'."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien compara tasas mensuales.",
+   "b": "¿Sabías la diferencia? Responde sí o no.",
+   "supuestos": "$1.000 al 2 % mensual durante 12 meses sin abonos: $1.268,24, es decir 26,82 % efectivo anual, no 24 % (2 × 12). Tasa ilustrativa; cambia por entidad y país."
+  }
+ ]
+}

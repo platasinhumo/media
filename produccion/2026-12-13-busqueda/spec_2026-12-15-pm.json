@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "Compra de cartera: ¿conviene?",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Debes $3.000 en la tarjeta. ¿Qué haces?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Sigues igual",
+     "detalle": "2,5 % mensual"
+    },
+    {
+     "letra": "B",
+     "titulo": "Otro banco",
+     "detalle": "1,5 % mensual"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Intereses en 24 cuotas:",
+   "filas": [
+    [
+     "A · Sigues igual",
+     1025.72,
+     false
+    ],
+    [
+     "B · Otro banco",
+     594.54,
+     true
+    ]
+   ],
+   "nota": "Te ahorras $431."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pedirla:",
+   "pasos": [
+    "Compara la tasa mensual.",
+    "Pregunta por seguros y comisiones.",
+    "No vuelvas a llenar la tarjeta."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene la tarjeta llena.",
+   "b": "¿A qué tasa está tu tarjeta? Dinos el %.",
+   "supuestos": "Deuda de $3.000 pagada en 24 cuotas fijas. A: 2,5 % mensual, cuota $167,74, intereses $1.025,72. B: compra de cartera al 1,5 % mensual, cuota $149,77, intereses $594,54. Diferencia: $431,19. Sin seguros ni comisiones. Tasas ilustrativas; cambian por banco y país."
+  }
+ ]
+}
