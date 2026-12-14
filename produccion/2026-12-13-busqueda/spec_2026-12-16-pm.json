@@ -62,5 +62,7 @@
    "b": "¿Sabías la diferencia? Responde sí o no.",
    "supuestos": "$1.000 al 2 % mensual durante 12 meses sin abonos: $1.268,24, es decir 26,82 % efectivo anual, no 24 % (2 × 12). Tasa ilustrativa; cambia por entidad y país."
   }
- ]
+ ],
+ "voz": "ef_dora",
+ "narracion": "Dos por ciento mensual no es veinticuatro por ciento al año. Ojo con esto. Si debes mil y no abonas, en un año debes mil doscientos sesenta y ocho. Eso es veintiséis punto ocho por ciento anual, porque el interés cobra interés. Antes de firmar, pide siempre la tasa efectiva anual."
 }

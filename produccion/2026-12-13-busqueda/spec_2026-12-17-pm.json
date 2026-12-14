@@ -56,5 +56,7 @@
    "b": "¿Cuántas deudas tienes? Responde con el número.",
    "supuestos": "Deudas de $800 al 1,5 % mensual y $2.000 al 3 % mensual. Pagas $250 al mes: $50 a una y el resto a la otra; al saldar una, todo va a la otra. Pagando primero la chica: $619,02 de intereses; primero la cara: $523,60. Ambas terminan en 14 meses. Tasas ilustrativas."
   }
- ]
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Tienes varias deudas y no sabes cuál pagar primero? Mira. Dos deudas, y tienes doscientos cincuenta al mes. Si pagas primero la más chica, pagas seiscientos diecinueve de intereses. Si pagas primero la más cara, quinientos veinticuatro. Paga el mínimo en todas, y lo extra, a la de tasa más alta."
 }

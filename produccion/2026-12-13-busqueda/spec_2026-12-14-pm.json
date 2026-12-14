@@ -62,5 +62,7 @@
    "b": "¿Te han cobrado mora? Responde sí o no.",
    "supuestos": "Pago de $300 hecho 10 días después de la fecha límite: cargo por pago tardío de $15 e interés de mora de 3 % mensual por 10 días sobre $300 ($3): $18 de más. Cargos y tasa ilustrativos; cambian por banco y país."
   }
- ]
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Pagaste tarde la tarjeta? Esto te cuesta. Un pago de trescientos, diez días tarde, termina en trescientos dieciocho: quince de cargo por pago tardío y tres de interés de mora. Y además queda en tu historial. Anota la fecha límite y programa el pago automático. Mándaselo a quien siempre paga tarde."
 }

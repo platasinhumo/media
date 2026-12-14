@@ -35,8 +35,8 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - 24-nov: experimentos definidos a partir de la línea base (ver METRICAS.md).
 
 
-## E5 · Voz narrada: mujer vs hombre vs sin voz (serie de búsqueda, TikTok 7:00 p. m., 18-dic al 31-dic)
-- Pedido por el dueño el 13-dic: usar las dos voces y ver cuál funciona mejor. Pares `ef_dora` (mujer), impares `em_alex` (hombre). Línea base sin voz: los videos de las 7:00 p. m. del 14 al 17-dic.
+## E5 · Voz narrada: mujer vs hombre vs sin voz (serie de búsqueda, TikTok 7:00 p. m., 14-dic al 31-dic)
+- Pedido por el dueño el 13-dic: usar las dos voces y ver cuál funciona mejor. Pares `ef_dora` (mujer), impares `em_alex` (hombre). Línea base sin voz: los videos de las 12:00 del mismo periodo (TikTok). El dueño pidió no esperar: la voz arrancó el 14-dic.
 - Métrica que manda: segundos vistos promedio y % visto (a 72 h); secundarias: guardados, compartidos, seguidores nuevos y comentarios.
 - Lectura: 5-ene-2027 (~7 videos por voz). Gana una voz si su mediana de segundos vistos supera a la otra y a la línea base sin voz en 25 % o más; si no hay diferencia clara, se siguen alternando.
 - Limitación: no se puede saber si a los hombres les gusta una voz y a las mujeres otra hasta tener 100 seguidores (TikTok no muestra edad ni sexo antes). Cuando se pueda, revisar el público de cada voz en TikTok Studio.

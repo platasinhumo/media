@@ -56,5 +56,7 @@
    "b": "¿A qué tasa está tu tarjeta? Dinos el %.",
    "supuestos": "Deuda de $3.000 pagada en 24 cuotas fijas. A: 2,5 % mensual, cuota $167,74, intereses $1.025,72. B: compra de cartera al 1,5 % mensual, cuota $149,77, intereses $594,54. Diferencia: $431,19. Sin seguros ni comisiones. Tasas ilustrativas; cambian por banco y país."
   }
- ]
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Tu tarjeta está llena? Mira esto. Debes tres mil, a veinticuatro cuotas. Al dos punto cinco por ciento mensual pagas mil veintiséis de intereses. Si la pasas a otro banco al uno punto cinco, quinientos noventa y cinco. Te ahorras cuatrocientos treinta y uno. Eso sí, no vuelvas a llenar la tarjeta."
 }

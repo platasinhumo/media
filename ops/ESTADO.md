@@ -24,7 +24,7 @@ Diaria desde el 14-dic (tarea “Plata Sin Humo · sesión NUBE diaria (1:40 pm)
 - 25-oct al 12-nov: Metricool + Chrome + TikTok Studio + Business Suite (retirado).
 
 ## Pendientes
-- Voz aprobada por el dueño (13-dic, le gustaron las dos voces Kokoro): desde el 18-dic la serie de búsqueda va con voz, pares mujer e impares hombre (E5). Los videos de las 7 p. m. del 14 al 17-dic ya están hechos sin voz y son la línea base.
+- Voz aprobada por el dueño (13-dic, le gustaron las dos voces Kokoro): desde el 14-dic la serie de búsqueda va con voz, pares mujer e impares hombre (E5). Los mp4 de las 7 p. m. del 14 al 17-dic ya tienen voz; la línea base sin voz son los videos de las 12:00.
 - Claude (diaria desde el 14-dic): programar en TikTok 7:00 p. m. los videos ya hechos y alojados de la serie de búsqueda 15, 16 y 17-dic (`produccion/2026-12-13-busqueda/copys.json`, estado “pendiente”) a medida que se liberen cupos. El 14-dic 7 p. m. ya está programado. Producir la serie de búsqueda desde el 18-dic.
 - Dueño: elegir herramienta de lista de correo cuando haya tracción (no antes de 1.000 seguidores en TikTok).
 - Claude (martes 15-dic): mirada temprana a E2 (9 al 12-dic con 72 h: segundos vistos y % visto vs v3). El horizonte de las 12:00 ya está cubierto hasta el 22-dic. Lectura completa de E2 el 22-dic. Revisar si algún otro TikTok queda con <10 vistas a 24 h como el del 11-dic.
