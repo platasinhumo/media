@@ -1,0 +1,48 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "Fecha de corte: compra mejor",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "COMPRA EL DÍA DEL CORTE",
+   "lineas": [
+    ["Compra", "$600"],
+    ["Días para pagar", "20"],
+    ["Interés si no pagas todo", "$15"]
+   ],
+   "total": ["PAGAS", 615],
+   "sello": "SOLO 20 DÍAS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Días sin interés:",
+   "filas": [
+    ["El día del corte", "20", false],
+    ["Un día después", "49", true]
+   ],
+   "nota": "Misma compra, 29 días más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para usar la fecha de corte:",
+   "pasos": [
+    "Busca el corte en tu extracto.",
+    "Compra grande, justo después.",
+    "Paga el total en la fecha límite."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien no sabe su fecha de corte.",
+   "b": "¿Sabes tu fecha de corte? Responde sí o no.",
+   "supuestos": "Ciclo de 30 días y fecha de pago 20 días después del corte. Comprando el día del corte tienes 20 días para pagar sin interés; el día siguiente, 49. Si no pagas el total, interés de 2,5 % mensual sobre $600 por un mes: $15. Fechas y tasa ilustrativas; cambian por banco."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Sabes cuál es tu fecha de corte? Importa más de lo que crees. Si compras el mismo día del corte, tienes solo veinte días para pagar sin intereses. Si compras un día después, tienes cuarenta y nueve. Misma compra, veintinueve días más. Busca el corte en tu extracto, haz las compras grandes justo después y paga el total a tiempo."
+}

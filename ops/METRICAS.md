@@ -2,6 +2,24 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Mirada temprana E2 · martes 15-dic-2026 (TikTok, métricas Buffer al 15-dic 13:57 UTC)
+Script: `produccion/2026-12-15-nube/metricas_15dic.py`. Con 72 h solo hay 3 videos v4 (9 al 11-dic); la lectura formal es el 22-dic.
+
+| TikTok | Posts | Media | Mediana | Máx. | Seg. vistos (mediana) | % visto (mediana) |
+|---|---|---|---|---|---|---|
+| v3, 1 a 8-dic (31,7 s) | 8 | 124 | 104 | 231 | 1,43 | 4,5 % |
+| v4 con 72 h, 9 a 11-dic | 3 | 123 | 170 | 198 | 1,78 | 8,0 % |
+| v4 9 a 14-dic (incluye <72 h) | 6 | 153 | 155 | 298 | 1,90 | 8,3 % |
+
+YouTube (1 al 12-dic, 11 posts): 306 vistas (~28 por post), 1 me gusta. Instagram (11 posts): 37 vistas, 14 reacciones, 0 compartidos, 0 guardados, 0 seguidores.
+Interacción TikTok 1 al 14-dic: 10 me gusta, 1 comentario (quiz del 12-dic), **0 compartidos**. Guardados y seguidores por post: no los da Buffer.
+Top 5 TikTok (72 h): remesas 231 (“¿Mandas plata a tu casa?”) · regalos a cuotas 198 (“Pagas esta Navidad hasta 2027”) · plata quieta 192 · matrícula 170 (“¿Cuál pagas tú?”) · préstamo en app 145.
+Señal de voz (E5, n=1, 21 h): el de búsqueda del 14-dic con voz (mora) lleva 80 vistas y **3,09 s vistos (13 % visto)**, el mejor dato de segundos vistos de diciembre.
+Anomalía: el TikTok del 11-dic (domicilios, recibo/ink) sigue con 1 vista a los 4 días; los otros v4 con fondo ink (14-dic, 140 vistas) salieron normales, así que el fondo ink no basta como explicación.
+
+**Cifra clave:** v4 casi duplica el % visto (4,5 % → 8,3 %) y sube la mediana de vistas (104 → 155), pero los segundos vistos siguen en ~1,9 s y hay 0 compartidos por cuarta semana.
+**Decisión:** no se cambia nada a mitad de semana. E3 (gancho) arranca mañana 16-dic como estaba; E2 se lee completo el 22-dic. Como la métrica que manda (compartidos + guardados por 1.000 vistas) sigue en 0, si el 22-dic E2 no la mueve, el cambio grande siguiente es llevar la voz a los videos de las 12:00 (adelantar la segunda parte de E5) en vez de E4. Se espera ver el 22-dic: segundos vistos > 2,5 s en v4 y algún compartido.
+
 ## Lectura con el navegador · domingo 13-dic-2026 (TikTok Studio, datos que Buffer no da)
 - **Seguidores TikTok: 33 en total** (+1 en 7 días). TikTok no muestra edad, país ni horas activas por debajo de 100 seguidores.
 - Últimos 7 días: 1.800 vistas (−5,9 %), 4 me gusta, 1 comentario, **0 compartidos**, 1 visita al perfil.

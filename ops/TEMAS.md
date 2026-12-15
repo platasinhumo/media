@@ -65,6 +65,14 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 21-dic · Viajes · reserva 3 noches a $80 → $342 con impuestos, limpieza y servicio (43 % más) · recibo/verde (programado, E3-B, fuera de deuda)
 - 22-dic · Gastos · plataforma $10/mes vs $100/año: $20; equilibrio a 10 meses · quiz/crema (programado, E3-A, fuera de deuda)
 
+Serie de búsqueda (TikTok 7 p. m., con voz):
+- 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
+- 15-dic · Deuda · compra de cartera $3.000: $1.026 vs $595 de intereses · voz hombre
+- 16-dic · Crédito · 2 % mensual = 26,8 % efectivo anual · voz mujer
+- 17-dic · Deuda · avalancha vs bola de nieve: $95 · quiz/crema, voz hombre
+- 18-dic · Tarjeta · fecha de corte: 20 vs 49 días sin interés · recibo/crema, voz mujer (producido)
+- 19-dic · Crédito · libranza 1,2 % vs libre inversión 2 %, $5.000 a 36: $1.187 vs $2.062 · quiz/verde, voz hombre (producido)
+
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
 Sin tocar todavía: “mejora tu historial” con tarjetas, gota a gota (parecido al préstamo en app del 1-dic; no antes del 22-dic), leasing vs crédito, arriendo vs compra, cuota de manejo de cuenta de ahorros, cesantías/aguinaldo, útiles escolares a cuotas, cuesta de enero.

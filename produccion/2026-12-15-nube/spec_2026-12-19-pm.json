@@ -1,0 +1,46 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Libranza: ¿te conviene?",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "$5.000 a 36 cuotas. ¿Cuál cuesta menos?",
+   "opciones": [
+    {"letra": "A", "titulo": "Libre inversión", "detalle": "2 % mensual"},
+    {"letra": "B", "titulo": "Libranza", "detalle": "1,2 % mensual"}
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Pagas de intereses:",
+   "filas": [
+    ["A · Libre inversión", 2061.91, false],
+    ["B · Libranza", 1187.0, true]
+   ],
+   "nota": "Libranza: $875 menos."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pide la tasa efectiva anual.",
+    "Suma seguros y comisiones.",
+    "Mira cuánto te queda libre."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a pedir un préstamo.",
+   "b": "¿Tu empresa tiene libranza? Responde sí o no.",
+   "supuestos": "Préstamo de $5.000 a 36 cuotas fijas. Libranza al 1,2 % mensual: cuota $171,86 e intereses $1.187,00. Libre inversión al 2 % mensual: cuota $196,16 e intereses $2.061,91. Sin seguros ni comisiones. Tasas ilustrativas; cambian por banco, empresa y país."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Te ofrecieron un préstamo de libranza? Mira la diferencia. Cinco mil a treinta y seis cuotas. Con libre inversión al dos por ciento mensual pagas dos mil sesenta y dos de intereses. Con libranza al uno coma dos, mil ciento ochenta y siete. Son ochocientos setenta y cinco menos. Eso sí: la cuota sale directo de tu nómina. Pide la tasa efectiva anual antes de firmar."
+}

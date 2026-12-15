@@ -28,6 +28,7 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - Instagram y YouTube se mantienen mientras no cuesten nada; no se optimizan para ellos.
 
 ## Registro
+- 15-dic (nube): mirada temprana a E2: v4 sube el % visto (4,5 % → 8,3 %) y la mediana (104 → 155) pero los segundos vistos siguen en ~1,9 s y 0 compartidos. Sin cambios: E3 arranca el 16-dic. Primer video con voz (14-dic pm): 3,09 s vistos. Si E2 no mueve la métrica que manda el 22-dic, candidato a cambio grande: voz en los videos de las 12:00 antes que E4.
 - 8-dic (nube): lectura de E1. Mediana TikTok 103 (1 a 5-dic) vs 285 (24 a 30-nov), 0 compartidos, ~2 s vistos. Confundido con el paso a 31,7 s (28 a 30-nov ya tenía mediana 139). E1 sin ganador; la regla 1 sigue vigente. Dos semanas sin mejorar la métrica que manda → el cambio grande es E2 (v4), que arranca el 9-dic como estaba. 12 al 15-dic producidos alternando quiz/recibo.
 - 1-dic (chat, con el dueño): E2 pasa a ser formato v4 vs v3. Motivo: la gente mira 1–3 s (se va en el primer cuadro, que era quieto) y el feed se veía todo naranja. La prueba de gancho pasa a E3 y la de “largo del video” sale (v4 ya es más corto con el mismo tiempo de lectura por escena). El 8-dic ya estaba programado con v3 y gancho A: cuenta como v3.
 - 1-dic: E1 en curso (sin datos a 72 h todavía). Revisión 17–28 nov: mediana TikTok 230, 0 compartidos; retención promedio <3,5 s. E2 arranca el 8-dic (día par = A, afirmación con cifra).
