@@ -1,0 +1,62 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "Vivienda: ¿15 o 20 años?",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Crédito de vivienda de $50.000. ¿Qué plazo?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "15 años",
+     "detalle": "cuota $600"
+    },
+    {
+     "letra": "B",
+     "titulo": "20 años",
+     "detalle": "cuota $551"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Pagas de intereses:",
+   "filas": [
+    [
+     "A · 15 años",
+     58015.13,
+     true
+    ],
+    [
+     "B · 20 años",
+     82130.34,
+     false
+    ]
+   ],
+   "nota": "20 años: $24.115 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de elegir plazo:",
+   "pasos": [
+    "Elige la cuota más alta que aguantes.",
+    "Abona a capital cuando puedas.",
+    "Pide abonar a plazo, no a cuota."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a comprar casa.",
+   "b": "¿A cuántos años es tu crédito? Responde con el número.",
+   "supuestos": "Crédito de $50.000 al 1 % mensual, cuota fija. 15 años (180 cuotas): cuota $600,08 e intereses $58.015,13. 20 años (240 cuotas): cuota $550,54 e intereses $82.130,34. Diferencia: $49,54 de cuota y $24.115,21 de intereses. Sin seguros. Tasa ilustrativa; cambia por banco y país."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Crédito de vivienda a quince o a veinte años? Cincuenta mil al uno por ciento mensual. A quince años la cuota es de seiscientos; a veinte, quinientos cincuenta y uno. Parecen cincuenta de diferencia, pero en intereses son veinticuatro mil ciento quince más a veinte años. Elige la cuota más alta que puedas pagar con tranquilidad."
+}

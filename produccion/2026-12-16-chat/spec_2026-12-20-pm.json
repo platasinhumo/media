@@ -1,0 +1,68 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "¿Cuánto rinde un CDT?",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "CDT · $5.000 A 1 AÑO",
+   "lineas": [
+    [
+     "Inviertes",
+     "$5.000"
+    ],
+    [
+     "Tasa",
+     "9 % EA"
+    ],
+    [
+     "Plazo",
+     "360 días"
+    ]
+   ],
+   "total": [
+    "GANAS",
+    450
+   ],
+   "sello": "9 VECES MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "En un año ganas:",
+   "filas": [
+    [
+     "Cuenta de ahorros",
+     "$50",
+     false
+    ],
+    [
+     "CDT o plazo fijo",
+     "$450",
+     true
+    ]
+   ],
+   "nota": "Misma plata, $400 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de abrirlo:",
+   "pasos": [
+    "Compara la tasa efectiva anual.",
+    "No toques esa plata en el plazo.",
+    "Pregunta qué pasa al vencer."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene plata quieta.",
+   "b": "¿Tienes un CDT? Responde sí o no.",
+   "supuestos": "$5.000 a 360 días. CDT o plazo fijo al 9 % efectivo anual: $450 de rendimiento. Cuenta de ahorros al 1 % efectivo anual: $50. Antes de impuestos y retenciones. Tasas ilustrativas; cambian por banco, plazo y país."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Cuánto rinde un CDT? Hagamos la cuenta. Cinco mil a un año en un CDT al nueve por ciento efectivo anual te dan cuatrocientos cincuenta. La misma plata en la cuenta de ahorros al uno por ciento, solo cincuenta. Son cuatrocientos más sin hacer nada distinto. Compara la tasa efectiva anual y no saques la plata antes del plazo."
+}
