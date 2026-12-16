@@ -1,0 +1,44 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Trampa #2: el preaprobado",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Te llegó un preaprobado de $3.000. ¿A cuántas cuotas?",
+   "opciones": [
+    {"letra": "A", "titulo": "36 cuotas", "detalle": "$118 al mes"},
+    {"letra": "B", "titulo": "12 cuotas", "detalle": "$284 al mes"}
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Devuelves en total:",
+   "filas": [
+    ["A · 36 cuotas", 4237, false],
+    ["B · 12 cuotas", 3404, true]
+   ],
+   "nota": "La cuota baja te cuesta $833."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de aceptar:",
+   "pasos": [
+    "Pregunta el total, no la cuota.",
+    "Elige el plazo más corto que pagues.",
+    "Si no lo necesitas, no lo aceptes."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #3.",
+   "b": "¿Te ha llegado un preaprobado? Responde sí o no.",
+   "supuestos": "Crédito de $3.000 al 2 % mensual (26,8 % efectivo anual), cuota fija. 36 cuotas de $117,70: devuelves $4.237,15 ($1.237,15 de intereses). 12 cuotas de $283,68: devuelves $3.404,15 ($404,15). Diferencia: $833. Sin seguros ni comisiones. Tasa ilustrativa; cambia por banco y país."
+  }
+ ]
+}
