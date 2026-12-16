@@ -64,6 +64,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 20-dic · Banco · cuenta de ahorros con cuota de manejo $5 + 2 retiros $2: $108 al año, $540 en 5 años · quiz/ink (programado, E3-A, fuera de deuda)
 - 21-dic · Viajes · reserva 3 noches a $80 → $342 con impuestos, limpieza y servicio (43 % más) · recibo/verde (programado, E3-B, fuera de deuda)
 - 22-dic · Gastos · plataforma $10/mes vs $100/año: $20; equilibrio a 10 meses · quiz/crema (programado, E3-A, fuera de deuda)
+- 23-dic · Crédito · Trampa del banco #1: abono de $2.000 a cuota $4.416 vs a plazo $3.548 de intereses (14 meses menos) · recibo/ink (IG y YT programados, E4)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
@@ -72,6 +73,8 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 17-dic · Deuda · avalancha vs bola de nieve: $95 · quiz/crema, voz hombre
 - 18-dic · Tarjeta · fecha de corte: 20 vs 49 días sin interés · recibo/crema, voz mujer (producido)
 - 19-dic · Crédito · libranza 1,2 % vs libre inversión 2 %, $5.000 a 36: $1.187 vs $2.062 · quiz/verde, voz hombre (producido)
+- 20-dic · Ahorro · CDT/plazo fijo $5.000 a 1 año: 9 % = $450 vs ahorros 1 % = $50 · recibo/verde, voz mujer (producido)
+- 21-dic · Vivienda · $50.000 al 1 %: 15 años $58.015 vs 20 años $82.130 de intereses · quiz/ink, voz hombre (producido)
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
