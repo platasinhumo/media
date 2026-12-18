@@ -39,3 +39,8 @@ Diaria desde el 14-dic (tarea “Plata Sin Humo · sesión NUBE diaria (1:40 pm)
 - Claude (martes 22-dic): lectura completa de E2 (v4 9 al 15-dic vs v3) y primera de E3. Revisar si algún otro TikTok queda con <10 vistas como el del 11-dic (al 15-dic sigue con 1 vista; los demás v4 están bien).
 - Claude: producir el video de las 12:00 desde el 23-dic con E4 (serie numerada). Medir las vistas por búsqueda del 19-dic (retiro de efectivo) contra los demás cuando tenga 7 días.
 - Dueño (solo si algún día falla `create_post` con URL): reconectar Buffer con permiso de subir archivos (`upload_asset` hoy pide permisos adicionales).
+
+## 18-dic-2026 (chat) · Portadas
+- El dueño vio en el perfil de TikTok portadas vacías o cortadas. Causa: el frame 0 era el inicio de la animación y el gancho iba en y=190, que la cuadrícula (3:4) recorta.
+- Arreglo de fondo: `psh_v4.py` antepone 0,6 s de portada; TikTok e Instagram con `thumbnailOffset 0`. Regla en OPERACION.md (Producción y Publicación).
+- Lo ya programado (18→24-dic y 18/19-pm) se rehízo con portada: `v/AAAA-MM-DD-c.mp4` y los posts de Buffer se editaron para usar esos archivos. Lo ya publicado no se puede cambiar por API.

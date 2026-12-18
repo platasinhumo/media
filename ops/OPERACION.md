@@ -58,6 +58,7 @@ El objetivo es crecer hasta que el medio se monetice. Cada sesión deja el siste
   - `quiz`: pregunta con dos opciones A/B que entran desde los lados y “Comenta A o B antes de ver la respuesta”; luego la respuesta con cifras que corren. Escenas: quiz → revela → pasos → cta. Es el formato que pide comentarios.
   - Si se agrega un formato nuevo, va como función `esc_*` en `psh_v4.py` y con un ejemplo en `kit/ejemplos_v4/`.
 - **Fondos (rotan): verde #0F3D2E → crema #F2EEE6 → ink #121212.** El naranja #FF5B1F es acento (cifras, sello, opción, barra), no fondo. Así el feed deja de ser un bloque naranja. Archivo 600–900.
+- **Portada (regla dura, 18-dic-2026):** el primer fotograma es la portada en las 3 redes. `psh_v4.py` antepone 0,6 s de portada (gancho grande y centrado, chip PLATA SIN HUMO, subtítulo = la pregunta del quiz o `portada.sub` del spec). Todo el texto va entre y 420 y 1500 porque la cuadrícula del perfil recorta a 3:4 (y 240–1680). Si el gancho no sirve como portada, pon `"portada": {"texto": "…", "sub": "…"}` en el spec. Revisa el fotograma 0 recortado a 3:4 antes de publicar. Motivo: el dueño vio el 18-dic portadas vacías o cortadas en el perfil de TikTok (el frame 0 tenía el recibo a medio entrar y el gancho arriba).
 - **Movimiento desde el frame 0** (regla dura): algo tiene que estar entrando o corriendo en el primer segundo (el recibo sube, las opciones entran, las cifras cuentan). Nada de cuadros quietos al inicio.
 - Duración: 4 escenas, ~20–23 s en total.
 - **Toda cifra se calcula con código** (guarda el script de cálculo junto al spec) y se explica en la slide de supuestos. Moneda genérica “$”. Nada inventado. Aviso: “Contenido educativo, no es asesoría financiera personalizada.”
@@ -75,12 +76,12 @@ El objetivo es crecer hasta que el medio se monetice. Cada sesión deja el siste
 
 ## Publicación (Buffer, `create_post`)
 Comunes: `mode customScheduled`, `dueAt "AAAA-MM-DDT12:00:00-05:00"`, `schedulingType automatic`, `assets [{video:{url}}]`.
-- TikTok: `metadata.tiktok {title (≤90 car.), isAiGenerated:false}`. Texto: gancho + 1 frase + pregunta para comentar + aviso educativo + 4–5 hashtags.
-- Instagram: `metadata.instagram {type:"reel", shouldShareToFeed:true, isAiGenerated:false}`, `assets[0].video.metadata.thumbnailOffset 1000`. Texto: 2–4 frases + llamado a compartir con alguien concreto + pregunta + aviso + 5 hashtags.
+- TikTok: `metadata.tiktok {title (≤90 car.), isAiGenerated:false}`, `assets[0].video.metadata.thumbnailOffset 0`. Texto: gancho + 1 frase + pregunta para comentar + aviso educativo + 4–5 hashtags.
+- Instagram: `metadata.instagram {type:"reel", shouldShareToFeed:true, isAiGenerated:false}`, `assets[0].video.metadata.thumbnailOffset 0` (la portada). Texto: 2–4 frases + llamado a compartir con alguien concreto + pregunta + aviso + 5 hashtags.
 - YouTube: `metadata.youtube {type:"short", title (≤90), categoryId:"27", privacy:"public", madeForKids:false}`. Texto: resumen con cifras + supuestos + aviso + hashtags.
 - **Títulos de búsqueda (13-dic-2026):** el título de TikTok y el de YouTube empiezan con la frase que la gente escribe en el buscador (“retiro de efectivo con tarjeta de crédito”, “cuenta de ahorros sin cuota de manejo”, “plan anual o mensual”), seguida de la cifra. Motivo: en TikTok el 6,5 % de las vistas llega por búsqueda y se concentra en un tema viejo que sigue sumando; un video encontrable sigue trayendo vistas después de su prueba inicial. El texto del post sigue abriendo con el gancho (no cambia la variable de E3) y menciona la frase de búsqueda en la segunda oración.
 - Los gráficos hechos con código no se marcan como IA.
-- Después de crear, confirma que cada post quedó `scheduled` y que Buffer leyó la duración del video (assets[0].video.durationMs coincide con la suma de `dur` del spec, ~20.000–23.000 con v4).
+- Después de crear, confirma que cada post quedó `scheduled` y que Buffer leyó la duración del video (assets[0].video.durationMs coincide con la suma de `dur` del spec + 600 ms de portada).
 
 ## Hashtags base
 #finanzaspersonales #educacionfinanciera #platasinhumo + 2 del tema (#tarjetadecredito, #deudas, #credito, #ahorro, #bancos, #prestamos, #inversion…).

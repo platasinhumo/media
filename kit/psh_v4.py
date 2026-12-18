@@ -97,6 +97,40 @@ def chrome(d, fg, progress):
     d.text((M, 1560), "PLATA SIN HUMO", font=f, fill=fg)
 
 
+# ---------- portada (18-dic-2026) ----------
+# El primer fotograma es la portada en TikTok (por defecto), Reels (thumbnailOffset 0) y Shorts.
+# Antes el frame 0 tenía el recibo/opciones a medio entrar y el gancho arriba (y=190), que la
+# cuadrícula del perfil recorta (muestra 3:4 = y 240..1680). Ahora: 0,6 s de portada con el gancho
+# grande y centrado, todo entre y 420 y 1500; el texto crece apenas (sí hay movimiento desde el frame 0).
+COVER_S = 0.6
+
+
+def portada(fondo, texto, sub=None, t=0.0):
+    im, d, bg, fg, acc = base(fondo)
+    z = 1 + 0.03 * ease(t / COVER_S)
+    f = font(int(132 * z), 900)
+    ls = wrap(d, texto, f, W - 2 * M)
+    while len(ls) > 4 and f.size > 90:
+        f = font(f.size - 8, 900); ls = wrap(d, texto, f, W - 2 * M)
+    lh = int(f.size * 1.08)
+    fs = font(60, 800)
+    ss = wrap(d, sub, fs, W - 2 * M) if sub else []
+    h = len(ls) * lh + (40 + len(ss) * 72 if ss else 0)
+    y = int(930 - h / 2)
+    d.rounded_rectangle((M, y - 110, M + 360, y - 46), radius=32, fill=ORANGE)
+    d.text((M + 28, y - 98), "PLATA SIN HUMO", font=font(32, 900), fill=INK)
+    for ln in ls:
+        d.text((M, y), ln, font=f, fill=fg)
+        y += lh
+    if ss:
+        d.rectangle((M, y + 34, M + 160, y + 42), fill=acc)
+        y += 70
+        for ln in ss:
+            d.text((M, y), ln, font=fs, fill=acc)
+            y += 72
+    return im
+
+
 # ---------- escenas ----------
 def esc_recibo(s, t, fondo):
     im, d, bg, fg, acc = base(fondo)
@@ -280,9 +314,15 @@ def musica(total, seed, ticks):
 def main():
     fondo = SPEC.get("fondo", "verde")
     escenas = SPEC["escenas"]
-    total = sum(e["dur"] for e in escenas)
     tmp = tempfile.mkdtemp(prefix="psh4_")
     n, t0, prev, ticks = 0, 0.0, None, []
+    pt = SPEC.get("portada", {})
+    for k in range(int(COVER_S * FPS)):
+        prev = portada(pt.get("fondo", fondo), pt.get("texto", SPEC["hook"]), pt.get("sub", escenas[0].get("pregunta") or escenas[0].get("titulo")), k / FPS)
+        prev.save(os.path.join(tmp, f"f{n:05d}.jpg"), quality=90)
+        n += 1
+    t0 = COVER_S
+    total = COVER_S + sum(e["dur"] for e in escenas)
     for e in escenas:
         if e["type"] == "recibo":
             ticks += [t0 + 0.35 + 0.45 * i for i in range(len(e["lineas"]))]
