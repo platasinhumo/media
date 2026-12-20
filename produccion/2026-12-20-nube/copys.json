@@ -1,10 +1,18 @@
 {
  "2026-12-26": {
-  "estado": "pendiente: producido y alojado el 20-dic; sin programar (Buffer conectado a otra cuenta). Programar TikTok 12:00, Instagram 12:00, YouTube 9:45 p. m. (escalonado). durationMs esperado 23600.",
+  "estado": "programado el 20-dic: TikTok 12:00 (6b28438f544619e1603abacd), Instagram 12:00 (6b284393e5e3a1422b28a854), YouTube 9:45 p. m. (6b2843960a2e7b2b4298d458)",
   "tt_title": "Seguro del préstamo: con seguro incluido pagas $360 más en 24 cuotas",
   "tt": "Trampa del banco #4: el seguro. En un préstamo de $5.000 a 24 cuotas, el seguro “incluido” sube la cuota de $258 a $273: pagas $360 más. ¿Te incluyeron un seguro sin preguntarte? Responde sí o no. Sigue para la trampa 5. Cifras ilustrativas. Contenido educativo, no es asesoría financiera personalizada. #finanzaspersonales #educacionfinanciera #platasinhumo #prestamos #credito",
   "ig": "Trampa del banco 4: el seguro que viene “incluido” en el préstamo. $5.000 a 24 cuotas: sin seguro pagas $6.202; con un seguro de $15 al mes, $6.562. Son $360 más y la tasa real pasa de 23,9 % a 31,4 % efectivo anual. Pregunta si es obligatorio y compáralo con tu propia póliza. Mándaselo a quien va a pedir un préstamo. ¿Te incluyeron un seguro sin preguntarte? Sigue para la trampa 5. Cifras ilustrativas. Contenido educativo, no es asesoría financiera personalizada.\n#finanzaspersonales #educacionfinanciera #platasinhumo #prestamos #credito",
   "yt_title": "Seguro del préstamo: $360 más en 24 cuotas (trampa del banco #4)",
   "yt": "Préstamo de $5.000 al 1,8 % mensual (23,9 % efectivo anual) a 24 cuotas fijas de $258,40: pagas $6.201,70. Con un seguro voluntario de $15 al mes la cuota sube a $273,40: pagas $6.561,70 ($360 más), equivalente a 31,4 % efectivo anual. Cifras ilustrativas; cambian por banco y país. Trampas del banco #4, sigue para la #5. Contenido educativo, no es asesoría financiera personalizada. #finanzaspersonales #educacionfinanciera #platasinhumo #prestamos #credito"
+ },
+ "2026-12-27": {
+  "estado": "programado el 20-dic: TikTok 12:00 (6b2844781ade8fa540c39e93), Instagram 12:00 (6b28447c0a2e7b2b42992e72), YouTube 10:00 p. m. (6b284480544619e1603b3d2b)",
+  "tema": "Trampa #5: compra de $400 a 36 cuotas por defecto al 2,3 % = $593"
+ },
+ "2026-12-22-pm": {
+  "estado": "programado el 20-dic: TikTok 7 p. m. (6b284483776224d708054053), voz mujer",
+  "tema": "fondo de emergencia: $800 de gastos, 3 meses $2.400 / 6 meses $4.800; $100 al mes = 24 meses"
  }
 }
