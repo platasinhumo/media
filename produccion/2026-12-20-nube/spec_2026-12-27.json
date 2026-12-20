@@ -1,0 +1,47 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "Trampa #5: las 36 cuotas",
+ "portada": {"texto": "Trampa #5: las 36 cuotas", "sub": "¿A cuántas cuotas quedó tu compra?"},
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "COMPRA CON TARJETA",
+   "lineas": [
+    ["Compra", "$400"],
+    ["Cuotas (por defecto)", "36"],
+    ["Interés", "2,3 %/mes"]
+   ],
+   "total": ["PAGAS", 593],
+   "sello": "TRAMPA #5"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "La misma compra de $400:",
+   "filas": [
+    ["A 36 cuotas", "$593", false],
+    ["A 1 cuota", "$400", true]
+   ],
+   "nota": "Nadie te preguntó: $193 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Al pagar con tarjeta:",
+   "pasos": [
+    "Di el número de cuotas.",
+    "Revisa el comprobante.",
+    "Cámbialo en la app si quedó mal."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #6.",
+   "b": "¿A cuántas cuotas quedó tu última compra? Responde con el número.",
+   "supuestos": "Compra de $400 con tarjeta de crédito al 2,3 % mensual (31,4 % efectivo anual). A 36 cuotas de $16,46: pagas $592,53 ($192,53 de intereses). A 1 cuota, pagando el total en la fecha de pago, no hay intereses: $400. Tasa ilustrativa; cambia por banco y país."
+  }
+ ]
+}

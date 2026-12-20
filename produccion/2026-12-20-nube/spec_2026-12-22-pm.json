@@ -1,0 +1,49 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Fondo de emergencia: ¿cuánto?",
+ "portada": {"texto": "Fondo de emergencia: ¿cuánto?", "sub": "Si gastas $800 al mes"},
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "FONDO DE EMERGENCIA",
+   "lineas": [
+    ["Gastos al mes", "$800"],
+    ["Mínimo", "3 meses"],
+    ["Ideal", "6 meses"]
+   ],
+   "total": ["META", 2400],
+   "sello": "EMPIEZA CON $100"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Ahorrando $100 al mes:",
+   "filas": [
+    ["3 meses: $2.400", "24 meses", true],
+    ["6 meses: $4.800", "48 meses", false]
+   ],
+   "nota": "Empieza por la meta de 3."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Cómo armarlo:",
+   "pasos": [
+    "Suma tus gastos fijos del mes.",
+    "Ahorra apenas te pagan.",
+    "Guárdalo aparte, no en tu cuenta."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien vive al día.",
+   "b": "¿Tienes fondo de emergencia? Responde sí o no.",
+   "supuestos": "Gastos fijos de $800 al mes. Fondo mínimo de 3 meses ($2.400) e ideal de 6 meses ($4.800). Ahorrando $100 al mes, sin contar rendimientos: 24 y 48 meses. Cifras ilustrativas."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Cuánto necesitas en tu fondo de emergencia? Si gastas ochocientos al mes, la meta mínima son tres meses: dos mil cuatrocientos. Lo ideal son seis meses: cuatro mil ochocientos. Ahorrando cien al mes llegas a la primera meta en veinticuatro meses. Empieza por ahí, ahorra apenas te pagan y guarda esa plata aparte, no en la cuenta de todos los días."
+}
