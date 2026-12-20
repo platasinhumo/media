@@ -67,6 +67,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 23-dic · Crédito · Trampa del banco #1: abono de $2.000 a cuota $4.416 vs a plazo $3.548 de intereses (14 meses menos) · recibo/ink (IG y YT programados, E4)
 - 24-dic · Crédito · Trampa del banco #2: preaprobado $3.000 al 2 %: 36 cuotas $4.237 vs 12 cuotas $3.404 ($833) · quiz/verde (producido, E4)
 - 25-dic · Tarjeta · Trampa del banco #3: tarjeta “gratis” el año 1, luego $13/mes = $624 en 5 años · recibo/crema (producido, E4)
+- 26-dic · Crédito · Trampa del banco #4: seguro “incluido” $15/mes en préstamo $5.000 a 24 cuotas = $360 más (23,9 % → 31,4 % EA) · quiz/ink (producido, E4)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer

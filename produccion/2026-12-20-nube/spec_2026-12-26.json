@@ -1,0 +1,44 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "Trampa #4: el seguro",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Te prestan $5.000 a 24 cuotas. ¿Cuál firmas?",
+   "opciones": [
+    {"letra": "A", "titulo": "Cuota $273", "detalle": "seguro incluido"},
+    {"letra": "B", "titulo": "Cuota $258", "detalle": "sin ese seguro"}
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Pagas en total:",
+   "filas": [
+    ["A · con seguro", 6562, false],
+    ["B · sin seguro", 6202, true]
+   ],
+   "nota": "El seguro te cuesta $360."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pregunta si es obligatorio.",
+    "Compáralo con tu propia póliza.",
+    "Pide la cuota sin seguros."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #5.",
+   "b": "¿Te incluyeron un seguro sin preguntarte? Responde sí o no.",
+   "supuestos": "Préstamo de $5.000 al 1,8 % mensual (23,9 % efectivo anual) a 24 cuotas fijas de $258,40: pagas $6.201,70. Con un seguro voluntario de $15 al mes la cuota sube a $273,40: pagas $6.561,70 ($360 más), equivalente a 31,4 % efectivo anual. Cifras ilustrativas; cambian por banco y país."
+  }
+ ]
+}
