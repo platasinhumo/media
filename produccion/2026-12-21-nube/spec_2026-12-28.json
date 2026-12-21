@@ -1,0 +1,60 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "Trampa #6: bajarte la cuota",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Te ofrecen bajar la cuota. ¿Cuál pagas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Sigues igual",
+     "detalle": "12 de $258"
+    },
+    {
+     "letra": "B",
+     "titulo": "Refinancias",
+     "detalle": "36 de $105"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Te falta pagar:",
+   "filas": [
+    [
+     "A · sigues igual",
+     3101,
+     true
+    ],
+    [
+     "B · refinancias",
+     3783,
+     false
+    ]
+   ],
+   "nota": "La cuota baja te cuesta $682."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de aceptar:",
+   "pasos": [
+    "Pregunta el total a pagar.",
+    "Cuenta las cuotas que te suman.",
+    "Si refinancias, al menor plazo."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para más trampas del banco.",
+   "b": "¿Te han llamado a bajarte la cuota? Responde sí o no.",
+   "supuestos": "Préstamo de $5.000 al 1,8 % mensual a 24 cuotas de $258,40. Tras 12 cuotas el saldo es $2.766,58. Seguir igual: 12 cuotas más, $3.100,85. Refinanciar el saldo a 36 cuotas a la misma tasa: cuota $105,09 y $3.783,07 ($682 más y 24 meses más). Sin comisiones. Tasa ilustrativa."
+  }
+ ]
+}

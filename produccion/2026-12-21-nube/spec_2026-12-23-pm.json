@@ -1,0 +1,66 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Cuánto me prestan con mi sueldo",
+ "portada": {
+  "texto": "¿Cuánto me prestan con mi sueldo?",
+  "sub": "Si ganas $1.500 al mes"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Ganas $1.500. ¿Qué cuota eliges?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$600 al mes",
+     "detalle": "40 % del sueldo"
+    },
+    {
+     "letra": "B",
+     "titulo": "$450 al mes",
+     "detalle": "30 % del sueldo"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Te prestan a 5 años:",
+   "filas": [
+    [
+     "A · cuota $600",
+     23628,
+     false
+    ],
+    [
+     "B · cuota $450",
+     17721,
+     true
+    ]
+   ],
+   "nota": "Con B te quedan $1.050."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pedirlo:",
+   "pasos": [
+    "Suma todas tus cuotas actuales.",
+    "Que no pasen del 30 %.",
+    "Pide el total, no solo la cuota."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a pedir un crédito.",
+   "b": "¿Qué % de tu sueldo se va en cuotas? Responde con el número.",
+   "supuestos": "Sueldo de $1.500 al mes. Préstamo a 60 cuotas fijas al 1,5 % mensual (19,6 % efectivo anual). Cuota de $450 (30 %): te prestan $17.721,12. Cuota de $600 (40 %): $23.628,16. Sin seguros ni comisiones. El 30 % es una regla general. Tasa ilustrativa."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Cuánto te presta el banco con tu sueldo? Si ganas mil quinientos y aceptas una cuota de seiscientos, el cuarenta por ciento, te prestan unos veintitrés mil seiscientos a cinco años. Con una cuota de cuatrocientos cincuenta, el treinta por ciento, unos diecisiete mil setecientos. La diferencia es lo que te queda para vivir: mil cincuenta en vez de novecientos. Suma todas tus cuotas antes de pedir otro crédito."
+}
