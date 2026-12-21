@@ -69,6 +69,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 25-dic · Tarjeta · Trampa del banco #3: tarjeta “gratis” el año 1, luego $13/mes = $624 en 5 años · recibo/crema (programado, E4)
 - 26-dic · Crédito · Trampa del banco #4: seguro “incluido” $15/mes en préstamo $5.000 a 24 cuotas = $360 más (23,9 % → 31,4 % EA) · quiz/ink (programado, E4)
 - 27-dic · Tarjeta · Trampa del banco #5: compra de $400 a 36 cuotas por defecto al 2,3 % = $593 ($193 más) · recibo/verde (programado, E4)
+- 28-dic · Crédito · Trampa del banco #6: refinanciar para bajar la cuota: saldo $2.767, 12 cuotas de $258 = $3.101 vs 36 de $105 = $3.783 ($682 más) · quiz/crema (programado, E4)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
@@ -80,6 +81,7 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 20-dic · Ahorro · CDT/plazo fijo $5.000 a 1 año: 9 % = $450 vs ahorros 1 % = $50 · recibo/verde, voz mujer (producido)
 - 21-dic · Vivienda · $50.000 al 1 %: 15 años $58.015 vs 20 años $82.130 de intereses · quiz/ink, voz hombre (programado)
 - 22-dic · Ahorro · fondo de emergencia: gastos $800, 3 meses $2.400 / 6 meses $4.800; $100 al mes = 24 meses · recibo/ink, voz mujer (programado)
+- 23-dic · Crédito · cuánto me prestan con mi sueldo: $1.500, cuota 30 % = $17.721 vs 40 % = $23.628 (60 cuotas al 1,5 %) · quiz/verde, voz hombre (programado)
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.
