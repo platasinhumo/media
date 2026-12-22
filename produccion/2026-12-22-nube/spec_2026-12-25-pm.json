@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Intereses a las cesantías",
+ "portada": {
+  "texto": "En enero tu empresa te debe pagar",
+  "cifra": "$480.000",
+  "abajo": "si ganas $4 millones"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Ganas $4 millones y entraste en julio. ¿Cuánto te pagan?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$240.000",
+     "detalle": "la mitad"
+    },
+    {
+     "letra": "B",
+     "titulo": "$120.000",
+     "detalle": "la cuarta parte"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Te pagan de intereses:",
+   "filas": [
+    [
+     "Todo el año",
+     480000,
+     false
+    ],
+    [
+     "B · desde julio",
+     120000,
+     true
+    ]
+   ],
+   "nota": "Medio año paga la cuarta parte."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "En enero revisa:",
+   "pasos": [
+    "Plazo: 31 de enero.",
+    "Que llegue a tu cuenta.",
+    "Si no llega, reclama por escrito."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien trabaja con contrato.",
+   "b": "¿Tu empresa te los paga a tiempo? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Intereses a las cesantías: 12 % anual sobre las cesantías, proporcional a los días (Ley 52 de 1975), a más tardar el 31 de enero. Salario de $4.000.000. Año completo: cesantías $4.000.000, intereses $480.000. Del 1 de julio al 31 de diciembre: cesantías $2.000.000 x 12 % x 180/360 = $120.000. No aplica a salario integral."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "En enero tu empresa te tiene que pagar los intereses de tus cesantías. Son el doce por ciento al año. Si ganas cuatro millones y trabajaste todo el año, son cuatrocientos ochenta mil. Pero si entraste en julio no es la mitad: son ciento veinte mil. El plazo es el treinta y uno de enero. Si no llega, reclama."
+}

@@ -1,0 +1,71 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Firmaste como codeudor",
+ "portada": {
+  "texto": "Fuiste codeudor y ahora debes",
+  "cifra": "$2.205",
+  "abajo": "sin recibir nada"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "PRÉSTAMO DE TU HIJO",
+   "lineas": [
+    [
+     "Le prestan",
+     "$3.000"
+    ],
+    [
+     "Cuotas pagadas",
+     "12 de 36"
+    ],
+    [
+     "Dejó de pagar",
+     "mes 13"
+    ]
+   ],
+   "total": [
+    "TÚ DEBES",
+    2205
+   ],
+   "sello": "ERES CODEUDOR"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que firmaste:",
+   "filas": [
+    [
+     "Recibiste",
+     "$0",
+     false
+    ],
+    [
+     "Te pueden cobrar",
+     "$2.205",
+     true
+    ]
+   ],
+   "nota": "Más los intereses de mora."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Mira si tú podrías pagarlo.",
+    "Pide copia de lo que firmas.",
+    "Revisa cada mes si pagó."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien le pidieron la firma.",
+   "b": "¿Has sido codeudor de alguien? Responde sí o no.",
+   "supuestos": "Préstamo de $3.000 al 1,8 % mensual (23,9 % efectivo anual) a 36 cuotas de $114. Tras 12 cuotas pagadas el saldo es $2.205, sin mora, seguros ni gastos de cobranza. El codeudor solidario responde por la deuda completa; lee tu contrato, las reglas cambian por país. Tasa ilustrativa."
+  }
+ ]
+}

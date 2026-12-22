@@ -281,7 +281,7 @@ def esc_compara(s, t, fondo):
         cf = INK if hi or fondo != "crema" else CREMA
         if w > W - 2 * M - 10:
             d.text((M + 44, y + 40), lab, font=font(58, 800), fill=cf)
-            fv = font(140, 900)
+            fv = fit(d, val, W - 2 * M - 88, 140)  # que la cifra larga no toque el borde
             d.text((W - M - 44 - d.textlength(val, font=fv), y + 95), val, font=fv, fill=cf)
         y += 305
     if s.get("nota") and t > 1.2:
