@@ -6,15 +6,15 @@
   {
    "type": "recibo",
    "dur": 7.0,
-   "titulo_recibo": "ABONAS $2.000 EXTRA",
+   "titulo_recibo": "ABONAS $4 MILLONES",
    "lineas": [
     [
      "Préstamo",
-     "$10.000"
+     "$20.000.000"
     ],
     [
      "Cuota",
-     "$254"
+     "$507.869"
     ],
     [
      "El banco baja",
@@ -23,7 +23,7 @@
    ],
    "total": [
     "INTERESES",
-    4416.06
+    8832113
    ],
    "sello": "TRAMPA #1"
   },
@@ -34,16 +34,16 @@
    "filas": [
     [
      "Abono a cuota",
-     "$4.416",
+     "$8.832.113",
      false
     ],
     [
      "Abono a plazo",
-     "$3.548",
+     "$7.096.357",
      true
     ]
    ],
-   "nota": "$868 menos y 14 meses antes."
+   "nota": "$1.735.756 menos y 14 meses antes."
   },
   {
    "type": "pasos",
@@ -60,14 +60,14 @@
    "dur": 5.0,
    "a": "Sigue para la trampa #2.",
    "b": "¿Te preguntaron cómo abonar? Responde sí o no.",
-   "supuestos": "Préstamo de $10.000 a 60 cuotas al 1,5 % mensual (cuota $253,93). Abono extra de $2.000 con la cuota 12 (saldo $8.644,57 → $6.644,57). Reducir cuota: nueva cuota $195,18 por 48 meses, intereses $4.416,06. Reducir plazo: misma cuota, 34 cuotas más, intereses $3.548,18. Tasa ilustrativa; las reglas de abono cambian por banco y país."
+   "supuestos": "En pesos colombianos. Préstamo de $20.000.000 a 60 cuotas al 1,5 % mensual (cuota $507.869). Abono extra de $4.000.000 con la cuota 12 (saldo $17.289.142 → $13.289.142). Reducir cuota: $390.369 por 48 meses, intereses $8.832.113. Reducir plazo: misma cuota, 34 cuotas más, intereses $7.096.357. Tasa ilustrativa; las reglas cambian por entidad."
   }
  ],
  "portada": {
   "texto": "Abonaste a tu préstamo y perdiste",
-  "cifra": "$868",
+  "cifra": "$1,7 millones",
   "abajo": "Trampa del banco #1"
  },
  "voz": "ef_dora",
- "narracion": "Abonaste a tu préstamo y el banco te bajó la cuota. Esa es la trampa. En un préstamo de diez mil, un abono de dos mil para bajar la cuota te deja pagando cuatro mil cuatrocientos de intereses. Si pides reducir el plazo, pagas tres mil quinientos y terminas catorce meses antes. Cuando abones, di: a capital y a plazo."
+ "narracion": "Abonaste a tu préstamo y el banco te bajó la cuota. Esa es la trampa. En un préstamo de veinte millones, un abono de cuatro millones para bajar la cuota te deja pagando ocho millones ochocientos de intereses. Si pides reducir el plazo, pagas siete millones cien y terminas catorce meses antes. Cuando abones, di: a capital y a plazo."
 }

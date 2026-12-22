@@ -20,13 +20,14 @@ Regla: una variable a la vez, una semana por experimento, decisión con datos de
 | E3 · 16 a 22-dic | Gancho (dentro de v4) | Afirmación con cifra (“Pagas esta Navidad hasta 2027”) | Pregunta directa (“¿Cuál pagas tú?”) | Días pares A, impares B; mediana de vistas a 72 h |
 | E4 · 22 a 28-dic | Formato de serie | Post suelto | Serie numerada (“Trampas del banco #1, #2…”) con cierre “sigue para la #N” | Seguidores nuevos |
 
-| E6 · 22 a 28-dic (junto con E4, solo TikTok) | Escala de las cifras | “$” genérico a escala de dólar: 22, 23, 25 y 27-dic 12:00 | Pesos colombianos (“$15 millones”): 24, 26 y 28-dic 12:00; 22, 23 y 24-dic 7 p. m. | Comparar primero los de las 12:00 entre sí: segundos vistos, comentarios y compartidos. Martes 29-dic (los del 26 en adelante aún sin 72 h) y cierre el 5-ene |
+| E6 · 22 a 28-dic (junto con E4, solo TikTok) | Paquete nuevo: pesos colombianos, portada v5, arranque sin vacío, voz | Los videos del 14 al 21-dic (genéricos) | Los 10 videos del 22 al 28-dic, todos en pesos | Segundos vistos (base 2,10 s sin voz, 2,61 s con voz), compartidos (base 0), comentarios. Primera lectura 29-dic, cierre 5-ene |
 
-Todos los de E6 comparten portada v5, arranque sin vacío y voz; contra las semanas anteriores cambian varias cosas a la vez, así que esa comparación dice si el paquete funciona, no cuál pieza. E4 (serie) queda mezclado con E6: leerlo solo por seguidores nuevos.
+El grupo genérico de E6 se eliminó el 22-dic por decisión del dueño, así que E6 dice si el paquete funciona, no cuál pieza. Para aislar los pesos, comparar los de las 7 p. m. nuevos con los de las 7 p. m. del 14 al 21-dic, que ya tenían voz. E4 (serie) queda mezclado con E6: leerlo solo por seguidores nuevos.
 
 Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts con más compartidos+guardados (o vistas, si no hay) reciben variantes con otro ángulo y otra portada.
 
 ## Punto de decisión · martes 5-ene-2027 (lo decide el dueño)
+- **Fase 2 (cuenta en dólares para hispanos en Estados Unidos)** solo si hay 3 videos con más de 1.000 vistas y al menos 5 compartidos cada uno. En cada revisión de martes, reportar cuántos van.
 - **Seguir igual** si algún video pasa de 1.000 vistas o si compartidos+guardados por 1.000 vistas se triplican frente a la línea base.
 - **Cambiar de formato** (por ejemplo voz sintética narrando, o caras/avatares) si después de 4 experimentos la mediana de TikTok sigue por debajo de 300 y no hay compartidos.
 - Instagram y YouTube se mantienen mientras no cuesten nada; no se optimizan para ellos.

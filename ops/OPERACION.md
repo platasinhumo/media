@@ -24,7 +24,7 @@ IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94
 - **Arranque:** el kit ya muestra la primera escena armada al salir de la portada. No volver a dejar pantalla vacía.
 - **TikTok: `thumbnailOffset` 300**, no 0. Instagram sigue en 0.
 - **Voz en todos los videos de TikTok.** 7 p. m.: pares mujer, impares hombre. 12:00: al revés, para que cada día tenga las dos. La primera frase dice el problema, sin saludo.
-- **E6 (solo TikTok, hasta el 28-dic):** ver EXPERIMENTOS.md. Los de pesos dicen “En pesos colombianos” en supuestos y texto. Nada fuera del calendario de E6 pasa a pesos hasta que el dueño decida; del 25-dic 7 p. m. en adelante, “$” genérico.
+- **TikTok siempre en pesos colombianos** (decisión del dueño, 22-dic): montos que una persona en Colombia reconoce, tasas por debajo de la usura vigente y “En pesos colombianos” en supuestos y texto. Instagram y YouTube, “$” genérico: el video de las 12:00 se renderiza dos veces, `v/AAAA-MM-DD.mp4` (genérico) y `v/AAAA-MM-DD-co.mp4` (TikTok, en pesos y con voz).
 - Cifras oficiales (usura, tasas): solo con fuente y fecha en los supuestos y el texto.
 - Audiencia real: Colombia 91 %, 71 % de 45 años o más. Letra grande, frases completas, temas de esa edad (CDT, pensión, préstamos, seguros, ayudar a los hijos).
 

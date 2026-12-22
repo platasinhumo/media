@@ -1,10 +1,16 @@
 # Decisiones · Plata Sin Humo
 
+## 22-dic-2026, 10:10 a. m. · TikTok en pesos colombianos; cuenta en dólares como fase 2 (decidido por el dueño)
+- **Todo TikTok va en pesos colombianos** desde hoy 12:00, con cifras a escala real y “En pesos colombianos” en supuestos y texto. Reemplaza la regla de moneda genérica “$” solo en TikTok. Instagram y YouTube siguen con “$” genérico.
+- **Meta de fondo: vender un producto en dólares.** Esta cuenta es el laboratorio de formatos. El público en dólares (hispanos en Estados Unidos) va en una **cuenta nueva**, con cifras y temas de allá, porque un público ya formado no se muda cambiando la moneda del texto.
+- **Condición para abrir la fase 2: 3 videos con más de 1.000 vistas y al menos 5 compartidos cada uno.** Umbral propuesto por Claude y aceptado por el dueño; se revisa el 5-ene-2027. Antes de eso no se crea ninguna cuenta, y crearla siempre lo hace el dueño.
+- TikTok no paga por vistas en Colombia (su programa cubre ocho países, sin Colombia; consultado el 22-dic): el ingreso vendrá de producto propio, afiliados o marcas.
+
 ## 22-dic-2026 · Portada v5, arranque sin vacío, voz a las 12:00 y prueba en pesos
 - **Portada v5** (`portada.cifra` en el spec): texto corto + cifra gigante sobre un tiquete de papel + remate. La anterior era legible, pero era una frase sobre color plano: no mostraba cuánto le cuesta a la persona.
 - **Portadas que TikTok ignoró:** el 20-dic 12:00 y el 21-dic 7 p. m. salieron con un cuadro intermedio aunque iban con `thumbnailOffset 0`. Hipótesis: TikTok trata 0 como “sin elegir”. Desde hoy se usa **300** en TikTok. Verificar en el perfil.
 - **Corrección a lo dicho el 18-dic:** las portadas publicadas sí se pueden cambiar, en TikTok Studio (Publicaciones › lápiz › Editar la portada), una vez al día y durante unos 5 días en la práctica (Studio dice 7; las del 15 y 16-dic 12:00 ya estaban bloqueadas). Solo con navegador, no por API. Corregidas hoy: 16-pm, 17, 17-pm, 20 y 21-pm.
-- **E6, cifras a escala de pesos colombianos:** prueba solo en TikTok y en parte de los videos. La regla de moneda genérica “$” del proyecto sigue vigente fuera de la prueba; cambiarla del todo lo decide el dueño.
+- **E6, cifras a escala de pesos colombianos:** nació como prueba en parte de los videos; el mismo día el dueño la pasó a todo TikTok (ver arriba).
 - Instagram y YouTube no se tocaron: siguen con los videos `-c` y los originales, con cifras genéricas.
 
 ## 13-dic-2026 · Más volumen, búsqueda y voz

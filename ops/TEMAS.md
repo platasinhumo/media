@@ -84,7 +84,7 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 23-dic · Crédito · cuánto me prestan con mi sueldo: $1.500, cuota 30 % = $17.721 vs 40 % = $23.628 (60 cuotas al 1,5 %) · quiz/verde, voz hombre (programado)
 
 - 24-dic · Tarjeta · tasa de usura de diciembre 29,27 % EA (Superfinanciera): $3.000.000 = $64.875 al mes · recibo/crema, voz mujer (programado, E6 pesos)
-- Nota: en TikTok, 22-pm, 23-pm, 24, 26 y 28-dic salen en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py`).
+- Nota: en TikTok, todo desde el 22-dic 12:00 sale en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py` y `calculo_pesos_2.py`).
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
 De temporada (dic-ene, buen momento): prima de diciembre, regalos y compras navideñas, viajes de fin de año, cuesta de enero, matrícula, útiles escolares, impuestos/predial de enero.

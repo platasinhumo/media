@@ -1,7 +1,7 @@
 {
  "formato": "quiz",
  "fondo": "crema",
- "hook": "Pagar mes a mes te cuesta $20",
+ "hook": "Mes a mes te cuesta $40.000",
  "escenas": [
   {
    "type": "quiz",
@@ -11,12 +11,12 @@
     {
      "letra": "A",
      "titulo": "Mensual",
-     "detalle": "$10 al mes"
+     "detalle": "$20.000 al mes"
     },
     {
      "letra": "B",
      "titulo": "Anual",
-     "detalle": "$100 una vez"
+     "detalle": "$200.000 una vez"
     }
    ],
    "pide": "Comenta A o B."
@@ -28,12 +28,12 @@
    "filas": [
     [
      "A · Mensual",
-     120,
+     240000,
      false
     ],
     [
      "B · Anual",
-     100,
+     200000,
      true
     ]
    ],
@@ -54,14 +54,14 @@
    "dur": 5.0,
    "a": "Mándaselo a quien comparte plataformas contigo.",
    "b": "¿Cuántas plataformas pagas? Responde con el número.",
-   "supuestos": "A: $10 al mes durante 12 meses = $120. B: plan anual de $100: $20 menos. Con el anual pagas 10 meses de mensual; si la usas menos de 10 meses, el mensual sale más barato. Precios ilustrativos; cambian por plataforma y país."
+   "supuestos": "En pesos colombianos. A: $20.000 al mes durante 12 meses = $240.000. B: plan anual de $200.000: $40.000 menos. Con el anual pagas 10 meses de mensual; si la usas menos de 10 meses, el mensual sale más barato. Precios ilustrativos; cambian por plataforma."
   }
  ],
  "portada": {
   "texto": "Pagar mes a mes te cuesta",
-  "cifra": "+$20",
+  "cifra": "+$40.000",
   "abajo": "al año, por cada plataforma"
  },
  "voz": "em_alex",
- "narracion": "Pagar tu plataforma mes a mes te sale más caro. Diez al mes son ciento veinte al año. El plan anual cuesta cien: veinte menos por lo mismo. Pero ojo: si la usas menos de diez meses, te conviene el mensual. Antes de renovar, revisa cuántos meses la usas de verdad y cancela las que ya no abres."
+ "narracion": "Pagar tu plataforma mes a mes te sale más caro. Veinte mil al mes son doscientos cuarenta mil al año. El plan anual cuesta doscientos mil: cuarenta mil menos por lo mismo. Pero ojo: si la usas menos de diez meses, te conviene el mensual. Antes de renovar, revisa cuántos meses la usas de verdad y cancela las que ya no abres."
 }
