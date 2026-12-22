@@ -19,6 +19,15 @@ URL de los videos: `https://raw.githubusercontent.com/platasinhumo/media/main/v/
 
 IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. Facebook: fuera de Buffer (no hay cupo); ver DECISIONES.md.
 
+## Cambios del 22-dic-2026 (mandan sobre lo que diga más abajo)
+- **Portada v5 obligatoria:** `"portada": {"texto": "Tu tarjeta “gratis” te cuesta", "cifra": "$624", "abajo": "Trampa del banco #3"}`. La cifra es lo que la persona pierde, paga de más o gana. “$3,7 millones” se dibuja en dos pisos. Ejemplos en `produccion/2026-12-22-chat/`.
+- **Arranque:** el kit ya muestra la primera escena armada al salir de la portada. No volver a dejar pantalla vacía.
+- **TikTok: `thumbnailOffset` 300**, no 0. Instagram sigue en 0.
+- **Voz en todos los videos de TikTok.** 7 p. m.: pares mujer, impares hombre. 12:00: al revés, para que cada día tenga las dos. La primera frase dice el problema, sin saludo.
+- **E6 (solo TikTok, hasta el 28-dic):** ver EXPERIMENTOS.md. Los de pesos dicen “En pesos colombianos” en supuestos y texto. Nada fuera del calendario de E6 pasa a pesos hasta que el dueño decida; del 25-dic 7 p. m. en adelante, “$” genérico.
+- Cifras oficiales (usura, tasas): solo con fuente y fecha en los supuestos y el texto.
+- Audiencia real: Colombia 91 %, 71 % de 45 años o más. Letra grande, frases completas, temas de esa edad (CDT, pensión, préstamos, seguros, ayudar a los hijos).
+
 ## Cadencia (desde el 14-dic-2026, decidido por el dueño el 13-dic)
 - **Sesión diaria**, 1:40 p. m. hora Bogotá (antes martes y viernes). Motivo: más intentos (cada video recibe una prueba de 150–300 vistas en TikTok; más videos = más oportunidades de que uno despegue) y el tope de Buffer gratis (10 en cola por canal) obliga a reponer a diario.
 - **TikTok: 2 videos al día.** 12:00 p. m. = video del experimento en curso (lo mismo que va a Instagram y YouTube). **7:00 p. m. = serie de búsqueda** (solo TikTok): temas que la gente escribe en el buscador, con la frase de búsqueda como gancho en pantalla y al inicio del título. Ruta del mp4: `v/AAAA-MM-DD-pm.mp4`. Specs en `produccion/<carpeta>/spec_AAAA-MM-DD-pm.json`.

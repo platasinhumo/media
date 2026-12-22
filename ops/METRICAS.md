@@ -2,6 +2,31 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Revisión · martes 22-dic-2026 (hecha en chat a las 9:45 a. m.; NO repetirla en la sesión de la 1:40 p. m.)
+Script: `produccion/2026-12-22-chat/metricas_22dic.py` (Buffer) + TikTok Studio con el navegador.
+
+| TikTok | Posts | Media | Mediana | Máx. | Seg. vistos (mediana) | % visto |
+|---|---|---|---|---|---|---|
+| Videos de 17 s, 14 a 27-nov | 14 | 253 | 280 | 396 | 1,56 | 9,2 % |
+| v3, 28-nov a 8-dic (31,7 s) | 11 | 145 | 108 | 347 | 1,45 | 4,6 % |
+| E2: v4, 9 a 15-dic, 12:00 | 7 | 150 | 153 | 299 | 1,40 | 6,1 % |
+| Con voz, 14 a 21-dic, 7 p. m. (3 sin 72 h) | 8 | 134 | 115 | 309 | 2,61 | 11,3 % |
+| Sin voz, 14 a 21-dic, 12:00 (3 sin 72 h) | 8 | 131 | 129 | 181 | 2,10 | 9,1 % |
+
+46 videos desde el 14-nov: **0 compartidos**, 1 comentario. E3 (gancho): solo 3 videos con 72 h, sin diferencia legible; se cierra sin ganador.
+TikTok Studio, 14 a 20-dic: 3K vistas (+52 %, por publicar 2 al día), 35 seguidores (+1 desde el 16-dic), **0 visitas al perfil**, 99,7 % Para ti, 0,3 % búsqueda.
+Retención: Studio marca que la mayoría se va en el **segundo 2** (CDT y cuenta con cuota de manejo). El CDT (20-dic, 7 p. m.) hizo 309 vistas, 3,86 s y 4,1 % lo vio completo: el mejor de diciembre en segundos vistos.
+
+**Audiencia (TikTok Studio, dato nuevo): Colombia 90,9 %; 55+ años 48,4 %, 45–54 22,4 %, 35–44 10,6 %, 25–34 12,9 %, 18–24 5,7 %; hombres 62 %.**
+
+Lectura:
+- **Hipótesis principal: las cifras no le dicen nada a quien las ve.** Con “$” genérico a escala de dólar, un colombiano lee “tu cuenta te cobra $108 al año” como 108 pesos. El 91 % de la audiencia es colombiana.
+- **Arranque:** después de la portada había casi 1 s de pantalla vacía, justo antes del segundo 2.
+- **La voz ayuda** a retener (2,61 s contra 2,10 s, +24 %; umbral de E5 = 25 %, n chico), no a las vistas todavía.
+- Más volumen suma vistas, no seguidores.
+
+**Decisión:** cambio grande desde hoy 12:00: portada v5, arranque sin vacío, voz también a las 12:00 y E6 (cifras a escala de pesos). Ver EXPERIMENTOS.md y DECISIONES.md. Se lee el martes 29-dic.
+
 ## Mirada temprana E2 · martes 15-dic-2026 (TikTok, métricas Buffer al 15-dic 13:57 UTC)
 Script: `produccion/2026-12-15-nube/metricas_15dic.py`. Con 72 h solo hay 3 videos v4 (9 al 11-dic); la lectura formal es el 22-dic.
 

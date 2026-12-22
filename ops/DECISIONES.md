@@ -1,5 +1,12 @@
 # Decisiones · Plata Sin Humo
 
+## 22-dic-2026 · Portada v5, arranque sin vacío, voz a las 12:00 y prueba en pesos
+- **Portada v5** (`portada.cifra` en el spec): texto corto + cifra gigante sobre un tiquete de papel + remate. La anterior era legible, pero era una frase sobre color plano: no mostraba cuánto le cuesta a la persona.
+- **Portadas que TikTok ignoró:** el 20-dic 12:00 y el 21-dic 7 p. m. salieron con un cuadro intermedio aunque iban con `thumbnailOffset 0`. Hipótesis: TikTok trata 0 como “sin elegir”. Desde hoy se usa **300** en TikTok. Verificar en el perfil.
+- **Corrección a lo dicho el 18-dic:** las portadas publicadas sí se pueden cambiar, en TikTok Studio (Publicaciones › lápiz › Editar la portada), una vez al día y durante unos 5 días en la práctica (Studio dice 7; las del 15 y 16-dic 12:00 ya estaban bloqueadas). Solo con navegador, no por API. Corregidas hoy: 16-pm, 17, 17-pm, 20 y 21-pm.
+- **E6, cifras a escala de pesos colombianos:** prueba solo en TikTok y en parte de los videos. La regla de moneda genérica “$” del proyecto sigue vigente fuera de la prueba; cambiarla del todo lo decide el dueño.
+- Instagram y YouTube no se tocaron: siguen con los videos `-c` y los originales, con cifras genéricas.
+
 ## 13-dic-2026 · Más volumen, búsqueda y voz
 Datos (TikTok Studio, 13-dic): 33 seguidores, 0 compartidos en 7 semanas, ~2 s vistos por video, 6,5 % del tráfico por búsqueda (concentrado en un tema viejo que sigue sumando). Tres semanas sin mejorar la métrica que manda.
 Decidido por el dueño: (1) sesión diaria y 2 videos al día en TikTok; (2) serie de búsqueda a las 7:00 p. m.; (3) adelantar la prueba de voz narrada (sin esperar al 5-ene); (4) compartir los Reels de Instagram en la página de Facebook, si Meta lo permite sin pasos manuales.

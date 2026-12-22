@@ -20,6 +20,10 @@ Regla: una variable a la vez, una semana por experimento, decisión con datos de
 | E3 · 16 a 22-dic | Gancho (dentro de v4) | Afirmación con cifra (“Pagas esta Navidad hasta 2027”) | Pregunta directa (“¿Cuál pagas tú?”) | Días pares A, impares B; mediana de vistas a 72 h |
 | E4 · 22 a 28-dic | Formato de serie | Post suelto | Serie numerada (“Trampas del banco #1, #2…”) con cierre “sigue para la #N” | Seguidores nuevos |
 
+| E6 · 22 a 28-dic (junto con E4, solo TikTok) | Escala de las cifras | “$” genérico a escala de dólar: 22, 23, 25 y 27-dic 12:00 | Pesos colombianos (“$15 millones”): 24, 26 y 28-dic 12:00; 22, 23 y 24-dic 7 p. m. | Comparar primero los de las 12:00 entre sí: segundos vistos, comentarios y compartidos. Martes 29-dic (los del 26 en adelante aún sin 72 h) y cierre el 5-ene |
+
+Todos los de E6 comparten portada v5, arranque sin vacío y voz; contra las semanas anteriores cambian varias cosas a la vez, así que esa comparación dice si el paquete funciona, no cuál pieza. E4 (serie) queda mezclado con E6: leerlo solo por seguidores nuevos.
+
 Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts con más compartidos+guardados (o vistas, si no hay) reciben variantes con otro ángulo y otra portada.
 
 ## Punto de decisión · martes 5-ene-2027 (lo decide el dueño)
@@ -28,6 +32,7 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - Instagram y YouTube se mantienen mientras no cuesten nada; no se optimizan para ellos.
 
 ## Registro
+- 22-dic (chat): E2 leído: v4 no mejora con claridad (mediana 153 vs 108 de v3, segundos vistos iguales, 0 compartidos). E3 cerrado sin ganador (muestra insuficiente). Voz pasa a las 12:00 en TikTok. Arranca E6 por el dato de audiencia (91 % Colombia, 71 % de 45 años o más).
 - 15-dic (nube): mirada temprana a E2: v4 sube el % visto (4,5 % → 8,3 %) y la mediana (104 → 155) pero los segundos vistos siguen en ~1,9 s y 0 compartidos. Sin cambios: E3 arranca el 16-dic. Primer video con voz (14-dic pm): 3,09 s vistos. Si E2 no mueve la métrica que manda el 22-dic, candidato a cambio grande: voz en los videos de las 12:00 antes que E4.
 - 8-dic (nube): lectura de E1. Mediana TikTok 103 (1 a 5-dic) vs 285 (24 a 30-nov), 0 compartidos, ~2 s vistos. Confundido con el paso a 31,7 s (28 a 30-nov ya tenía mediana 139). E1 sin ganador; la regla 1 sigue vigente. Dos semanas sin mejorar la métrica que manda → el cambio grande es E2 (v4), que arranca el 9-dic como estaba. 12 al 15-dic producidos alternando quiz/recibo.
 - 1-dic (chat, con el dueño): E2 pasa a ser formato v4 vs v3. Motivo: la gente mira 1–3 s (se va en el primer cuadro, que era quieto) y el feed se veía todo naranja. La prueba de gancho pasa a E3 y la de “largo del video” sale (v4 ya es más corto con el mismo tiempo de lectura por escena). El 8-dic ya estaba programado con v3 y gancho A: cuenta como v3.
