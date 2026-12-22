@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Trampa del banco #1: tu abono",
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "ABONAS $2.000 EXTRA",
+   "lineas": [
+    [
+     "Préstamo",
+     "$10.000"
+    ],
+    [
+     "Cuota",
+     "$254"
+    ],
+    [
+     "El banco baja",
+     "la cuota"
+    ]
+   ],
+   "total": [
+    "INTERESES",
+    4416.06
+   ],
+   "sello": "TRAMPA #1"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Intereses totales:",
+   "filas": [
+    [
+     "Abono a cuota",
+     "$4.416",
+     false
+    ],
+    [
+     "Abono a plazo",
+     "$3.548",
+     true
+    ]
+   ],
+   "nota": "$868 menos y 14 meses antes."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Cuando abones:",
+   "pasos": [
+    "Pide abono a capital.",
+    "Di: reducir plazo.",
+    "Pide el plan de pagos nuevo."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #2.",
+   "b": "¿Te preguntaron cómo abonar? Responde sí o no.",
+   "supuestos": "Préstamo de $10.000 a 60 cuotas al 1,5 % mensual (cuota $253,93). Abono extra de $2.000 con la cuota 12 (saldo $8.644,57 → $6.644,57). Reducir cuota: nueva cuota $195,18 por 48 meses, intereses $4.416,06. Reducir plazo: misma cuota, 34 cuotas más, intereses $3.548,18. Tasa ilustrativa; las reglas de abono cambian por banco y país."
+  }
+ ],
+ "portada": {
+  "texto": "Abonaste a tu préstamo y perdiste",
+  "cifra": "$868",
+  "abajo": "Trampa del banco #1"
+ },
+ "voz": "ef_dora",
+ "narracion": "Abonaste a tu préstamo y el banco te bajó la cuota. Esa es la trampa. En un préstamo de diez mil, un abono de dos mil para bajar la cuota te deja pagando cuatro mil cuatrocientos de intereses. Si pides reducir el plazo, pagas tres mil quinientos y terminas catorce meses antes. Cuando abones, di: a capital y a plazo."
+}

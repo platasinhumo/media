@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "Tasa de usura: diciembre 2026",
+ "portada": {
+  "texto": "Lo máximo que te pueden cobrar hoy",
+  "cifra": "29,27 %",
+  "abajo": "Tasa de usura: diciembre"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU TARJETA EN DICIEMBRE",
+   "lineas": [
+    [
+     "Debes",
+     "$3.000.000"
+    ],
+    [
+     "Tope al año",
+     "29,27 %"
+    ],
+    [
+     "Tope al mes",
+     "2,16 %"
+    ]
+   ],
+   "total": [
+    "INTERÉS",
+    64875
+   ],
+   "sello": "EN UN SOLO MES"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Tasa de usura:",
+   "filas": [
+    [
+     "Noviembre",
+     "28,34 %",
+     false
+    ],
+    [
+     "Diciembre",
+     "29,27 %",
+     true
+    ]
+   ],
+   "nota": "Es el tope legal en Colombia."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Revisa tu extracto:",
+   "pasos": [
+    "Busca la tasa efectiva anual.",
+    "Compárala con 29,27 %.",
+    "Si es más alta, reclama."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien paga con tarjeta.",
+   "b": "¿Qué tasa te cobra tu tarjeta? Responde con el número.",
+   "supuestos": "En pesos colombianos. Tasa de usura para crédito de consumo y ordinario, 1 al 31 de diciembre de 2026: 29,27 % efectivo anual (Superfinanciera, Resolución 1908 de 2026), igual a 2,16 % mensual. Interés de un mes sobre $3.000.000 a esa tasa: $64.875. El crédito de bajo monto y el productivo tienen otros topes."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Sabes cuánto es lo máximo que te pueden cobrar por tu tarjeta este mes? Se llama tasa de usura, y en diciembre es veintinueve coma veintisiete por ciento al año. Si debes tres millones, son casi sesenta y cinco mil de intereses en un solo mes. Mira tu extracto: si te cobran más que eso, reclama."
+}

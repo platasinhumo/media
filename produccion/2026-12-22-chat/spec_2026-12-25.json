@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "Trampa #3: la tarjeta gratis",
+ "portada": {
+  "texto": "Tu tarjeta “gratis” te cuesta",
+  "cifra": "$624",
+  "abajo": "Trampa del banco #3"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TARJETA SIN CUOTA",
+   "lineas": [
+    [
+     "Año 1",
+     "$0"
+    ],
+    [
+     "Desde el mes 13",
+     "$13/mes"
+    ],
+    [
+     "Años 2 a 5",
+     "48 meses"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    624
+   ],
+   "sello": "TRAMPA #3"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "En 5 años pagas:",
+   "filas": [
+    [
+     "Gratis el 1er año",
+     "$624",
+     false
+    ],
+    [
+     "Gratis siempre",
+     "$0",
+     true
+    ]
+   ],
+   "nota": "Y nadie te avisa en el mes 13."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pregunta el cobro del mes 13.",
+    "Pon una alarma en el mes 11.",
+    "Pide exonerarla o cancela."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #4.",
+   "b": "¿Tu tarjeta cobra cuota de manejo? Responde sí o no.",
+   "supuestos": "Tarjeta de crédito con cuota de manejo de $0 los primeros 12 meses y $13 al mes desde el mes 13. En 5 años: 48 meses x $13 = $624 ($156 al año). Sin contar intereses ni seguros. Cifras ilustrativas; las cuotas cambian por banco y país."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Tu tarjeta gratis no es gratis. El primer año no pagas nada, pero desde el mes trece te cobran trece al mes. En cinco años son seiscientos veinticuatro. Antes de firmar, pregunta cuánto cobra el mes trece. Pon una alarma en el mes once, y ese día pide que te la exoneren, o la cancelas."
+}

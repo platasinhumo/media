@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Trampa #2: el preaprobado",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Preaprobado de $15 millones. ¿A cuántas cuotas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "36 cuotas",
+     "detalle": "$569.757 al mes"
+    },
+    {
+     "letra": "B",
+     "titulo": "12 cuotas",
+     "detalle": "$1.401.030 al mes"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Devuelves en total:",
+   "filas": [
+    [
+     "A · 36 cuotas",
+     20511269,
+     false
+    ],
+    [
+     "B · 12 cuotas",
+     16812356,
+     true
+    ]
+   ],
+   "nota": "La cuota baja te cuesta $3.698.913."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de aceptar:",
+   "pasos": [
+    "Pregunta el total, no la cuota.",
+    "Elige el plazo más corto que pagues.",
+    "Si no lo necesitas, no lo aceptes."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #3.",
+   "b": "¿Te ha llegado un preaprobado? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Crédito de $15.000.000 al 1,8 % mensual (23,9 % efectivo anual), cuota fija. 36 cuotas de $569.757: devuelves $20.511.269. 12 cuotas de $1.401.030: devuelves $16.812.356. Diferencia: $3.698.913. Sin seguros ni comisiones. Tasa ilustrativa; cambia por entidad."
+  }
+ ],
+ "portada": {
+  "texto": "Ese preaprobado te cuesta",
+  "cifra": "$3,7 millones",
+  "abajo": "de más · Trampa #2"
+ },
+ "voz": "em_alex",
+ "narracion": "Te llegó un preaprobado de quince millones. A treinta y seis cuotas pagas quinientos setenta mil al mes, y se ve fácil. Pero devuelves veinte millones y medio. A doce cuotas devuelves dieciséis millones ochocientos. La cuota bajita te cuesta tres millones setecientos. Pregunta siempre el total, no la cuota."
+}

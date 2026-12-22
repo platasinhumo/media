@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "Trampa #4: el seguro",
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Te prestan $20 millones a 24 cuotas. ¿Cuál firmas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$1.093.617",
+     "detalle": "seguro incluido"
+    },
+    {
+     "letra": "B",
+     "titulo": "$1.033.617",
+     "detalle": "sin ese seguro"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Pagas en total:",
+   "filas": [
+    [
+     "A · con seguro",
+     26246801,
+     false
+    ],
+    [
+     "B · sin seguro",
+     24806801,
+     true
+    ]
+   ],
+   "nota": "El seguro te cuesta $1.440.000."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pregunta si es obligatorio.",
+    "Compáralo con tu propia póliza.",
+    "Pide la cuota sin seguros."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Sigue para la trampa #5.",
+   "b": "¿Te incluyeron un seguro sin preguntarte? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Préstamo de $20.000.000 al 1,8 % mensual (23,9 % efectivo anual) a 24 cuotas de $1.033.617: pagas $24.806.801. Con un seguro voluntario de $60.000 al mes pagas $26.246.801 ($1.440.000 más), equivalente a 31,4 % efectivo anual. Algunos seguros sí son exigidos: pregunta cuál. Cifras ilustrativas."
+  }
+ ],
+ "portada": {
+  "texto": "El seguro que nadie te explicó:",
+  "cifra": "$1.440.000",
+  "abajo": "Trampa del banco #4"
+ },
+ "voz": "em_alex",
+ "narracion": "Mira bien tu préstamo, porque puede traer un seguro que no pediste. En veinte millones a dos años, un seguro de sesenta mil al mes te cuesta un millón cuatrocientos cuarenta mil de más. Antes de firmar pregunta si es obligatorio, compáralo con tu propia póliza, y pide que te muestren la cuota sin seguros."
+}

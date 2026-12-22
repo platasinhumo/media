@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "Cuánto me prestan con mi sueldo",
+ "portada": {
+  "texto": "Si ganas $3 millones, te prestan unos",
+  "cifra": "$35 millones",
+  "abajo": "sin ahogarte con la cuota"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Ganas $3 millones. ¿Qué cuota eliges?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$1.200.000",
+     "detalle": "40 % del sueldo"
+    },
+    {
+     "letra": "B",
+     "titulo": "$900.000",
+     "detalle": "30 % del sueldo"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Te prestan a 5 años:",
+   "filas": [
+    [
+     "A · cuota $1.200.000",
+     47256323,
+     false
+    ],
+    [
+     "B · cuota $900.000",
+     35442242,
+     true
+    ]
+   ],
+   "nota": "Con B te quedan $2.100.000."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pedirlo:",
+   "pasos": [
+    "Suma todas tus cuotas actuales.",
+    "Que no pasen del 30 %.",
+    "Pide el total, no solo la cuota."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a pedir un crédito.",
+   "b": "¿Qué % de tu sueldo se va en cuotas? Responde con el número.",
+   "supuestos": "En pesos colombianos. Sueldo de $3.000.000 al mes. Préstamo a 60 cuotas fijas al 1,5 % mensual (19,6 % efectivo anual). Cuota de $900.000 (30 %): te prestan $35.442.242. Cuota de $1.200.000 (40 %): $47.256.323. Sin seguros ni comisiones. El 30 % es una regla general; cada entidad decide. Tasa ilustrativa."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Cuánto te presta el banco con tu sueldo? Si ganas tres millones y aceptas una cuota de un millón doscientos, te prestan unos cuarenta y siete millones a cinco años. Con una cuota de novecientos mil, unos treinta y cinco millones. La diferencia es lo que te queda para vivir. Suma todas tus cuotas: que no pasen del treinta por ciento."
+}

@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Fondo de emergencia: ¿cuánto?",
+ "portada": {
+  "texto": "Si gastas $2 millones al mes, ten guardados",
+  "cifra": "$6 millones",
+  "abajo": "Fondo de emergencia"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "FONDO DE EMERGENCIA",
+   "lineas": [
+    [
+     "Gastos al mes",
+     "$2.000.000"
+    ],
+    [
+     "Mínimo",
+     "3 meses"
+    ],
+    [
+     "Ideal",
+     "6 meses"
+    ]
+   ],
+   "total": [
+    "META",
+    6000000
+   ],
+   "sello": "EMPIEZA CON $250.000"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "$250.000 al mes:",
+   "filas": [
+    [
+     "3 meses: $6 millones",
+     "24 meses",
+     true
+    ],
+    [
+     "6 meses: $12 millones",
+     "48 meses",
+     false
+    ]
+   ],
+   "nota": "Empieza por 3 meses."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Cómo armarlo:",
+   "pasos": [
+    "Suma tus gastos fijos del mes.",
+    "Ahorra apenas te pagan.",
+    "Guárdalo aparte, no en tu cuenta."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien vive al día.",
+   "b": "¿Tienes fondo de emergencia? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Gastos fijos de $2.000.000 al mes. Fondo mínimo de 3 meses ($6.000.000) e ideal de 6 meses ($12.000.000). Ahorrando $250.000 al mes, sin contar rendimientos: 24 y 48 meses. Cifras ilustrativas."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Cuánta plata debes tener guardada para una emergencia? Si gastas dos millones al mes, mínimo seis millones: tres meses de gastos. Lo ideal son seis meses: doce millones. Guardando doscientos cincuenta mil al mes, llegas a la primera meta en dos años. Ahorra apenas te pagan, y guárdalo aparte, no en la cuenta de todos los días."
+}

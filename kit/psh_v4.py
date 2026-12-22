@@ -103,11 +103,55 @@ def chrome(d, fg, progress):
 # cuadrícula del perfil recorta (muestra 3:4 = y 240..1680). Ahora: 0,6 s de portada con el gancho
 # grande y centrado, todo entre y 420 y 1500; el texto crece apenas (sí hay movimiento desde el frame 0).
 COVER_S = 0.6
+# 22-dic-2026: la primera escena arranca adelantada y sin empuje, para que después de la portada no
+# haya casi un segundo de pantalla vacía (la gente se iba en el segundo 2).
+ADELANTO = {"quiz": 0.85, "recibo": 0.8}
 
 
-def portada(fondo, texto, sub=None, t=0.0):
+def portada(fondo, texto, sub=None, t=0.0, cifra=None, abajo=None):
+    """v5 (22-dic-2026): si el spec trae portada.cifra, la cifra va gigante sobre un tiquete de papel
+    (arriba = texto corto, abajo = remate). Sin cifra, usa la portada de solo texto."""
     im, d, bg, fg, acc = base(fondo)
     z = 1 + 0.03 * ease(t / COVER_S)
+    if cifra:
+        f = font(112, 900)
+        ls = wrap(d, texto, f, W - 2 * M)
+        while len(ls) > 3 and f.size > 84:
+            f = font(f.size - 6, 900); ls = wrap(d, texto, f, W - 2 * M)
+        lh = int(f.size * 1.08)
+        d.rounded_rectangle((M, 440, M + 360, 504), radius=32, fill=ORANGE)
+        d.text((M + 28, 452), "PLATA SIN HUMO", font=font(32, 900), fill=INK)
+        y = 550
+        for ln in ls:
+            d.text((M, y), ln, font=f, fill=fg); y += lh
+        # tiquete con la cifra, girado y a sangre
+        tw, th = 1000, 400
+        tk = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+        td = ImageDraw.Draw(tk)
+        td.rectangle((0, 22, tw, th - 22), fill="#FFFFFF" if fondo == "crema" else PAPEL)
+        for x in range(0, tw, 40):
+            col = "#FFFFFF" if fondo == "crema" else PAPEL
+            td.polygon([(x, 23), (x + 20, 0), (x + 40, 23)], fill=col)
+            td.polygon([(x, th - 23), (x + 20, th), (x + 40, th - 23)], fill=col)
+        def centrado(txt, fc, cy):
+            bb = td.textbbox((0, 0), txt, font=fc)
+            td.text(((tw - (bb[2] - bb[0])) / 2 - bb[0], cy - (bb[1] + bb[3]) / 2), txt, font=fc, fill=ORANGE)
+        if cifra.endswith(" millones"):  # "$3,7 millones" en dos pisos: la cifra manda
+            centrado(cifra[:-9], fit(td, cifra[:-9], tw - 90, 240 if "," in cifra else 290, 900, 90, 88), 148)
+            centrado("MILLONES", font(96 if "," in cifra else 104, 900, 88), 325)
+        else:
+            centrado(cifra, fit(td, cifra, tw - 90, 330, 900, 90, 88), th / 2)
+        if fondo == "crema":
+            sh = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); sh.paste((18, 18, 18, 255), (0, 0), tk.split()[3])
+            sh = sh.rotate(3, expand=True, resample=Image.BICUBIC)
+            im.paste(sh, ((W - sh.width) // 2 + 12, y + 34), sh)
+        k = int(tw * z), int(th * z)
+        tk = tk.resize(k, Image.LANCZOS).rotate(3, expand=True, resample=Image.BICUBIC)
+        im.paste(tk, ((W - tk.width) // 2, y + 20), tk)
+        y += 20 + 450 + 40
+        if abajo:
+            block(d, M, y, abajo, fit(d, abajo, W - 2 * M, 84, 900, 58), fg, lh=1.08)
+        return im
     f = font(int(132 * z), 900)
     ls = wrap(d, texto, f, W - 2 * M)
     while len(ls) > 4 and f.size > 90:
@@ -167,7 +211,7 @@ def esc_recibo(s, t, fondo):
     y += 40
     if t >= t_total:
         v = total[1] * ease((t - t_total) / 0.9)
-        fbig = font(124, 900, 66)
+        fbig = fit(d, money(total[1]), pw - 110 - d.textlength(total[0], font=font(66, 900, 66)), 124, 900, 60, 66)
         d.text((x0 + 40, y + 22), total[0], font=font(66, 900, 66), fill=INK)
         txt = money(v)
         d.text((x0 + pw - 40 - d.textlength(txt, font=fbig), y), txt, font=fbig, fill=INK)
@@ -217,7 +261,7 @@ def esc_revela(s, t, fondo):
             continue
         col = ORANGE if gana else fg
         d.text((M, y), lab, font=font(58, 800), fill=fg)
-        fb = font(220, 900)
+        fb = fit(d, money(v), W - 2 * M, 220)
         d.text((M - 8, y + 70), money(v * ease((t - ti) / 0.8)), font=fb, fill=col)
         y += 360
     if s.get("nota") and t > 1.6:
@@ -318,21 +362,22 @@ def main():
     n, t0, prev, ticks = 0, 0.0, None, []
     pt = SPEC.get("portada", {})
     for k in range(int(COVER_S * FPS)):
-        prev = portada(pt.get("fondo", fondo), pt.get("texto", SPEC["hook"]), pt.get("sub", escenas[0].get("pregunta") or escenas[0].get("titulo")), k / FPS)
+        prev = portada(pt.get("fondo", fondo), pt.get("texto", SPEC["hook"]), pt.get("sub", escenas[0].get("pregunta") or escenas[0].get("titulo")), k / FPS, pt.get("cifra"), pt.get("abajo"))
         prev.save(os.path.join(tmp, f"f{n:05d}.jpg"), quality=90)
         n += 1
     t0 = COVER_S
     total = COVER_S + sum(e["dur"] for e in escenas)
     for e in escenas:
         if e["type"] == "recibo":
-            ticks += [t0 + 0.35 + 0.45 * i for i in range(len(e["lineas"]))]
+            ticks += [max(0.0, t0 + 0.35 + 0.45 * i - (ADELANTO["recibo"] if e is escenas[0] else 0)) for i in range(len(e["lineas"]))]
         nf = int(round(e["dur"] * FPS))
         for k in range(nf):
             t = k / FPS
-            im = ESC[e["type"]](dict(e, hook=e.get("hook", SPEC["hook"])), t, e.get("fondo", fondo))
+            te = t + (ADELANTO.get(e["type"], 0) if e is escenas[0] else 0)
+            im = ESC[e["type"]](dict(e, hook=e.get("hook", SPEC["hook"])), te, e.get("fondo", fondo))
             d = ImageDraw.Draw(im)
             chrome(d, FONDOS[e.get("fondo", fondo)][1], (t0 + t) / total)
-            if prev is not None and k < 6:  # empuje corto entre escenas
+            if prev is not None and k < 6 and e is not escenas[0]:  # empuje corto entre escenas
                 p = ease(k / 6)
                 c = Image.new("RGB", (W, H))
                 c.paste(prev, (int(-W * p), 0))
