@@ -71,6 +71,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 27-dic · Tarjeta · Trampa del banco #5: compra de $400 a 36 cuotas por defecto al 2,3 % = $593 ($193 más) · recibo/verde (programado, E4)
 - 28-dic · Crédito · Trampa del banco #6: refinanciar para bajar la cuota: saldo $2.767, 12 cuotas de $258 = $3.101 vs 36 de $105 = $3.783 ($682 más) · quiz/crema (programado, E4)
 - 29-dic · Crédito · codeudor: préstamo a 36 cuotas al 1,8 %, 12 pagadas; te cobran $2.205 de $3.000 (TikTok: $8.819.633 de $12.000.000) · recibo/ink (programado)
+- 30-dic · Ahorro · cuánto dura el ahorro: $50.000 sacando $500 al mes, 100 meses en casa vs 177 al 9 % EA (TikTok: $100 millones y $1 millón) · quiz/verde (programado, fuera de deuda)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
@@ -85,7 +86,8 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 23-dic · Crédito · cuánto me prestan con mi sueldo: $1.500, cuota 30 % = $17.721 vs 40 % = $23.628 (60 cuotas al 1,5 %) · quiz/verde, voz hombre (programado)
 
 - 24-dic · Tarjeta · tasa de usura de diciembre 29,27 % EA (Superfinanciera): $3.000.000 = $64.875 al mes · recibo/crema, voz mujer (programado, E6 pesos)
-- 25-dic · Trabajo · intereses a las cesantías: sueldo $4.000.000 = $480.000 año completo, $120.000 si entraste en julio (Ley 52 de 1975) · quiz/verde, voz hombre (producido, fuera de deuda)
+- 25-dic · Trabajo · intereses a las cesantías: sueldo $4.000.000 = $480.000 año completo, $120.000 si entraste en julio (Ley 52 de 1975) · quiz/verde, voz hombre (programado, fuera de deuda)
+- 26-dic · Vivienda · cuánto sube el arriendo en 2027: $1.200.000 con 6,62 % (IPC nov-2026) = $79.440 al mes · recibo/crema, voz mujer (producido, fuera de deuda). En enero, con el IPC de cierre, cabe una actualización con el dato final
 - Nota: en TikTok, todo desde el 22-dic 12:00 sale en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py` y `calculo_pesos_2.py`).
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
