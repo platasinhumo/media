@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "¿Cuánto dura tu ahorro?",
+ "portada": {
+  "texto": "Guardar tus ahorros en casa te quita",
+  "cifra": "6 años",
+  "abajo": "de plata para vivir"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "$100 millones al 9 % anual, sacando $1 millón al mes:",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "8 años",
+     "detalle": "como en casa"
+    },
+    {
+     "letra": "B",
+     "titulo": "14 años",
+     "detalle": "6 años más"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Alcanzas a sacar:",
+   "filas": [
+    [
+     "En casa · 8 años",
+     100000000,
+     false
+    ],
+    [
+     "B · 14 años",
+     177000000,
+     true
+    ]
+   ],
+   "nota": "La misma plata, 6 años más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Si vives del ahorro:",
+   "pasos": [
+    "Compara tasas en varios bancos.",
+    "Divide: que no venza todo junto.",
+    "Confirma el seguro de depósitos."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien guarda plata en casa.",
+   "b": "¿Dónde guardas tus ahorros: casa o banco?",
+   "supuestos": "En pesos colombianos. $100.000.000 con retiros fijos de $1.000.000 al final de cada mes. En casa: 100 meses. Con el saldo al 9 % efectivo anual constante: 177 meses (14 años y 9 meses). Sin impuestos ni comisiones. Con inflación, $1.000.000 compra menos cada año. Un plazo fijo no deja retirar antes de vencer. Tasa ilustrativa."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Si guardas tus ahorros en la casa, se te acaban seis años antes. Mira: tienes cien millones y sacas un millón cada mes. En la casa te duran ocho años. En el banco, al nueve por ciento anual, te duran más de catorce. Es la misma plata. Eso sí, divídela, para que no venza toda al mismo tiempo."
+}

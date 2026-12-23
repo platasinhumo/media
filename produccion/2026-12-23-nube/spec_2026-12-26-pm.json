@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "¿Cuánto sube el arriendo?",
+ "portada": {
+  "texto": "Tu arriendo en 2027 puede subir",
+  "cifra": "$79.440",
+  "abajo": "al mes, si pagas $1,2 millones"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU ARRIENDO EN 2027",
+   "lineas": [
+    [
+     "Pagas hoy",
+     "$1.200.000"
+    ],
+    [
+     "Inflación",
+     "6,62 %"
+    ],
+    [
+     "Sube al mes",
+     "$79.440"
+    ]
+   ],
+   "total": [
+    "AL AÑO",
+    953280
+   ],
+   "sello": "TOPE APROXIMADO"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Arriendo al mes:",
+   "filas": [
+    [
+     "Hoy",
+     "$1.200.000",
+     false
+    ],
+    [
+     "Con el alza",
+     "$1.279.440",
+     true
+    ]
+   ],
+   "nota": "El dato final sale en enero."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Si te lo suben:",
+   "pasos": [
+    "Revisa si ya pasaron 12 meses.",
+    "Compara con la inflación de 2026.",
+    "Pide el aviso por escrito."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien vive en arriendo.",
+   "b": "¿Cuánto te subieron este año? Responde con el número.",
+   "supuestos": "En pesos colombianos. Vivienda urbana: cada 12 meses el alza no puede superar la inflación del año calendario anterior (Ley 820 de 2003, artículo 20). Inflación anual a noviembre de 2026: 6,62 % (DANE); la de todo 2026 se publica en enero y puede cambiar la cifra. $1.200.000 x 6,62 % = $79.440 al mes. No aplica a locales comerciales."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Cuánto te pueden subir el arriendo en dos mil veintisiete? En vivienda, la ley dice que no más que la inflación del año anterior. Con el último dato, seis coma sesenta y dos por ciento, un arriendo de un millón doscientos subiría casi ochenta mil al mes. El dato final sale en enero. Si te cobran más, pide que te lo expliquen por escrito."
+}
