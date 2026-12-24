@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "¿Te embargan la pensión?",
+ "portada": {
+  "texto": "Por una tarjeta, de tu pensión te embargan",
+  "cifra": "$0",
+  "abajo": "Pero hay dos excepciones"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Debes la tarjeta del banco. ¿Pueden embargar tu pensión?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Sí, la mitad",
+     "detalle": "$1.000.000"
+    },
+    {
+     "letra": "B",
+     "titulo": "No, nada",
+     "detalle": "$0"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "De $2 millones, hasta:",
+   "filas": [
+    [
+     "B · Banco o tarjeta",
+     0,
+     true
+    ],
+    [
+     "Cooperativa o alimentos",
+     1000000,
+     false
+    ]
+   ],
+   "nota": "Esas son las dos excepciones."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Si te la embargan:",
+   "pasos": [
+    "Pide copia de la orden.",
+    "Mira quién te cobra.",
+    "Busca un consultorio jurídico gratis."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a un pensionado.",
+   "b": "¿Sabías esto? Responde sí o no.",
+   "supuestos": "En Colombia, en pesos. Las pensiones son inembargables, salvo por pensiones alimenticias o créditos a favor de cooperativas (Ley 100 de 1993, artículo 134), hasta el 50 % (Código Sustantivo del Trabajo, artículo 344). Ejemplo: pensión de $2.000.000. La deuda no se borra: sigue con intereses y pueden perseguir otros bienes."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Te pueden embargar la pensión por deberle al banco? En Colombia, no. Si debes la tarjeta, de tu pensión no te pueden embargar nada. Hay dos excepciones: las cooperativas y la cuota de alimentos. Ahí te pueden quitar hasta la mitad. Pero ojo: la deuda sigue creciendo, y sí pueden ir por otros bienes. Si te la embargan, pide copia de la orden."
+}

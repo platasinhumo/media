@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "Lo que te cobra enero",
+ "portada": {
+  "texto": "Enero te va a cobrar",
+  "cifra": "$2 millones",
+  "abajo": "Prepárate desde hoy"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "CUENTA DE ENERO",
+   "lineas": [
+    [
+     "Matrícula",
+     "$900.000"
+    ],
+    [
+     "Útiles",
+     "$450.000"
+    ],
+    [
+     "Impuesto de la casa",
+     "$650.000"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    2000000
+   ],
+   "sello": "TODO EN UN MES"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "¿Cómo lo pagas?",
+   "filas": [
+    [
+     "Tarjeta, 12 cuotas",
+     "$2.269.430",
+     true
+    ],
+    [
+     "Con lo ahorrado",
+     "$2.000.000",
+     false
+    ]
+   ],
+   "nota": "La tarjeta cuesta $269.430 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para no endeudarte:",
+   "pasos": [
+    "Paga primero lo que da descuento.",
+    "Reutiliza los útiles que sirvan.",
+    "Guarda $166.667 al mes para 2028."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien paga matrícula en enero.",
+   "b": "¿Cuánto te cuesta enero? Responde con el número.",
+   "supuestos": "En pesos colombianos. Ejemplo: matrícula $900.000, útiles $450.000 e impuesto de la casa $650.000. Con tarjeta a 12 cuotas fijas de $189.119 al 2 % mensual (26,8 % efectivo anual): $2.269.430. Sin seguros ni cuota de manejo. Guardar $2.000.000 en 12 meses: $166.667 al mes, sin rendimientos. Cifras y tasa ilustrativas."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Enero te cobra todo junto: la matrícula, los útiles y el impuesto de la casa. En este ejemplo son dos millones en un solo mes. Si lo pasas a la tarjeta a doce cuotas, pagas casi doscientos setenta mil más. Paga primero lo que tenga descuento, y desde ahora guarda un poco cada mes, para que el otro enero no te coja sin plata."
+}
