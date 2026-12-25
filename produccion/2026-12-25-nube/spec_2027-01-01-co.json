@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "El reto de las 52 semanas",
+ "portada": {
+  "texto": "Empiezas con $1.000 y en un año juntas",
+  "cifra": "$1.378.000",
+  "abajo": "El reto de las 52 semanas"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Semana 1 guardas $1.000. Cada semana, $1.000 más. ¿Cuánto juntas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$520.000",
+     "detalle": "en un año"
+    },
+    {
+     "letra": "B",
+     "titulo": "$1.378.000",
+     "detalle": "en un año"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. Pero ojo:",
+   "filas": [
+    [
+     "Primeras 4 semanas",
+     10000,
+     false
+    ],
+    [
+     "Últimas 4 semanas",
+     202000,
+     true
+    ]
+   ],
+   "nota": "Lo más duro cae en diciembre."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para no abandonarlo:",
+   "pasos": [
+    "Hazlo al revés: empieza con $52.000.",
+    "O guarda parejo: $26.500 por semana.",
+    "Prográmalo el día de pago."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien lo haría contigo.",
+   "b": "¿Con cuánto empiezas tú? Responde con el número.",
+   "supuestos": "En pesos colombianos. Semana 1: $1.000; semana 2: $2.000; así hasta la semana 52: $52.000. Suma: $1.378.000. Las últimas 4 semanas suman $202.000 y las primeras 4, $10.000. Parejo: $1.378.000 ÷ 52 = $26.500 por semana. Sin rendimientos ni inflación."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Empiezas guardando mil pesos, y en un año juntas un millón trescientos setenta y ocho mil. Es el reto de las cincuenta y dos semanas: cada semana guardas mil más que la anterior. El problema es que lo más duro te cae en diciembre. Por eso, hazlo al revés: empieza con cincuenta y dos mil y ve bajando. Así diciembre te sale casi gratis."
+}

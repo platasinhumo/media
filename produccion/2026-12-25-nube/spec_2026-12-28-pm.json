@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "¿Cómo quitar el 4x1000?",
+ "portada": {
+  "texto": "El 4x1000 te quita al año",
+  "cifra": "$144.000",
+  "abajo": "Y puedes pedir que no"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU CUENTA DE AHORROS",
+   "lineas": [
+    [
+     "Sacas al mes",
+     "$3.000.000"
+    ],
+    [
+     "4x1000",
+     "$12.000"
+    ],
+    [
+     "Meses",
+     "x 12"
+    ]
+   ],
+   "total": [
+    "AL AÑO",
+    144000
+   ],
+   "sello": "LO PUEDES EVITAR"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que pagas al año:",
+   "filas": [
+    [
+     "Cuenta sin marcar",
+     "$144.000",
+     true
+    ],
+    [
+     "Cuenta exenta",
+     "$0",
+     false
+    ]
+   ],
+   "nota": "Hasta $18,3 millones al mes."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Pídelo en tu banco:",
+   "pasos": [
+    "Pregunta si tu cuenta está exenta.",
+    "Si no, pide que la marquen.",
+    "Saca la plata desde esa cuenta."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien recibe su pensión o sueldo en el banco.",
+   "b": "¿Tu cuenta está exenta? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Gravamen de 4 por cada 1.000 sobre retiros y transferencias. $3.000.000 x 0,004 = $12.000 al mes. Exención para cuentas de ahorro de personas naturales: hasta 350 UVT al mes (Estatuto Tributario, artículo 879), $18.330.900 con la UVT de 2026 ($52.374). No aplica a cuentas corrientes ni de varios titulares. En la práctica se marca una sola cuenta por persona; confirma con tu banco."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "El cuatro por mil te puede estar quitando ciento cuarenta y cuatro mil al año. Es lo que pagas si cada mes sacas tres millones de una cuenta que no está exenta. Y se puede evitar. Llama a tu banco y pregunta si tu cuenta de ahorros está exenta. Si no lo está, pide que la marquen. Después, saca la plata siempre desde esa cuenta."
+}

@@ -1,0 +1,65 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "El reto de las 52 semanas",
+ "portada": {
+  "texto": "Empiezas con $1 y en un año juntas",
+  "cifra": "$1.378",
+  "abajo": "El reto de las 52 semanas"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Semana 1 guardas $1. Cada semana, $1 más. ¿Cuánto juntas?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$520",
+     "detalle": "en un año"
+    },
+    {
+     "letra": "B",
+     "titulo": "$1.378",
+     "detalle": "en un año"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. Pero ojo:",
+   "filas": [
+    [
+     "Primeras 4 semanas",
+     10,
+     false
+    ],
+    [
+     "Últimas 4 semanas",
+     202,
+     true
+    ]
+   ],
+   "nota": "Lo más duro cae en diciembre."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para no abandonarlo:",
+   "pasos": [
+    "Hazlo al revés: empieza con $52.",
+    "O guarda parejo: $26,50 por semana.",
+    "Prográmalo el día de pago."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien lo haría contigo.",
+   "b": "¿Con cuánto empiezas tú? Responde con el número.",
+   "supuestos": "Semana 1: $1; semana 2: $2; así hasta la semana 52: $52. Suma: $1.378. Las últimas 4 semanas suman $202 y las primeras 4, $10. Parejo: $1.378 ÷ 52 = $26,50 por semana. Sin rendimientos ni inflación."
+  }
+ ]
+}
