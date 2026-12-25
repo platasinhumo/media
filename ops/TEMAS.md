@@ -73,6 +73,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 29-dic · Crédito · codeudor: préstamo a 36 cuotas al 1,8 %, 12 pagadas; te cobran $2.205 de $3.000 (TikTok: $8.819.633 de $12.000.000) · recibo/ink (programado)
 - 30-dic · Ahorro · cuánto dura el ahorro: $50.000 sacando $500 al mes, 100 meses en casa vs 177 al 9 % EA (TikTok: $100 millones y $1 millón) · quiz/verde (programado, fuera de deuda)
 - 31-dic · Gastos · cuesta de enero: matrícula $450 + útiles $225 + impuesto de la casa $325 = $1.000; a 12 cuotas con tarjeta $1.135 (TikTok: $2.000.000 y $2.269.430) · recibo/crema (programado)
+- 1-ene · Ahorro · reto de las 52 semanas: $1 a $52 = $1.378; últimas 4 semanas $202 (TikTok: $1.000 a $52.000 = $1.378.000) · quiz/ink (programado, fuera de deuda)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
@@ -89,7 +90,8 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 24-dic · Tarjeta · tasa de usura de diciembre 29,27 % EA (Superfinanciera): $3.000.000 = $64.875 al mes · recibo/crema, voz mujer (programado, E6 pesos)
 - 25-dic · Trabajo · intereses a las cesantías: sueldo $4.000.000 = $480.000 año completo, $120.000 si entraste en julio (Ley 52 de 1975) · quiz/verde, voz hombre (programado, fuera de deuda)
 - 26-dic · Vivienda · cuánto sube el arriendo en 2027: $1.200.000 con 6,62 % (IPC nov-2026) = $79.440 al mes · recibo/crema, voz mujer (programado, fuera de deuda). En enero, con el IPC de cierre, cabe una actualización con el dato final
-- 27-dic · Pensión · ¿me pueden embargar la pensión?: por tarjeta o banco $0; cooperativa o alimentos hasta 50 % ($1.000.000 de $2.000.000) · quiz/ink, voz hombre (producido)
+- 27-dic · Pensión · ¿me pueden embargar la pensión?: por tarjeta o banco $0; cooperativa o alimentos hasta 50 % ($1.000.000 de $2.000.000) · quiz/ink, voz hombre (programado)
+- 28-dic · Banco · cómo quitar el 4x1000: sacando $3.000.000 al mes = $144.000 al año; exenta hasta 350 UVT ($18.330.900) · recibo/verde, voz mujer (producido, fuera de deuda)
 - Nota: en TikTok, todo desde el 22-dic 12:00 sale en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py` y `calculo_pesos_2.py`).
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
