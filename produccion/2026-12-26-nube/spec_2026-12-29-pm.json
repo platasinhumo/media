@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "¿Cuánto dura el reporte?",
+ "portada": {
+  "texto": "Ya pagaste y sigues reportado",
+  "cifra": "1 año",
+  "abajo": "En centrales de riesgo"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Te atrasaste 6 meses y ya pagaste. ¿Sigues reportado?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "No, se borra",
+     "detalle": "al pagar"
+    },
+    {
+     "letra": "B",
+     "titulo": "Sí, 1 año",
+     "detalle": "más"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B: el doble.",
+   "filas": [
+    [
+     "Atraso: 6 meses",
+     "1 año",
+     false
+    ],
+    [
+     "Atraso: 2 años o más",
+     "4 años",
+     true
+    ]
+   ],
+   "nota": "Es el máximo."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Si ya pagaste:",
+   "pasos": [
+    "Guarda el paz y salvo.",
+    "Consulta tu reporte y mira la fecha.",
+    "Si el plazo ya pasó, reclama."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien ya pagó y sigue reportado.",
+   "b": "¿Te han reportado alguna vez? Responde sí o no.",
+   "supuestos": "Colombia. Ley 1266 de 2008, artículo 13, modificado por la Ley 2157 de 2021: el dato negativo dura el doble del tiempo de la mora, máximo 4 años desde que pagas la deuda. 6 meses x 2 = 12 meses; 24 meses x 2 = 48 meses. Si la deuda no se ha pagado, aplican otros plazos."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Ya pagaste la deuda y sigues reportado. No es un error: en Colombia, el reporte dura el doble del tiempo que te atrasaste. Si fueron seis meses, sigues un año más. Si fueron dos años o más, son cuatro, y ese es el máximo. Se cuenta desde el día que pagas. Guarda tu paz y salvo, y si el plazo ya pasó, reclama."
+}

@@ -1,0 +1,71 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "El gota a gota, en cuentas",
+ "portada": {
+  "texto": "El gota a gota te cobra en un mes",
+  "cifra": "$200",
+  "abajo": "Por prestarte $1.000"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "GOTA A GOTA",
+   "lineas": [
+    [
+     "Te prestan",
+     "$1.000"
+    ],
+    [
+     "Pagas cada día",
+     "$40"
+    ],
+    [
+     "Días",
+     "x 30"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    1200
+   ],
+   "sello": "20 % EN UN MES"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que cuesta un mes:",
+   "filas": [
+    [
+     "Gota a gota",
+     "$200",
+     true
+    ],
+    [
+     "Crédito al 2 %",
+     "$20",
+     false
+    ]
+   ],
+   "nota": "Diez veces más caro."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de aceptarlo:",
+   "pasos": [
+    "Pregunta en una cooperativa.",
+    "Pide más plazo a quien le debes.",
+    "¿Te amenazan? Denuncia."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien está pensando en pedirlo.",
+   "b": "¿Te han ofrecido un gota a gota? Responde sí o no.",
+   "supuestos": "Ejemplo ilustrativo: préstamo informal de $1.000 con 30 pagos diarios de $40 = $1.200; $200 de más, 20 % de lo prestado. Crédito formal al 2 % mensual (26,8 % efectivo anual), un solo pago al mes: $20. Sin seguros ni comisiones. Las condiciones del préstamo informal varían."
+  }
+ ]
+}

@@ -261,8 +261,9 @@ def esc_revela(s, t, fondo):
             continue
         col = ORANGE if gana else fg
         d.text((M, y), lab, font=font(58, 800), fill=fg)
-        fb = fit(d, money(v), W - 2 * M, 220)
-        d.text((M - 8, y + 70), money(v * ease((t - ti) / 0.8)), font=fb, fill=col)
+        texto = isinstance(v, str)  # "1 año", "4 años": se muestra tal cual, sin contar
+        fb = fit(d, v if texto else money(v), W - 2 * M, 220)
+        d.text((M - 8, y + 70), v if texto else money(v * ease((t - ti) / 0.8)), font=fb, fill=col)
         y += 360
     if s.get("nota") and t > 1.6:
         block(d, M, y + 20, s["nota"], font(62, 900), acc)
