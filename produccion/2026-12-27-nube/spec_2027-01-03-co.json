@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "¿Le prestas a un familiar?",
+ "portada": {
+  "texto": "Prestarle a la familia te costó",
+  "cifra": "$376.200",
+  "abajo": "Y te pagó completo"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Prestas $2.000.000 sin interés. Te los devuelve en 2 años. ¿Perdiste?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "No, nada",
+     "detalle": "pagó completo"
+    },
+    {
+     "letra": "B",
+     "titulo": "Sí, $376.200",
+     "detalle": "sin notarlo"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. En 2 años:",
+   "filas": [
+    [
+     "Tu familiar devuelve",
+     2000000,
+     false
+    ],
+    [
+     "En un CDT al 9 %",
+     2376200,
+     true
+    ]
+   ],
+   "nota": "Ayudar vale, pero cuesta."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Si vas a prestar:",
+   "pasos": [
+    "Presta solo lo que no necesitas.",
+    "Escribe monto, fecha y firma.",
+    "Pacta una cuota fija al mes."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien siempre le presta a todos.",
+   "b": "¿Te han quedado debiendo? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Ejemplo ilustrativo: $2.000.000 prestados sin interés y devueltos en un solo pago a los 2 años. Alternativa: CDT al 9 % efectivo anual, renovado un año: $2.000.000 x 1,09 x 1,09 = $2.376.200; diferencia $376.200. Sin impuestos ni inflación. Si te pagan por cuotas, la diferencia es menor."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Le prestaste dos millones a un familiar, te los devolvió completos a los dos años, y aun así perdiste. En un CDT al nueve por ciento, esa plata sería hoy dos millones trescientos setenta y seis mil. Ayudar está bien, pero cuesta. Presta solo lo que no necesitas, escribe el monto y la fecha, y pacta una cuota fija cada mes."
+}
