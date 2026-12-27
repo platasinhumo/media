@@ -75,6 +75,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 31-dic · Gastos · cuesta de enero: matrícula $450 + útiles $225 + impuesto de la casa $325 = $1.000; a 12 cuotas con tarjeta $1.135 (TikTok: $2.000.000 y $2.269.430) · recibo/crema (programado)
 - 1-ene · Ahorro · reto de las 52 semanas: $1 a $52 = $1.378; últimas 4 semanas $202 (TikTok: $1.000 a $52.000 = $1.378.000) · quiz/ink (programado, fuera de deuda)
 - 2-ene · Crédito · gota a gota: $1.000 con 30 pagos diarios de $40 = $1.200, $200 vs $20 de un crédito al 2 % (TikTok: $1.000.000 y $1.200.000) · recibo/verde (programado)
+- 3-ene · Familia · prestarle plata a un familiar sin interés: $2.000 en 2 años vs plazo fijo al 9 % = $376 (TikTok: $2.000.000 y $376.200) · quiz/crema (programado, fuera de deuda)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
@@ -93,7 +94,8 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 26-dic · Vivienda · cuánto sube el arriendo en 2027: $1.200.000 con 6,62 % (IPC nov-2026) = $79.440 al mes · recibo/crema, voz mujer (programado, fuera de deuda). En enero, con el IPC de cierre, cabe una actualización con el dato final
 - 27-dic · Pensión · ¿me pueden embargar la pensión?: por tarjeta o banco $0; cooperativa o alimentos hasta 50 % ($1.000.000 de $2.000.000) · quiz/ink, voz hombre (programado)
 - 28-dic · Banco · cómo quitar el 4x1000: sacando $3.000.000 al mes = $144.000 al año; exenta hasta 350 UVT ($18.330.900) · recibo/verde, voz mujer (programado, fuera de deuda)
-- 29-dic · Deuda · cuánto dura el reporte en centrales de riesgo: doble del atraso, máximo 4 años desde el pago (6 meses → 1 año) · quiz/crema, voz hombre (producido)
+- 29-dic · Deuda · cuánto dura el reporte en centrales de riesgo: doble del atraso, máximo 4 años desde el pago (6 meses → 1 año) · quiz/crema, voz hombre (programado)
+- 30-dic · Trabajo · salario mínimo 2027: $1.927.746 + transporte $294.254 − $154.220 = te llegan $2.067.780, $207.852 más que en 2026 · recibo/ink, voz mujer (producido, fuera de deuda)
 - Nota: en TikTok, todo desde el 22-dic 12:00 sale en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py` y `calculo_pesos_2.py`).
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
