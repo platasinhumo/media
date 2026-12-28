@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "“Solo $24.000 a la semana”",
+ "portada": {
+  "texto": "La cuota semanal de la nevera te cuesta",
+  "cifra": "$496.000",
+  "abajo": "Además del precio"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "NEVERA A CRÉDITO",
+   "lineas": [
+    [
+     "Precio",
+     "$2.000.000"
+    ],
+    [
+     "Pagas por semana",
+     "$24.000"
+    ],
+    [
+     "Semanas",
+     "x 104"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    2496000
+   ],
+   "sello": "$496.000 MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que pagas de más:",
+   "filas": [
+    [
+     "En 104 semanas",
+     "$496.000",
+     true
+    ],
+    [
+     "En 52 semanas",
+     "$241.565",
+     false
+    ]
+   ],
+   "nota": "La misma nevera, la misma tasa."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pregunta cuántas semanas son.",
+    "Multiplica cuota por semanas.",
+    "Compara con el precio de contado."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a cambiar la nevera.",
+   "b": "¿A cuántas cuotas sacaste la tuya?",
+   "supuestos": "En pesos colombianos. Ejemplo ilustrativo: nevera de $2.000.000 a 104 cuotas semanales de $24.000 = $2.496.000 (equivale a 25,6 % efectivo anual). A 52 semanas con la misma tasa: cuota de $43.107, $241.565 de más. Sin seguros ni cuota inicial. Cambia por almacén."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Veinticuatro mil a la semana por una nevera suena a nada. Pero son ciento cuatro semanas: dos años pagando. La nevera vale dos millones y terminas pagando casi dos millones quinientos mil. En un año pagarías la mitad de esos intereses. Antes de firmar, pregunta cuántas semanas son, multiplica, y compara con el precio de contado."
+}

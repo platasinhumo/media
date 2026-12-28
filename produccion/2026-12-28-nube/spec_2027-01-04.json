@@ -1,0 +1,71 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "“Solo $6 a la semana”",
+ "portada": {
+  "texto": "La cuota semanal de la nevera te cuesta",
+  "cifra": "$124",
+  "abajo": "Además del precio"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "NEVERA A CRÉDITO",
+   "lineas": [
+    [
+     "Precio",
+     "$500"
+    ],
+    [
+     "Pagas por semana",
+     "$6"
+    ],
+    [
+     "Semanas",
+     "x 104"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    624
+   ],
+   "sello": "$124 MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que pagas de más:",
+   "filas": [
+    [
+     "En 104 semanas",
+     "$124",
+     true
+    ],
+    [
+     "En 52 semanas",
+     "$60",
+     false
+    ]
+   ],
+   "nota": "La misma nevera, la misma tasa."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de firmar:",
+   "pasos": [
+    "Pregunta cuántas semanas son.",
+    "Multiplica cuota por semanas.",
+    "Compara con el precio de contado."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien va a cambiar la nevera.",
+   "b": "¿A cuántas cuotas sacaste la tuya?",
+   "supuestos": "Ejemplo ilustrativo: nevera de $500 a 104 cuotas semanales de $6 = $624 (equivale a 25,6 % efectivo anual). A 52 semanas con la misma tasa: cuota de $10,78, $60 de más. Sin seguros ni cuota inicial. Cambia por almacén."
+  }
+ ]
+}

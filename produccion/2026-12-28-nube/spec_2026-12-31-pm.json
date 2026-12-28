@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "¿Semanas para pensionarte?",
+ "portada": {
+  "texto": "Semanas que le piden a una mujer en 2027",
+  "cifra": "1.225",
+  "abajo": "Para la pensión"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Eres mujer y cumples 57 en 2027. ¿Cuántas semanas te piden?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "1.300",
+     "detalle": "igual que a un hombre"
+    },
+    {
+     "letra": "B",
+     "titulo": "1.225",
+     "detalle": "75 menos"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. En 2027:",
+   "filas": [
+    [
+     "Mujer, 57 años",
+     "1.225",
+     true
+    ],
+    [
+     "Hombre, 62 años",
+     "1.300",
+     false
+    ]
+   ],
+   "nota": "A ellas les bajan 25 cada año."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Haz esto en enero:",
+   "pasos": [
+    "Pide tu historia laboral gratis.",
+    "Busca meses que falten.",
+    "Reclama los que sí trabajaste."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a una mujer de más de 50.",
+   "b": "¿Cuántas semanas llevas tú?",
+   "supuestos": "En Colombia, régimen público (Colpensiones). Mujeres: 1.250 semanas en 2026, 1.225 en 2027 y 25 menos cada año hasta 1.000 en 2036 (sentencia C-197 de 2023). Hombres: 1.300. En fondos privados las reglas son otras. La reforma pensional (Ley 2381 de 2024) está prevista para el 1 de abril de 2027: confirma tu caso con tu fondo."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Cuántas semanas le piden a una mujer para pensionarse en Colpensiones? En dos mil veintisiete son mil doscientas veinticinco, con cincuenta y siete años. A los hombres les siguen pidiendo mil trescientas, con sesenta y dos. A ellas les bajan veinticinco semanas cada año. Pide gratis tu historia laboral, revisa si faltan meses, y reclama los que sí trabajaste."
+}
