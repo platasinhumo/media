@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "¿Te consignan tarde?",
+ "portada": {
+  "texto": "Si te consignan tarde las cesantías, te deben",
+  "cifra": "$80.000",
+  "abajo": "Por cada día de atraso"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "CESANTÍAS TARDE",
+   "lineas": [
+    [
+     "Sueldo al mes",
+     "$2.400.000"
+    ],
+    [
+     "Un día de sueldo",
+     "$80.000"
+    ],
+    [
+     "Días de atraso",
+     "x 30"
+    ]
+   ],
+   "total": [
+    "TE DEBEN",
+    2400000
+   ],
+   "sello": "A TU FAVOR"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que te deben:",
+   "filas": [
+    [
+     "10 días tarde",
+     "$800.000",
+     false
+    ],
+    [
+     "30 días tarde",
+     "$2.400.000",
+     true
+    ]
+   ],
+   "nota": "Además de tus cesantías."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.5,
+   "titulo": "El 15 de febrero:",
+   "pasos": [
+    "Mira tu saldo en el fondo.",
+    "¿No está? Reclama por escrito.",
+    "¿No responden? Ministerio del Trabajo."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien trabaja con contrato.",
+   "b": "¿Te consignaron a tiempo? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Las cesantías del año se consignan antes del 15 de febrero; si no, un día de salario por cada día de retardo (Ley 50 de 1990, artículo 99). $2.400.000 / 30 = $80.000; x 30 = $2.400.000. Si la empresa no paga, lo decide un juez, que puede negarla si hubo buena fe."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Si tu empresa te consigna tarde las cesantías, te debe plata. En Colombia el plazo es hasta el catorce de febrero. Desde ahí, por cada día de atraso, la ley ordena un día de tu sueldo. Si ganas dos millones cuatrocientos mil, son ochenta mil diarios. Ese día revisa tu saldo en el fondo. Si no está, reclama por escrito. Síguenos, que mañana hay otra."
+}

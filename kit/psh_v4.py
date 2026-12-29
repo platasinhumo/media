@@ -91,8 +91,16 @@ def hook(d, text, fg, t_local):
     return y + int(f.size * 1.3)
 
 
-def chrome(d, fg, progress):
+def chrome(d, fg, progress, seguir=None, t=1.0):
     d.rectangle((0, 0, int(W * progress), 12), fill=ORANGE)
+    if seguir:  # v6: pastilla para seguir, desde la segunda escena (no al final, donde solo queda ~8 %)
+        f = font(46, 900)
+        w = int(d.textlength(seguir, font=f))
+        x = M - int((w + 200) * (1 - ease(t / 0.4)))
+        d.rounded_rectangle((x, 1462, x + w + 130, 1552), radius=45, fill=ORANGE)
+        d.rectangle((x + 34, 1503, x + 66, 1511), fill=INK); d.rectangle((x + 46, 1491, x + 54, 1523), fill=INK)
+        d.text((x + 90, 1479), seguir, font=f, fill=INK)
+        return
     f = font(30, 900)
     d.text((M, 1560), "PLATA SIN HUMO", font=f, fill=fg)
 
@@ -102,7 +110,10 @@ def chrome(d, fg, progress):
 # Antes el frame 0 tenía el recibo/opciones a medio entrar y el gancho arriba (y=190), que la
 # cuadrícula del perfil recorta (muestra 3:4 = y 240..1680). Ahora: 0,6 s de portada con el gancho
 # grande y centrado, todo entre y 420 y 1500; el texto crece apenas (sí hay movimiento desde el frame 0).
-COVER_S = 0.6
+# v6 (29-dic-2026): la portada dura 2 s (antes 0,6: no se alcanzaba a leer y el video cambiaba de texto justo
+# antes del segundo 2, donde se va la mayoría) y la cifra "golpea" para que haya movimiento.
+COVER_S = 2.0
+SEGUIR = "Síguenos: un video al día"
 # 22-dic-2026: la primera escena arranca adelantada y sin empuje, para que después de la portada no
 # haya casi un segundo de pantalla vacía (la gente se iba en el segundo 2).
 ADELANTO = {"quiz": 0.85, "recibo": 0.8}
@@ -113,6 +124,7 @@ def portada(fondo, texto, sub=None, t=0.0, cifra=None, abajo=None):
     (arriba = texto corto, abajo = remate). Sin cifra, usa la portada de solo texto."""
     im, d, bg, fg, acc = base(fondo)
     z = 1 + 0.03 * ease(t / COVER_S)
+    golpe = 0.09 * math.sin(math.pi * min(1, max(0, (t - 0.25) / 0.35)))
     if cifra:
         f = font(112, 900)
         ls = wrap(d, texto, f, W - 2 * M)
@@ -145,9 +157,9 @@ def portada(fondo, texto, sub=None, t=0.0, cifra=None, abajo=None):
             sh = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); sh.paste((18, 18, 18, 255), (0, 0), tk.split()[3])
             sh = sh.rotate(3, expand=True, resample=Image.BICUBIC)
             im.paste(sh, ((W - sh.width) // 2 + 12, y + 34), sh)
-        k = int(tw * z), int(th * z)
+        k = int(tw * (z + golpe)), int(th * (z + golpe))
         tk = tk.resize(k, Image.LANCZOS).rotate(3, expand=True, resample=Image.BICUBIC)
-        im.paste(tk, ((W - tk.width) // 2, y + 20), tk)
+        im.paste(tk, ((W - tk.width) // 2, y + 20 + (int(th * 1.05) - int(k[1])) // 2), tk)
         y += 20 + 450 + 40
         if abajo:
             block(d, M, y, abajo, fit(d, abajo, W - 2 * M, 84, 900, 58), fg, lh=1.08)
@@ -377,7 +389,8 @@ def main():
             te = t + (ADELANTO.get(e["type"], 0) if e is escenas[0] else 0)
             im = ESC[e["type"]](dict(e, hook=e.get("hook", SPEC["hook"])), te, e.get("fondo", fondo))
             d = ImageDraw.Draw(im)
-            chrome(d, FONDOS[e.get("fondo", fondo)][1], (t0 + t) / total)
+            chrome(d, FONDOS[e.get("fondo", fondo)][1], (t0 + t) / total,
+                   SPEC.get("seguir", SEGUIR) if e is not escenas[0] else None, t if e is escenas[1] else 1.0)
             if prev is not None and k < 6 and e is not escenas[0]:  # empuje corto entre escenas
                 p = ease(k / 6)
                 c = Image.new("RGB", (W, H))

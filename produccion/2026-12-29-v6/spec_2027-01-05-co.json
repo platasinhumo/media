@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "¿Y si tu banco quiebra?",
+ "portada": {
+  "texto": "Si tu banco quiebra, sin seguro quedan",
+  "cifra": "$30 millones",
+  "abajo": "De tus $80 millones"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Tienes $80 millones en un banco y quiebra. ¿Cuánto cubre el seguro?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Todo",
+     "detalle": "$80 millones"
+    },
+    {
+     "letra": "B",
+     "titulo": "Una parte",
+     "detalle": "$50 millones"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. De tu plata:",
+   "filas": [
+    [
+     "Con seguro",
+     50000000,
+     false
+    ],
+    [
+     "Sin seguro",
+     30000000,
+     true
+    ]
+   ],
+   "nota": "El tope es por persona y por banco."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para cubrirla toda:",
+   "pasos": [
+    "Suma lo que tienes en cada banco.",
+    "Reparte lo que pase del tope.",
+    "Confirma que el banco tenga seguro."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene todo en un solo banco.",
+   "b": "¿Tienes todo en un solo banco? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Seguro de depósitos de Fogafín: hasta $50.000.000 por persona en cada institución inscrita, sumando cuentas y CDT (Resolución 001 de 2026). $80.000.000 - $50.000.000 = $30.000.000. Lo que pasa del tope se reclama en la liquidación, sin garantía de recuperarlo todo. No cubre fondos de inversión ni acciones."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Si tu banco quiebra, el seguro no siempre te devuelve todo. En Colombia, Fogafín cubre hasta cincuenta millones por persona en cada banco. Si tienes ochenta en uno solo, treinta quedan sin seguro. La salida es fácil: suma lo que tienes en cada banco, entre cuentas y CDT, y reparte lo que pase del tope. Y confirma que tu banco tenga ese seguro. Síguenos, que mañana hay otra."
+}

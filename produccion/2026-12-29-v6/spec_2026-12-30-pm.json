@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Salario mínimo 2027",
+ "portada": {
+  "texto": "Con el mínimo de 2027 te llegan",
+  "cifra": "$2.067.780",
+  "abajo": "Ya con los descuentos"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU PAGO DEL MES",
+   "lineas": [
+    [
+     "Sueldo",
+     "$1.927.746"
+    ],
+    [
+     "Transporte",
+     "$294.254"
+    ],
+    [
+     "Salud y pensión",
+     "-$154.220"
+    ]
+   ],
+   "total": [
+    "TE LLEGAN",
+    2067780
+   ],
+   "sello": "DESDE ENERO"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que te llega al mes:",
+   "filas": [
+    [
+     "En 2026",
+     "$1.859.928",
+     false
+    ],
+    [
+     "En 2027",
+     "$2.067.780",
+     true
+    ]
+   ],
+   "nota": "Son $207.852 más."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Revisa tu pago de enero:",
+   "pasos": [
+    "El sueldo: $1.927.746.",
+    "El transporte: $294.254.",
+    "¿Falta algo? Pregunta en nómina."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien gana el mínimo.",
+   "b": "¿Te alcanza con eso? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Decretos 1985 y 1986 de diciembre de 2026: salario mínimo $1.927.746 y auxilio de transporte $294.254, desde el 1 de enero de 2027. Descuentos del trabajador: 4 % de salud y 4 % de pensión sobre el sueldo = $154.220. Mes completo, sin horas extra ni otros descuentos. El auxilio es para quien gana hasta 2 salarios mínimos y cumple los requisitos."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Si ganas el mínimo, en enero no te llegan dos millones doscientos veintidós mil. Esa es la suma del sueldo y el transporte, pero falta el descuento de salud y pensión. A tu bolsillo llegan dos millones sesenta y siete mil. Son unos doscientos ocho mil más que este año. Cuando te paguen, revisa el sueldo y el transporte por separado. Síguenos, que mañana hay otra."
+}

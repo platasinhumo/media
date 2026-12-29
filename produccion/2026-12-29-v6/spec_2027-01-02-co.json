@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "El gota a gota, en cuentas",
+ "portada": {
+  "texto": "El gota a gota te cobra en un mes",
+  "cifra": "$200.000",
+  "abajo": "Por prestarte $1.000.000"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "GOTA A GOTA",
+   "lineas": [
+    [
+     "Te prestan",
+     "$1.000.000"
+    ],
+    [
+     "Pagas cada día",
+     "$40.000"
+    ],
+    [
+     "Días",
+     "x 30"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    1200000
+   ],
+   "sello": "20 % EN UN MES"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que cuesta un mes:",
+   "filas": [
+    [
+     "Gota a gota",
+     "$200.000",
+     true
+    ],
+    [
+     "Crédito al 2 %",
+     "$20.000",
+     false
+    ]
+   ],
+   "nota": "Diez veces más caro."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de aceptarlo:",
+   "pasos": [
+    "Pregunta en una cooperativa.",
+    "Pide más plazo a quien le debes.",
+    "¿Te amenazan? Llama al 165."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien está pensando en pedirlo.",
+   "b": "¿Te han ofrecido un gota a gota? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Ejemplo ilustrativo: préstamo informal de $1.000.000 con 30 pagos diarios de $40.000 = $1.200.000; $200.000 de más, 20 % de lo prestado. Crédito formal al 2 % mensual (26,8 % efectivo anual), un solo pago al mes: $20.000. Sin seguros ni comisiones. Las condiciones del préstamo informal varían. Línea 165: Gaula de la Policía, contra la extorsión."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Te prestan un millón hoy, sin papeles, y parece un favor. Pero pagas cuarenta mil cada día, y en un mes devolviste un millón doscientos mil. Son doscientos mil de más: diez veces lo que cuesta un crédito al dos por ciento. Antes de aceptar, pregunta en una cooperativa, o pide más plazo. Y si te amenazan, llama al ciento sesenta y cinco. Síguenos, que mañana hay otra."
+}

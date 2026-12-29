@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "¿Te arrepentiste?",
+ "portada": {
+  "texto": "Compraste por internet y no te gustó. Te devuelven",
+  "cifra": "$300.000",
+  "abajo": "Si avisas a tiempo"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Compras una licuadora por internet y no te gusta. ¿Qué te toca?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Un cambio",
+     "detalle": "o un bono"
+    },
+    {
+     "letra": "B",
+     "titulo": "Tu plata",
+     "detalle": "los $300.000"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.5,
+   "titulo": "Es la B. Los plazos:",
+   "filas": [
+    [
+     "Tú avisas en",
+     "5 días",
+     true
+    ],
+    [
+     "Te pagan en",
+     "15 días",
+     false
+    ]
+   ],
+   "nota": "Los 5 son hábiles, desde que llega."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Se llama retracto:",
+   "pasos": [
+    "Escribe que ejerces el retracto.",
+    "Devuélvelo sin usar.",
+    "Guarda la guía de envío."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien compra todo por internet.",
+   "b": "¿Has devuelto una compra? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Derecho de retracto: 5 días hábiles desde la entrega (Ley 1480 de 2011, artículo 47) y devolución en máximo 15 días calendario (Ley 2439 de 2024). El envío de vuelta lo pagas tú. No aplica a productos de uso personal, a la medida o perecederos, entre otros."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Compraste por internet y no te gustó. No tienes que aceptar un cambio ni un bono: te deben devolver la plata. En Colombia se llama derecho de retracto. Tienes cinco días hábiles desde que te llega para avisar, y ellos tienen quince días para pagarte. Escríbeles que ejerces el retracto, devuélvelo sin usar, y guarda la guía. Síguenos, que mañana hay otra."
+}
