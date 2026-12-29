@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "ink",
+ "hook": "¿Cuánto paga la incapacidad?",
+ "portada": {
+  "texto": "Un mes incapacitado con sueldo de $3 millones. Pierdes",
+  "cifra": "$1 millón",
+  "abajo": "Si es enfermedad común"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Ganas $3 millones y te incapacitan un mes. ¿Cuánto te pagan?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Completo",
+     "detalle": "$3.000.000"
+    },
+    {
+     "letra": "B",
+     "titulo": "Una parte",
+     "detalle": "$2.000.000"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. En ese mes:",
+   "filas": [
+    [
+     "Te pagan",
+     2000000,
+     false
+    ],
+    [
+     "Pierdes",
+     1000000,
+     true
+    ]
+   ],
+   "nota": "Nunca menos del salario mínimo."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.5,
+   "titulo": "Si te incapacitan:",
+   "pasos": [
+    "Entrégala ya en tu empresa.",
+    "La empresa la cobra, no tú.",
+    "¿Fue por el trabajo? Es el 100 %."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien está incapacitado.",
+   "b": "¿Te han pagado menos? Responde sí o no.",
+   "supuestos": "En pesos colombianos, antes de descuentos. Enfermedad común: dos terceras partes del salario los primeros 90 días y la mitad después (Código Sustantivo del Trabajo, artículo 227), nunca menos del mínimo ($1.927.746 en 2027). $3.000.000 x 2/3 = $2.000.000. Los 2 primeros días los paga la empresa; después, la EPS. Algunas empresas pagan completo."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "¿Cuánto te pagan si te incapacitan? Si es enfermedad común, no es el sueldo completo: son dos terceras partes durante los primeros noventa días. Si ganas tres millones, te llegan dos. Eso sí, nunca puede ser menos del salario mínimo. Y si fue por un accidente de trabajo, te pagan el cien por ciento. Entrega la incapacidad en tu empresa: el trámite lo hacen ellos."
+}
