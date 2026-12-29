@@ -1,0 +1,65 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "¿Y si tu banco quiebra?",
+ "portada": {
+  "texto": "Si tu banco quiebra, sin seguro quedan",
+  "cifra": "$30.000",
+  "abajo": "De tus $80.000"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Tienes $80.000 en un banco y quiebra. ¿Cuánto cubre el seguro?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "Todo",
+     "detalle": "$80.000"
+    },
+    {
+     "letra": "B",
+     "titulo": "Una parte",
+     "detalle": "$50.000"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. De tu plata:",
+   "filas": [
+    [
+     "Con seguro",
+     50000,
+     false
+    ],
+    [
+     "Sin seguro",
+     30000,
+     true
+    ]
+   ],
+   "nota": "El tope es por persona y por banco."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para cubrirla toda:",
+   "pasos": [
+    "Suma lo que tienes en cada banco.",
+    "Reparte lo que pase del tope.",
+    "Confirma que el banco tenga seguro."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene todo en un solo banco.",
+   "b": "¿Tienes todo en un solo banco? Responde sí o no.",
+   "supuestos": "Ejemplo ilustrativo: $80.000 en un solo banco y un seguro de depósitos con tope de $50.000 por persona y por banco: $80.000 - $50.000 = $30.000. El tope cambia por país: búscalo en la entidad de seguro de depósitos del tuyo. Lo que pasa del tope se reclama en la liquidación."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "¿Cuánto sube la pensión?",
+ "portada": {
+  "texto": "Con la pensión mínima de 2027 te llegan",
+  "cifra": "$1.850.636",
+  "abajo": "Ya sin lo de salud"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU MESADA DE ENERO",
+   "lineas": [
+    [
+     "Pensión mínima",
+     "$1.927.746"
+    ],
+    [
+     "Salud 4 %",
+     "-$77.110"
+    ]
+   ],
+   "total": [
+    "TE LLEGAN",
+    1850636
+   ],
+   "sello": "$169.767 MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que te llega al mes:",
+   "filas": [
+    [
+     "En 2026",
+     "$1.680.869",
+     false
+    ],
+    [
+     "En 2027",
+     "$1.850.636",
+     true
+    ]
+   ],
+   "nota": "Sube sola: no hagas trámites."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "¿Ganas más del mínimo?",
+   "pasos": [
+    "Tu pensión sube con la inflación.",
+    "El dato sale en enero.",
+    "Compara tu recibo con diciembre."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a un pensionado de tu familia.",
+   "b": "¿Te alcanza la pensión? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Ninguna pensión puede ser menor al salario mínimo (Constitución, artículo 48): $1.927.746 en 2027 (Decreto 1985 de 2026) y $1.750.905 en 2026. Descuento de salud del 4 % para mesadas de un salario mínimo: $77.110. Las demás suben con la inflación de 2026, que publica el DANE en enero. Sin otros descuentos, como libranzas."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Cuánto sube la pensión en dos mil veintisiete? Si recibes la mínima, queda en un millón novecientos veintisiete mil. Le quitan el cuatro por ciento de salud, y te llegan un millón ochocientos cincuenta mil. Son casi ciento setenta mil más que este año, y sube sola, sin trámites. Si ganas más del mínimo, tu pensión sube con la inflación, y ese dato sale en enero."
+}
