@@ -20,6 +20,13 @@ URL de los videos: `https://raw.githubusercontent.com/platasinhumo/media/main/v/
 IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. Facebook: fuera de Buffer (no hay cupo); ver DECISIONES.md.
 
 ## Aviso del 29-dic-2026
+- **Kit v6 (29-dic, manda sobre lo de abajo).** Medido en TikTok Studio (4x1000): queda 43 % en el segundo 2, 31 % en el 4, 18 % en el 8 y 8 % en el 18. Por eso:
+  1. La portada dura **2,0 s** (antes 0,6) y la cifra “golpea”. `durationMs` esperado = suma de `dur` + **2000**.
+  2. Pastilla “+ Síguenos: un video al día” desde la segunda escena (la pone el kit; se cambia con `"seguir"` en el spec). Nada propio del spec debe bajar de y 1440.
+  3. Toda narración termina con “Síguenos, que mañana hay otra.” y su primera frase dice lo mismo que la portada.
+  4. Buffer: subir el mp4 con `upload_asset` (URL pública) y usar el id en `create_post`; el archivo queda alojado en Buffer.
+- **Temas (29-dic):** en TikTok, prioridad a reglas y cifras oficiales de Colombia que sirven a mayores de 45: pensión, arriendo, cesantías, salud, bancos, compras, impuestos, herencias. Los ejemplos inventados quedan como relleno.
+- **Cada martes** la métrica principal es seguidores netos de la semana en TikTok (la da la tarea con navegador), y después guardados y compartidos.
 - **Actualizado 29-dic, 5:00 p. m.:** YouTube se programa en YouTube Studio desde una sesión con navegador (gratis, sin límite visto con 11 subidas seguidas). La sesión de la nube no intenta YouTube en Buffer. Sigue produciendo el video genérico de cada día en `v/` y su título y texto de YouTube en `copys.json`, para que la sesión con navegador lo suba. No borrar de `v/` un genérico que todavía no esté en YouTube Studio. Lo de abajo queda como historial.
 - **YouTube en pausa forzada:** Buffer dejó de aceptar publicación automática en YouTube con el plan gratis. Hasta que el dueño decida, el horizonte se cumple con TikTok e Instagram; en cada sesión, un solo intento de `create_post` en YouTube por si vuelve. Detalle en ESTADO.md.
 

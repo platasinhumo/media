@@ -1,5 +1,8 @@
 # Decisiones · Plata Sin Humo
 
+## 29-dic-2026 · Prioridad: seguidores (dueño: “crecer en audiencia, que es el plan, y seguidores”)
+Hallazgo: ningún video pedía seguir la cuenta, y el llamado final lo veía cerca del 8 %. Se cambió el kit (v6), la descripción del perfil de TikTok (“Lo que te cobran y lo que te deben en Colombia. Sin gurús. Un video cada día.”; antes “Lo que te cobran de más y cómo dejar de pagarlo. Sin gurús, con números.”) y la prioridad de temas. Fijar videos en el perfil no se puede desde la web: solo en la app (paso del dueño: arriendo 2027, 4x1000 y embargo de la pensión).
+
 ## 29-dic-2026 · YouTube directo en YouTube Studio
 Buffer retiró la publicación automática de YouTube del plan gratis. Elegido: programar por tandas en YouTube Studio con el navegador del proyecto (gratis, oficial). Costo: necesita el Mac encendido una vez por semana. Descartados: “Notify Me” (exige publicar a mano) y plan pago de Buffer (regla de no pagar antes de tener tracción). Punto de revisión: 5-ene.
 

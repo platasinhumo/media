@@ -25,6 +25,8 @@ Regla: una variable a la vez, una semana por experimento, decisión con datos de
 El grupo genérico de E6 se eliminó el 22-dic por decisión del dueño, así que E6 dice si el paquete funciona, no cuál pieza. Para aislar los pesos, comparar los de las 7 p. m. nuevos con los de las 7 p. m. del 14 al 21-dic, que ya tenían voz. E4 (serie) queda mezclado con E6: leerlo solo por seguidores nuevos.
 
 ### Siguientes (agendados el 29-dic-2026)
+- **E11 · kit v6 (TikTok, 30-dic a 12-ene):** portada de 2 s y pedir seguir desde la segunda escena. A: v5 (22 al 29-dic). B: v6 (desde el 30-dic 12:00). Se lee por % que queda en el segundo 4 (base 31 %, un solo video: 4x1000), segundos vistos (base 3,8) y seguidores netos por semana (base −3). Primera lectura el 5-ene, cierre el 12-ene. Se cruza con E7: comparar reglas con reglas. Si los seguidores netos siguen en 0 o menos el 12-ene, el cambio siguiente es de formato (persona, avatar o situación actuada), no de detalle.
+
 | Semana | Variable | A | B | Cómo se lee |
 |---|---|---|---|---|
 | E7 · 5 a 11-ene | Tema de las 12:00 (TikTok) | Cuentas con ejemplo inventado (12:00 del 22-dic al 4-ene) | Regla o cifra oficial de Colombia que cambia lo que la persona hace (Fogafín, pensión, arriendo…), con fuente. Instagram: el mismo tema con ejemplo genérico | Segundos vistos (base 3,77) y compartidos (base 0), a 72 h |

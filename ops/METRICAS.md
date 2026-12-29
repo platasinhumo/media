@@ -15,6 +15,7 @@ Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan ca
 | Ejemplo: Trampa #5, 36 cuotas (27-dic) | 334 | 3,65 | 0,7 % | 0 | 0 |
 
 - **Lectura:** los 3 videos de reglas oficiales retienen entre 1,5 y 2,6 veces más que el de cuentas inventadas. Son 4 videos y horas distintas: hipótesis fuerte, no conclusión; la prueba es E7 (desde el 5-ene). En los 4 la mayoría se va en el segundo 2.
+- Curva del 4x1000: 43 % en 0:02, 31 % en 0:04, 18 % en 0:08, 8 % en 0:18.
 - **YouTube, 1 al 28-dic:** 1.000 vistas, 2 suscriptores (+1), 88,1 % lo descarta y 11,9 % se queda; 14,3 % llega por búsqueda.
 
 ## Revisión · martes 29-dic-2026 (E4, primera lectura de E6)
