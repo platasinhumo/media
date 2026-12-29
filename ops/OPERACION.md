@@ -20,6 +20,7 @@ URL de los videos: `https://raw.githubusercontent.com/platasinhumo/media/main/v/
 IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. Facebook: fuera de Buffer (no hay cupo); ver DECISIONES.md.
 
 ## Aviso del 29-dic-2026
+- **Actualizado 29-dic, 5:00 p. m.:** YouTube se programa en YouTube Studio desde una sesión con navegador (gratis, sin límite visto con 11 subidas seguidas). La sesión de la nube no intenta YouTube en Buffer. Sigue produciendo el video genérico de cada día en `v/` y su título y texto de YouTube en `copys.json`, para que la sesión con navegador lo suba. No borrar de `v/` un genérico que todavía no esté en YouTube Studio. Lo de abajo queda como historial.
 - **YouTube en pausa forzada:** Buffer dejó de aceptar publicación automática en YouTube con el plan gratis. Hasta que el dueño decida, el horizonte se cumple con TikTok e Instagram; en cada sesión, un solo intento de `create_post` en YouTube por si vuelve. Detalle en ESTADO.md.
 
 ## Cambios del 22-dic-2026 (mandan sobre lo que diga más abajo)

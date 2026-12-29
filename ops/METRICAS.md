@@ -2,6 +2,21 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Lectura con el navegador · martes 29-dic-2026, 5:00 p. m. (TikTok Studio y YouTube Studio)
+- **TikTok, 22 al 28-dic: 5.600 vistas (+70,8 %)**, 2.500 espectadores (+36 %), 21 me gusta (+133 %), 4 visitas al perfil, **1 compartido (el primero desde que se mide)**, 0 comentarios. No se identificó de qué video salió.
+- **Seguidores: 34 (−3 netos en la semana).** Más vistas todavía no traen seguidores.
+- Audiencia: Colombia 91,9 %; **55+ años 55,8 %**, 45–54 19,6 %, 35–44 10,7 %, 25–34 10,1 %, 18–24 3,8 %; hombres 60 %. Tráfico 99,4 % Para ti.
+
+| Video (TikTok Studio) | Vistas | Seg. vistos | Lo vio completo | Guardados | Seguidores |
+|---|---|---|---|---|---|
+| Regla: 4x1000 (28-dic) | 317 | 5,64 | 3,7 % | 1 | 1 |
+| Regla: arriendo 2027 (26-dic) | 337 | 9,35 | 2,5 % | 0 | 0 |
+| Regla: embargo de la pensión (27-dic) | 239 | 5,34 | 3,8 % | 1 | 0 |
+| Ejemplo: Trampa #5, 36 cuotas (27-dic) | 334 | 3,65 | 0,7 % | 0 | 0 |
+
+- **Lectura:** los 3 videos de reglas oficiales retienen entre 1,5 y 2,6 veces más que el de cuentas inventadas. Son 4 videos y horas distintas: hipótesis fuerte, no conclusión; la prueba es E7 (desde el 5-ene). En los 4 la mayoría se va en el segundo 2.
+- **YouTube, 1 al 28-dic:** 1.000 vistas, 2 suscriptores (+1), 88,1 % lo descarta y 11,9 % se queda; 14,3 % llega por búsqueda.
+
 ## Revisión · martes 29-dic-2026 (E4, primera lectura de E6)
 Script: `produccion/2026-12-29-nube/metricas_29dic.py`. Con 72 h: posts hasta el 26-dic 12:00.
 

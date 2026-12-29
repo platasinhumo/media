@@ -1,5 +1,8 @@
 # Decisiones · Plata Sin Humo
 
+## 29-dic-2026 · YouTube directo en YouTube Studio
+Buffer retiró la publicación automática de YouTube del plan gratis. Elegido: programar por tandas en YouTube Studio con el navegador del proyecto (gratis, oficial). Costo: necesita el Mac encendido una vez por semana. Descartados: “Notify Me” (exige publicar a mano) y plan pago de Buffer (regla de no pagar antes de tener tracción). Punto de revisión: 5-ene.
+
 ## 22-dic-2026, 10:10 a. m. · TikTok en pesos colombianos; cuenta en dólares como fase 2 (decidido por el dueño)
 - **Todo TikTok va en pesos colombianos** desde hoy 12:00, con cifras a escala real y “En pesos colombianos” en supuestos y texto. Reemplaza la regla de moneda genérica “$” solo en TikTok. Instagram y YouTube siguen con “$” genérico.
 - **Meta de fondo: vender un producto en dólares.** Esta cuenta es el laboratorio de formatos. El público en dólares (hispanos en Estados Unidos) va en una **cuenta nueva**, con cifras y temas de allá, porque un público ya formado no se muda cambiando la moneda del texto.
