@@ -77,6 +77,7 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 2-ene · Crédito · gota a gota: $1.000 con 30 pagos diarios de $40 = $1.200, $200 vs $20 de un crédito al 2 % (TikTok: $1.000.000 y $1.200.000) · recibo/verde (programado)
 - 3-ene · Familia · prestarle plata a un familiar sin interés: $2.000 en 2 años vs plazo fijo al 9 % = $376 (TikTok: $2.000.000 y $376.200) · quiz/crema (programado, fuera de deuda)
 - 4-ene · Crédito · nevera a cuota semanal: $500 a 104 semanas de $6 = $624, $124 más; en 52 semanas $60 (TikTok: $2.000.000, $24.000 semanales, $496.000 más) · recibo/ink (programado)
+- 5-ene · Ahorro · seguro de depósitos: $80.000 en un banco, tope $50.000, $30.000 sin seguro (TikTok: Fogafín, $80, $50 y $30 millones) · quiz/verde (TikTok e IG programados, E7, fuera de deuda)
 
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
@@ -97,7 +98,8 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 28-dic · Banco · cómo quitar el 4x1000: sacando $3.000.000 al mes = $144.000 al año; exenta hasta 350 UVT ($18.330.900) · recibo/verde, voz mujer (programado, fuera de deuda)
 - 29-dic · Deuda · cuánto dura el reporte en centrales de riesgo: doble del atraso, máximo 4 años desde el pago (6 meses → 1 año) · quiz/crema, voz hombre (programado)
 - 30-dic · Trabajo · salario mínimo 2027: $1.927.746 + transporte $294.254 − $154.220 = te llegan $2.067.780, $207.852 más que en 2026 · recibo/ink, voz mujer (programado, fuera de deuda)
-- 31-dic · Pensión · semanas para pensionarse en 2027 (Colpensiones): mujeres 57 años y 1.225, hombres 62 y 1.300 · quiz/verde, voz hombre (producido, fuera de deuda)
+- 31-dic · Pensión · semanas para pensionarse en 2027 (Colpensiones): mujeres 57 años y 1.225, hombres 62 y 1.300 · quiz/verde, voz hombre (programado, fuera de deuda)
+- 1-ene · Pensión · pensión mínima 2027: $1.927.746 − $77.110 de salud = te llegan $1.850.636, $169.767 más que en 2026 · recibo/crema, voz hombre (producido, fuera de deuda)
 - Nota: en TikTok, todo desde el 22-dic 12:00 sale en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py` y `calculo_pesos_2.py`).
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.

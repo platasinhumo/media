@@ -19,6 +19,9 @@ URL de los videos: `https://raw.githubusercontent.com/platasinhumo/media/main/v/
 
 IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. Facebook: fuera de Buffer (no hay cupo); ver DECISIONES.md.
 
+## Aviso del 29-dic-2026
+- **YouTube en pausa forzada:** Buffer dejó de aceptar publicación automática en YouTube con el plan gratis. Hasta que el dueño decida, el horizonte se cumple con TikTok e Instagram; en cada sesión, un solo intento de `create_post` en YouTube por si vuelve. Detalle en ESTADO.md.
+
 ## Cambios del 22-dic-2026 (mandan sobre lo que diga más abajo)
 - **Portada v5 obligatoria:** `"portada": {"texto": "Tu tarjeta “gratis” te cuesta", "cifra": "$624", "abajo": "Trampa del banco #3"}`. La cifra es lo que la persona pierde, paga de más o gana. “$3,7 millones” se dibuja en dos pisos. Ejemplos en `produccion/2026-12-22-chat/`.
 - **Arranque:** el kit ya muestra la primera escena armada al salir de la portada. No volver a dejar pantalla vacía.

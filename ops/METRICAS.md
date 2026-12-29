@@ -2,6 +2,30 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Revisión · martes 29-dic-2026 (E4, primera lectura de E6)
+Script: `produccion/2026-12-29-nube/metricas_29dic.py`. Con 72 h: posts hasta el 26-dic 12:00.
+
+| TikTok | Posts | Media | Mediana | Máx. | Seg. vistos (mediana) | % visto |
+|---|---|---|---|---|---|---|
+| Base: 14 a 21-dic, todos | 16 | 146 | 132 | 337 | 1,31 | 5,6 % |
+| Base, 12:00 (sin voz) | 8 | 134 | 129 | 188 | 1,28 | 5,5 % |
+| Base, 7 p. m. (con voz) | 8 | 158 | 132 | 337 | 1,43 | 6,2 % |
+| **E6 con 72 h: 22 al 26-dic** | 9 | 203 | 174 | 388 | **3,79** | **16,0 %** |
+| E6, 12:00 | 5 | 171 | 122 | 388 | 3,77 | 16,0 % |
+| E6, 7 p. m. | 4 | 242 | 242 | 341 | 3,84 | 16,3 % |
+
+Ojo: los segundos vistos de la base bajaron frente a lo leído el 22-dic (2,10 y 2,61 s) al madurar los datos. Los de E6 también pueden bajar; por eso el cierre es el 5-ene.
+Otros canales (72 h): YouTube mediana 46 (12 posts), Instagram mediana 4 (13 posts).
+Interacción TikTok en E6 (72 h): 9 me gusta, **0 compartidos**, 0 comentarios. Buffer no da guardados de TikTok ni seguidores por post, así que **E4 (serie numerada, se lee por seguidores nuevos) no se puede leer**.
+Top 5 TikTok (72 h): Trampa #4, el seguro 388 · fondo de emergencia 341 · CDT 337 · tasa de usura 311 · vivienda a 15 o 20 años 237.
+Más segundos vistos (varios sin 72 h): arriendo 2027 9,86 s · embargo de la pensión 5,36 · cuánto me prestan 4,68 · 4x1000 4,47 · Trampa #2 4,29.
+E5 (72 h): mujer 2,55 s y 246 vistas; hombre 1,94 s y 122 (6 y 6 videos). Confundido con el tema; se lee el 5-ene.
+Anomalía: el TikTok del 25-dic 12:00 (tarjeta “gratis”) hizo 27 vistas; salió en Navidad.
+Fase 2: **0 de 3** videos con más de 1.000 vistas y 5 compartidos.
+
+**Cifra clave:** segundos vistos en TikTok 1,31 → 3,79 (casi el triple) y mediana de vistas 132 → 174, con 0 compartidos.
+**Decisión:** el paquete E6 (pesos, portada v5, arranque sin vacío, voz) sigue como regla provisional; cierre el 5-ene. E4 se cierra sin ganador y la serie “Trampa” no se retoma por ahora. Los 3 temas con más segundos vistos incluyen 2 reglas o cifras oficiales de Colombia: E7 lleva ese tipo de tema a las 12:00 desde el 5-ene. Se espera ver: segundos vistos ≥ 4,5 a las 12:00 y el primer compartido.
+
 ## Revisión · martes 22-dic-2026 (hecha en chat a las 9:45 a. m.; NO repetirla en la sesión de la 1:40 p. m.)
 Script: `produccion/2026-12-22-chat/metricas_22dic.py` (Buffer) + TikTok Studio con el navegador.
 

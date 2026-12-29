@@ -24,6 +24,16 @@ Regla: una variable a la vez, una semana por experimento, decisión con datos de
 
 El grupo genérico de E6 se eliminó el 22-dic por decisión del dueño, así que E6 dice si el paquete funciona, no cuál pieza. Para aislar los pesos, comparar los de las 7 p. m. nuevos con los de las 7 p. m. del 14 al 21-dic, que ya tenían voz. E4 (serie) queda mezclado con E6: leerlo solo por seguidores nuevos.
 
+### Siguientes (agendados el 29-dic-2026)
+| Semana | Variable | A | B | Cómo se lee |
+|---|---|---|---|---|
+| E7 · 5 a 11-ene | Tema de las 12:00 (TikTok) | Cuentas con ejemplo inventado (12:00 del 22-dic al 4-ene) | Regla o cifra oficial de Colombia que cambia lo que la persona hace (Fogafín, pensión, arriendo…), con fuente. Instagram: el mismo tema con ejemplo genérico | Segundos vistos (base 3,77) y compartidos (base 0), a 72 h |
+| E8 · 12 a 18-ene | Motivo para compartir | Cierre actual (“Mándaselo a quien…”) | Última escena hecha para reenviar: una sola frase con la regla y la fecha, sin pregunta | Compartidos por 1.000 vistas |
+| E9 · 19 a 25-ene | Largo | 23 s, 4 escenas | ~15 s, 3 escenas, misma velocidad de lectura | % visto y vistas |
+| E10 · 26-ene a 1-feb | Primera frase de la voz | El problema en pesos | Pregunta que la persona ya se hace (“¿Cuánto sube…?”) | Segundos vistos |
+
+Si el 5-ene el dueño cambia de formato en el punto de decisión, E8 a E10 se replantean.
+
 Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts con más compartidos+guardados (o vistas, si no hay) reciben variantes con otro ángulo y otra portada.
 
 ## Punto de decisión · martes 5-ene-2027 (lo decide el dueño)
@@ -33,6 +43,7 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - Instagram y YouTube se mantienen mientras no cuesten nada; no se optimizan para ellos.
 
 ## Registro
+- 29-dic (nube): primera lectura de E6: segundos vistos 1,31 → 3,79 y mediana 132 → 174, 0 compartidos; va ganando, cierre el 5-ene. E4 cerrado sin ganador (los seguidores por post no se pueden medir con Buffer). Agendados E7 a E10; E7 (regla o cifra oficial a las 12:00) arranca el 5-ene.
 - 22-dic (chat): E2 leído: v4 no mejora con claridad (mediana 153 vs 108 de v3, segundos vistos iguales, 0 compartidos). E3 cerrado sin ganador (muestra insuficiente). Voz pasa a las 12:00 en TikTok. Arranca E6 por el dato de audiencia (91 % Colombia, 71 % de 45 años o más).
 - 15-dic (nube): mirada temprana a E2: v4 sube el % visto (4,5 % → 8,3 %) y la mediana (104 → 155) pero los segundos vistos siguen en ~1,9 s y 0 compartidos. Sin cambios: E3 arranca el 16-dic. Primer video con voz (14-dic pm): 3,09 s vistos. Si E2 no mueve la métrica que manda el 22-dic, candidato a cambio grande: voz en los videos de las 12:00 antes que E4.
 - 8-dic (nube): lectura de E1. Mediana TikTok 103 (1 a 5-dic) vs 285 (24 a 30-nov), 0 compartidos, ~2 s vistos. Confundido con el paso a 31,7 s (28 a 30-nov ya tenía mediana 139). E1 sin ganador; la regla 1 sigue vigente. Dos semanas sin mejorar la métrica que manda → el cambio grande es E2 (v4), que arranca el 9-dic como estaba. 12 al 15-dic producidos alternando quiz/recibo.
