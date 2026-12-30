@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "¿Pagar el crédito antes?",
+ "portada": {
+  "texto": "Pagas tu préstamo antes de tiempo. La multa es de",
+  "cifra": "$0",
+  "abajo": "Y te ahorras intereses"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "PAGAR ANTES",
+   "lineas": [
+    [
+     "24 cuotas que faltan",
+     "$7.292.896"
+    ],
+    [
+     "Saldo a hoy",
+     "$5.879.755"
+    ],
+    [
+     "Multa",
+     "$0"
+    ]
+   ],
+   "total": [
+    "AHORRAS",
+    1413141
+   ],
+   "sello": "SIN MULTA"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Para salir de la deuda:",
+   "filas": [
+    [
+     "Cuota a cuota",
+     "$7.292.896",
+     true
+    ],
+    [
+     "Todo hoy",
+     "$5.879.755",
+     false
+    ]
+   ],
+   "nota": "La ley prohíbe cobrarte multa."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pagar:",
+   "pasos": [
+    "Pide tu saldo total a hoy.",
+    "¿Pagas una parte? Baja el plazo.",
+    "Al terminar, pide paz y salvo."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene un préstamo.",
+   "b": "¿Has pagado uno antes? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Ejemplo ilustrativo: $8.000.000 a 36 cuotas al 1,8 % mensual, 12 pagadas, cuota de $303.871, sin seguros. Pago anticipado sin penalización en créditos de entidades financieras con saldo menor a 880 salarios mínimos (Ley 1555 de 2012). Esa ley no cubre créditos hipotecarios. No gastes en esto tu fondo de emergencia."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Si pagas tu préstamo antes de tiempo, la multa es cero. En Colombia la ley le prohíbe al banco cobrarte por eso. Mira este ejemplo: te faltan veinticuatro cuotas, y si pagas el saldo hoy, te ahorras más de un millón en intereses. Y si solo puedes pagar una parte, pide que te bajen el plazo, no la cuota. Síguenos, que mañana hay otra."
+}

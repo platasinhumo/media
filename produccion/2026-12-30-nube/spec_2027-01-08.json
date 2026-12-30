@@ -1,0 +1,67 @@
+{
+ "formato": "recibo",
+ "fondo": "verde",
+ "hook": "¿Te piden depósito?",
+ "portada": {
+  "texto": "Te piden depósito para arrendar. No debes",
+  "cifra": "$1.200",
+  "abajo": "La ley lo prohíbe"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "PARA ENTREGARTE LA CASA",
+   "lineas": [
+    [
+     "Primer mes",
+     "$1.200"
+    ],
+    [
+     "Depósito",
+     "$1.200"
+    ]
+   ],
+   "total": [
+    "TE PIDEN",
+    2400
+   ],
+   "sello": "DEPÓSITO PROHIBIDO"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Lo que pagas al entrar:",
+   "filas": [
+    [
+     "Con depósito",
+     "$2.400",
+     true
+    ],
+    [
+     "Como dice la ley",
+     "$1.200",
+     false
+    ]
+   ],
+   "nota": "Vale para vivienda, no para locales."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.5,
+   "titulo": "Si te lo piden:",
+   "pasos": [
+    "Muestra la Ley 820, artículo 16.",
+    "Ofrece codeudor o seguro de arriendo.",
+    "¿Insisten? Pregunta en la alcaldía."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien busca arriendo.",
+   "b": "¿Te han pedido depósito? Responde sí o no.",
+   "supuestos": "Regla de Colombia; en otros países cambia. Arriendo de ejemplo: $1.200 al mes y un mes de depósito. En arriendo de vivienda urbana no se pueden exigir depósitos en dinero para garantizar el contrato (Ley 820 de 2003, artículo 16). La garantía de los servicios públicos tiene regla aparte (artículo 15)."
+  }
+ ]
+}
