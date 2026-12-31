@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Tasa de usura: enero 2027",
+ "portada": {
+  "texto": "Por cada $1 millón que debes en la tarjeta, máximo te cobran",
+  "cifra": "$21.050",
+  "abajo": "Al mes, en enero de 2027"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU TARJETA EN ENERO",
+   "lineas": [
+    [
+     "Debes",
+     "$1.000.000"
+    ],
+    [
+     "Tope al año",
+     "28,40 %"
+    ],
+    [
+     "Tope al mes",
+     "2,11 %"
+    ]
+   ],
+   "total": [
+    "MÁXIMO",
+    21050
+   ],
+   "sello": "MÁS ES USURA"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "La tasa de usura bajó:",
+   "filas": [
+    [
+     "Diciembre",
+     "29,27 %",
+     true
+    ],
+    [
+     "Enero",
+     "28,40 %",
+     false
+    ]
+   ],
+   "nota": "Es el tope legal en Colombia."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Haz esta cuenta:",
+   "pasos": [
+    "Mira cuánto debes en total.",
+    "Por cada millón, $21.050.",
+    "¿Te cobran más? Reclama."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien debe en la tarjeta.",
+   "b": "¿Qué tasa te cobran? Responde con el número.",
+   "supuestos": "En pesos colombianos. Tasa de usura para crédito de consumo y ordinario, 1 al 31 de enero de 2027: 28,40 % efectivo anual (Superfinanciera, Resolución 2148 de 2026), igual a 2,11 % mensual. Un mes de intereses sobre $1.000.000: $21.050. No incluye cuota de manejo ni seguros. El crédito de bajo monto y el productivo tienen otros topes."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Por cada millón que debes en la tarjeta, en enero te pueden cobrar máximo veintiún mil pesos de intereses al mes. Ese tope se llama tasa de usura, y bajó: pasó de veintinueve coma veintisiete a veintiocho coma cuarenta por ciento al año. Haz la cuenta con tu extracto. Si te cobran más que eso, reclama. Síguenos, que mañana hay otra."
+}

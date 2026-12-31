@@ -1,0 +1,65 @@
+{
+ "formato": "quiz",
+ "fondo": "crema",
+ "hook": "¿Te pagan las horas extra?",
+ "portada": {
+  "texto": "Te quedas 2 horas más de noche. Te deben",
+  "cifra": "$35",
+  "abajo": "Con un sueldo de $2.100"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Ganas $2.100. ¿Cuánto te deben por 2 horas extra de noche?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$20",
+     "detalle": "hora normal"
+    },
+    {
+     "letra": "B",
+     "titulo": "$35",
+     "detalle": "con recargo"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. Dos horas:",
+   "filas": [
+    [
+     "De día",
+     25,
+     false
+    ],
+    [
+     "De noche",
+     35,
+     true
+    ]
+   ],
+   "nota": "La noche empieza a las 7."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para que te paguen:",
+   "pasos": [
+    "Anota día, entrada y salida.",
+    "Divide tu sueldo en 210.",
+    "Compara con tu desprendible."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien sale tarde del trabajo.",
+   "b": "¿Te pagan las horas extra? Responde sí o no.",
+   "supuestos": "Regla de Colombia; en otros países cambia. Sueldo de $2.100 ÷ 210 horas al mes (jornada de 42 horas semanales, Ley 2101 de 2021) = $10 la hora. Extra diurna: 25 % más; extra nocturna: 75 % más (Código Sustantivo del Trabajo, artículo 168). Noche: de 7 p. m. a 6 a. m. (Ley 2466 de 2025). No aplica a cargos de dirección o confianza."
+  }
+ ]
+}

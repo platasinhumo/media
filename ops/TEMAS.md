@@ -79,8 +79,9 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 4-ene · Crédito · nevera a cuota semanal: $500 a 104 semanas de $6 = $624, $124 más; en 52 semanas $60 (TikTok: $2.000.000, $24.000 semanales, $496.000 más) · recibo/ink (programado)
 - 5-ene · Ahorro · seguro de depósitos: $80.000 en un banco, tope $50.000, $30.000 sin seguro (TikTok: Fogafín, $80, $50 y $30 millones) · quiz/verde (TikTok e IG programados, E7, fuera de deuda)
 - 6-ene · Trabajo · cesantías consignadas tarde: un día de sueldo por día de atraso, sueldo $2.400 = $80 (TikTok: $2.400.000 y $80.000) · recibo/crema (programado, E7, fuera de deuda)
-- 7-ene · Compras · derecho de retracto: 5 días hábiles para avisar, 15 para que paguen · quiz/ink (IG y YT programados; TikTok pendiente, E7, fuera de deuda)
+- 7-ene · Compras · derecho de retracto: 5 días hábiles para avisar, 15 para que paguen · quiz/ink (programado, E7, fuera de deuda)
 - 8-ene · Vivienda · depósito para arrendar prohibido en vivienda (Ley 820 de 2003, art. 16): arriendo $1.200, te piden $2.400 (TikTok: $1.200.000) · recibo/verde (producido, E7, fuera de deuda)
+- 9-ene · Trabajo · horas extra de noche: 2 horas con sueldo $2.100 = $35, no $20 (TikTok: mínimo 2027, $32.129) · quiz/crema (producido, E7, variante de “lo que cambia en 2027”, fuera de deuda)
 
 Variantes del ganador “salario mínimo 2027” (solo TikTok, 12:00): 2-ene prestaciones con el mínimo ($4.710.640 al año) · 3-ene auxilio de transporte ($294.254, hasta $3.855.492) · 4-ene día de trabajo ($74.067).
 
@@ -105,8 +106,9 @@ Serie de búsqueda (TikTok 7 p. m., con voz):
 - 30-dic · Trabajo · salario mínimo 2027: $1.927.746 + transporte $294.254 − $154.220 = te llegan $2.067.780, $207.852 más que en 2026 · recibo/ink, voz mujer (programado, fuera de deuda)
 - 31-dic · Pensión · semanas para pensionarse en 2027 (Colpensiones): mujeres 57 años y 1.225, hombres 62 y 1.300 · quiz/verde, voz hombre (programado, fuera de deuda)
 - 1-ene · Pensión · pensión mínima 2027: $1.927.746 − $77.110 de salud = te llegan $1.850.636, $169.767 más que en 2026 · recibo/crema, voz hombre (programado, fuera de deuda)
-- 2-ene · Trabajo · incapacidad por enfermedad común: 2/3 del sueldo, $3.000.000 → $2.000.000 · quiz/ink, voz mujer (producido, fuera de deuda)
+- 2-ene · Trabajo · incapacidad por enfermedad común: 2/3 del sueldo, $3.000.000 → $2.000.000 · quiz/ink, voz mujer (programado, fuera de deuda)
 - 3-ene · Crédito · pagar un crédito antes de tiempo: multa $0 (Ley 1555 de 2012); $8.000.000 a 36, 12 pagadas: ahorras $1.413.141 · recibo/verde, voz hombre (producido)
+- 4-ene · Tarjeta · tasa de usura de enero 28,40 % EA: máximo $21.050 al mes por cada $1.000.000 (actualización mensual del 24-dic) · recibo/ink, voz mujer (producido)
 - Nota: en TikTok, todo desde el 22-dic 12:00 sale en pesos colombianos (cifras en `produccion/2026-12-22-chat/calculo.py` y `calculo_pesos_2.py`).
 
 Saturados (pausa hasta el 31-dic): pago mínimo, carro financiado.
