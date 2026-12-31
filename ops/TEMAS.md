@@ -82,6 +82,8 @@ No repetir en 21 días (ver EXPERIMENTOS.md). Agrega una línea por día publica
 - 7-ene · Compras · derecho de retracto: 5 días hábiles para avisar, 15 para que paguen · quiz/ink (IG y YT programados; TikTok pendiente, E7, fuera de deuda)
 - 8-ene · Vivienda · depósito para arrendar prohibido en vivienda (Ley 820 de 2003, art. 16): arriendo $1.200, te piden $2.400 (TikTok: $1.200.000) · recibo/verde (producido, E7, fuera de deuda)
 
+Variantes del ganador “salario mínimo 2027” (solo TikTok, 12:00): 2-ene prestaciones con el mínimo ($4.710.640 al año) · 3-ene auxilio de transporte ($294.254, hasta $3.855.492) · 4-ene día de trabajo ($74.067).
+
 Serie de búsqueda (TikTok 7 p. m., con voz):
 - 14-dic · Tarjeta · pagar tarde: $300 → $318 (mora) · recibo/crema, voz mujer
 - 15-dic · Deuda · compra de cartera $3.000: $1.026 vs $595 de intereses · voz hombre

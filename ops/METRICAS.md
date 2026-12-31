@@ -2,6 +2,17 @@
 
 Fuente: Buffer `list_posts` con `includeMetrics` (las métricas se actualizan cada día y pueden ir hasta 24 h atrasadas). Solo cuentan posts con 72 h o más. Sección nueva arriba en cada revisión de martes.
 
+## Lectura con el navegador · jueves 31-dic-2026, 11:00 a. m. (TikTok Studio)
+| Video | Vistas | Seg. vistos | Completo | Compartidos | Guardados | Seguidores |
+|---|---|---|---|---|---|---|
+| Salario mínimo 2027: te llegan $2.067.780 (30-dic 7 p. m., v6) | 2.395 en 16 h, todavía subiendo | 6,56 | 2,5 % | 5 | 3 | 1 |
+| Guardar ahorros en casa (30-dic 12:00, v6, ejemplo) | 300 | 5,29 | 2,3 % | 0 | 0 | 0 |
+
+- Curva del ganador: 51 % en 0:02, 34 % en 0:04, 26 % en 0:08, 13 % en 0:18 (4x1000 con v5: 43, 31, 18 y 8 %).
+- **Lectura:** el salto lo da el tema, no el kit: mismo día y mismo kit, 8 veces más vistas. Fórmula del ganador: cifra oficial recién salida + afecta a millones + “lo que te llega a ti”, no la cifra del titular. El kit v6 parece ayudar a retener (51 % contra 43 % en el segundo 2), con solo dos videos.
+- Convierte poco: 1 seguidor por 2.395 vistas. Cuenta: 35 seguidores, 97 me gusta.
+- Fase 2: **1 de 3** (más de 1.000 vistas y 5 compartidos).
+
 ## Lectura con el navegador · martes 29-dic-2026, 5:00 p. m. (TikTok Studio y YouTube Studio)
 - **TikTok, 22 al 28-dic: 5.600 vistas (+70,8 %)**, 2.500 espectadores (+36 %), 21 me gusta (+133 %), 4 visitas al perfil, **1 compartido (el primero desde que se mide)**, 0 comentarios. No se identificó de qué video salió.
 - **Seguidores: 34 (−3 netos en la semana).** Más vistas todavía no traen seguidores.

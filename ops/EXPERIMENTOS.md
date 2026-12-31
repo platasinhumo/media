@@ -3,6 +3,7 @@
 Regla: una variable a la vez, una semana por experimento, decisión con datos de TikTok a 72 h (vistas, compartidos, guardados, seguidores). La métrica que manda es **compartidos + guardados por cada 1.000 vistas**: es lo que hace que el algoritmo expanda un video. Las vistas solas no bastan.
 
 ## Reglas vigentes de contenido (desde 1-dic-2026)
+0. **Fórmula ganadora (31-dic-2026, un solo caso: tratarla como hipótesis fuerte):** cifra oficial que acaba de cambiar + le toca a millones + portada con lo que le llega, le deben o le cobran a la persona. Todo ganador recibe 3 variantes en menos de 48 h.
 1. **Tema = una decisión concreta y cotidiana en el momento en que pasa**: te llegó una oferta, vas a pagar en cuotas, vas a firmar, te cobraron algo. Con un objeto real (carro, celular, cena, crédito preaprobado, avance, cuota de manejo, prima, viaje, matrícula…).
 2. Nada de temas repetidos en 21 días, salvo variantes declaradas de un ganador. “Pago mínimo” y “carro financiado” quedan **en pausa hasta el 31-dic** (salieron 6 veces cada uno).
 3. Gancho en segunda persona y en presente, con la cifra o la trampa; máximo ~30 caracteres.
