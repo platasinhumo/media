@@ -1,0 +1,67 @@
+{
+ "formato": "quiz",
+ "fondo": "verde",
+ "hook": "¿Cuánto vale el día?",
+ "portada": {
+  "texto": "En 2027, un día de trabajo se paga mínimo a",
+  "cifra": "$74.067",
+  "abajo": "Con el transporte"
+ },
+ "escenas": [
+  {
+   "type": "quiz",
+   "dur": 7.0,
+   "pregunta": "Pagas a alguien por días en 2027. ¿Cuánto es lo mínimo?",
+   "opciones": [
+    {
+     "letra": "A",
+     "titulo": "$64.258",
+     "detalle": "solo el salario"
+    },
+    {
+     "letra": "B",
+     "titulo": "$74.067",
+     "detalle": "con transporte"
+    }
+   ],
+   "pide": "Comenta A o B."
+  },
+  {
+   "type": "revela",
+   "dur": 5.0,
+   "titulo": "Es la B. Por un día:",
+   "filas": [
+    [
+     "Solo el salario",
+     64258,
+     false
+    ],
+    [
+     "Con transporte",
+     74067,
+     true
+    ]
+   ],
+   "nota": "Y aparte, la seguridad social."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Si pagas por días:",
+   "pasos": [
+    "Mínimo $74.067 el día.",
+    "Afilia a pensión y riesgos.",
+    "Prima y cesantías, en proporción."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien paga o trabaja por días.",
+   "b": "¿Cuánto pagan el día donde vives?",
+   "supuestos": "En pesos colombianos. Salario mínimo 2027 $1.927.746 ÷ 30 = $64.258; auxilio de transporte $294.254 ÷ 30 = $9.808 (Decretos 1985 y 1986 de 2026): $74.067 por jornada completa. Aparte: seguridad social, prima, cesantías y vacaciones en proporción. Algunas guías suman el descanso del domingo y llegan a cerca de $79.000."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "¿Cuánto es lo mínimo que se paga por un día de trabajo en dos mil veintisiete? Setenta y cuatro mil pesos. Son sesenta y cuatro mil del salario mínimo, más casi diez mil de transporte. Aplica para la empleada del servicio y para quien trabaja por días. Y aparte van la seguridad social, la prima y las cesantías, en proporción. Síguenos: esta semana, todo lo que cambia en dos mil veintisiete."
+}

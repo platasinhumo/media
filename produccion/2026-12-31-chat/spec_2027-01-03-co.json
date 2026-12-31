@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "¿Te pagan el transporte?",
+ "portada": {
+  "texto": "Si ganas hasta $3.855.492, cada mes te deben",
+  "cifra": "$294.254",
+  "abajo": "De auxilio de transporte"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "AUXILIO DE TRANSPORTE",
+   "lineas": [
+    [
+     "En 2026",
+     "$249.095"
+    ],
+    [
+     "En 2027",
+     "$294.254"
+    ],
+    [
+     "Sube al mes",
+     "$45.159"
+    ]
+   ],
+   "total": [
+    "AL AÑO",
+    3531048
+   ],
+   "sello": "HASTA 2 MÍNIMOS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "¿Te toca? Si ganas:",
+   "filas": [
+    [
+     "Hasta $3.855.492",
+     "Sí",
+     true
+    ],
+    [
+     "Más de eso",
+     "No",
+     false
+    ]
+   ],
+   "nota": "El tope son dos salarios mínimos."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Revisa tu pago de enero:",
+   "pasos": [
+    "Busca la línea de transporte.",
+    "Debe decir $294.254.",
+    "¿Trabajas en casa? Se llama conectividad."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien gana menos de $3,8 millones.",
+   "b": "¿Te lo están pagando? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Auxilio de transporte 2027: $294.254 al mes para quien gana hasta dos salarios mínimos, $3.855.492 (Decreto 1986 de 2026). En 2026 era $249.095. $294.254 x 12 = $3.531.048. Mes completo, con contrato de trabajo. Hay excepciones, como cuando la empresa da el transporte."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Si ganas hasta tres millones ochocientos cincuenta y cinco mil pesos, en dos mil veintisiete te deben el auxilio de transporte: doscientos noventa y cuatro mil pesos cada mes. Son cuarenta y cinco mil más que el año pasado, y más de tres millones y medio en el año. Revisa tu pago de enero. Si trabajas desde casa, se llama conectividad. Síguenos: esta semana, todo lo que cambia en dos mil veintisiete."
+}

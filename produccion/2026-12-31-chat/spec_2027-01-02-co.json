@@ -1,0 +1,77 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Además del sueldo",
+ "portada": {
+  "texto": "Con el mínimo de 2027, además del sueldo te deben",
+  "cifra": "$4,7 millones",
+  "abajo": "En primas y cesantías"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TE DEBEN EN 2027",
+   "lineas": [
+    [
+     "Prima de junio",
+     "$1.111.000"
+    ],
+    [
+     "Prima de diciembre",
+     "$1.111.000"
+    ],
+    [
+     "Cesantías",
+     "$2.222.000"
+    ],
+    [
+     "Intereses",
+     "$266.640"
+    ]
+   ],
+   "total": [
+    "AL AÑO",
+    4710640.0
+   ],
+   "sello": "APARTE DEL SUELDO"
+  },
+  {
+   "type": "compara",
+   "dur": 5.5,
+   "titulo": "Si trabajas todo el año:",
+   "filas": [
+    [
+     "Cada prima",
+     "$1.111.000",
+     false
+    ],
+    [
+     "Cesantías, al fondo",
+     "$2.222.000",
+     true
+    ]
+   ],
+   "nota": "Si entraste después, es proporcional."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Las fechas:",
+   "pasos": [
+    "Prima: 30 de junio y 20 de diciembre.",
+    "Intereses: enero de 2028.",
+    "Cesantías: al fondo en febrero."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien gana el mínimo.",
+   "b": "¿Te pagan la prima completa? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Salario mínimo más auxilio de transporte de 2027: $2.222.000 (Decretos 1985 y 1986 de 2026), trabajando todo el año. Prima: medio mes por semestre (Código Sustantivo del Trabajo, artículo 306). Cesantías: un mes por año; intereses: 12 % anual (Ley 52 de 1975). $1.111.000 x 2 + $2.222.000 + $266.640 = $4.710.640. Sin vacaciones ni dotación."
+  }
+ ],
+ "voz": "ef_dora",
+ "narracion": "Si ganas el mínimo en dos mil veintisiete, además del sueldo te deben cuatro millones setecientos mil pesos en el año. Son dos primas de un millón ciento once mil, en junio y en diciembre. Y dos millones doscientos veintidós mil de cesantías, más sus intereses. Si entraste a mitad de año, te toca la parte proporcional. Síguenos: esta semana, todo lo que cambia en dos mil veintisiete."
+}
