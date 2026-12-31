@@ -17,7 +17,7 @@ Repo público: no escribas aquí nombres de personas, correos personales, datos 
 
 URL de los videos: `https://raw.githubusercontent.com/platasinhumo/media/main/v/AAAA-MM-DD.mp4`. Buffer no recibe archivos, solo URL públicas y estables hasta que publica.
 
-IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. Facebook: fuera de Buffer (no hay cupo); ver DECISIONES.md.
+IDs Buffer: organización `6af78cd6602aba223cbe5c05` · TikTok `6af78de962b70b94b02279db` · Instagram `6af7945962b70b94b022af74` · YouTube `6af7941962b70b94b022adba`. **Desde 31-dic: Facebook `6b367e2fff36e1dda25c3994` está en Buffer en lugar de YouTube (el id de YouTube ya no existe; YouTube va por YouTube Studio). Facebook publica como Reel el mismo video y texto de TikTok (ver ESTADO 31-dic).** Antes: Facebook fuera de Buffer (no había cupo); ver DECISIONES.md.
 
 ## Aviso del 29-dic-2026
 - **Kit v6 (29-dic, manda sobre lo de abajo).** Medido en TikTok Studio (4x1000): queda 43 % en el segundo 2, 31 % en el 4, 18 % en el 8 y 8 % en el 18. Por eso:

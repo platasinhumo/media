@@ -62,3 +62,10 @@ Después de cada semana, el ganador pasa a regla vigente. Semanal: los 3 posts c
 - Lectura: 5-ene-2027 (~7 videos por voz). Gana una voz si su mediana de segundos vistos supera a la otra y a la línea base sin voz en 25 % o más; si no hay diferencia clara, se siguen alternando.
 - Limitación: no se puede saber si a los hombres les gusta una voz y a las mujeres otra hasta tener 100 seguidores (TikTok no muestra edad ni sexo antes). Cuando se pueda, revisar el público de cada voz en TikTok Studio.
 - Si una voz gana, pasa también a los videos de las 12:00 (Instagram y YouTube incluidos) como experimento aparte.
+
+
+## E12 · Facebook Reels como espejo de TikTok (31-dic → 14-ene)
+- Hipótesis: el público real (Colombia, 55+) sigue páginas en Facebook más que cuentas en TikTok.
+- Qué se hace: cada video en pesos de TikTok sale también como Reel en la página, vía Buffer, sin costo ni trabajo extra.
+- Métrica: seguidores nuevos de la página (base 31-dic: leerla en la sesión del martes 5-ene). Cierre 14-ene: si Facebook no suma más seguidores netos que TikTok en el mismo periodo, se apaga.
+- No verificado al abrir: alcance real de Reels para una página nueva.
