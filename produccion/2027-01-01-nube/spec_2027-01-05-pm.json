@@ -1,0 +1,69 @@
+{
+ "formato": "recibo",
+ "fondo": "crema",
+ "hook": "SOAT 2027 para motos",
+ "portada": {
+  "texto": "El SOAT de tu moto en 2027 cuesta máximo",
+  "cifra": "$364.700",
+  "abajo": "Motos de 100 a 200 c.c."
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "SOAT · 100 A 200 C.C.",
+   "lineas": [
+    [
+     "En 2026",
+     "$343.300"
+    ],
+    [
+     "Alza",
+     "$21.400"
+    ]
+   ],
+   "total": [
+    "MÁXIMO",
+    364700
+   ],
+   "sello": "NI UN PESO MÁS"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Otras motos, máximo:",
+   "filas": [
+    [
+     "Menos de 100 c.c.",
+     "$272.200",
+     false
+    ],
+    [
+     "Más de 200 c.c.",
+     "$787.600",
+     true
+    ]
+   ],
+   "nota": "Ya incluye todo."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Antes de pagar:",
+   "pasos": [
+    "Mira el cilindraje en tu tarjeta.",
+    "Compara con el tope.",
+    "¿Te piden más? No pagues."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien tiene moto.",
+   "b": "¿Cuánto te cobraron? Responde con el número.",
+   "supuestos": "En pesos colombianos. Tarifas máximas del SOAT desde el 1 de enero de 2027 para un año (Superfinanciera, Circular Externa 013 de 2026). Incluyen la contribución a la ADRES y la tasa del RUNT. Motos de 100 a 200 c.c.: $343.300 en 2026 y $364.700 en 2027, 6,2 % más. Ciclomotores, motocarros y carros tienen otros valores."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "El SOAT de tu moto en dos mil veintisiete cuesta máximo trescientos sesenta y cuatro mil setecientos pesos, si es de cien a doscientos centímetros cúbicos. Son veintiún mil pesos más que el año pasado. Ese precio ya incluye todo: ni trámite ni comisión. Mira el cilindraje en tu tarjeta de propiedad y compara. Si te piden más, no pagues. Síguenos, que mañana hay otra."
+}

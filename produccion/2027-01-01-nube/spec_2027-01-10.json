@@ -1,0 +1,71 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Multa de tránsito: la mitad",
+ "portada": {
+  "texto": "Te pusieron una multa de $600. Puedes pagar",
+  "cifra": "$300",
+  "abajo": "Si haces esto en 5 días"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU COMPARENDO",
+   "lineas": [
+    [
+     "Multa",
+     "$600"
+    ],
+    [
+     "Curso y pago",
+     "en 5 días"
+    ],
+    [
+     "Descuento",
+     "50 %"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    300
+   ],
+   "sello": "LA MITAD"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Si te demoras:",
+   "filas": [
+    [
+     "Del día 6 al 20",
+     "$450",
+     false
+    ],
+    [
+     "Después",
+     "$600",
+     true
+    ]
+   ],
+   "nota": "Son días hábiles."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para pagar la mitad:",
+   "pasos": [
+    "Acepta la multa.",
+    "Haz el curso de tránsito.",
+    "Paga en esos 5 días."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien maneja todos los días.",
+   "b": "¿Sabías lo del curso? Responde sí o no.",
+   "supuestos": "Regla de Colombia; en otros países cambia. Multa de ejemplo. Descuentos con curso: 50 % en los 5 días hábiles siguientes y 25 % hasta el día 20 (Código Nacional de Tránsito, artículo 136). En fotomultas: 11 y 26 días hábiles desde la notificación. No aplica a embriaguez. Si crees que la multa es injusta, puedes impugnarla en vez de aceptarla."
+  }
+ ]
+}

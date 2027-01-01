@@ -1,0 +1,73 @@
+{
+ "formato": "recibo",
+ "fondo": "ink",
+ "hook": "Multa de tránsito: la mitad",
+ "portada": {
+  "texto": "Te pusieron una multa de $671.000. Puedes pagar",
+  "cifra": "$335.500",
+  "abajo": "Si haces esto en 5 días"
+ },
+ "escenas": [
+  {
+   "type": "recibo",
+   "dur": 7.0,
+   "titulo_recibo": "TU COMPARENDO",
+   "lineas": [
+    [
+     "Multa tipo C",
+     "$671.000"
+    ],
+    [
+     "Curso y pago",
+     "en 5 días"
+    ],
+    [
+     "Descuento",
+     "50 %"
+    ]
+   ],
+   "total": [
+    "PAGAS",
+    335500
+   ],
+   "sello": "LA MITAD"
+  },
+  {
+   "type": "compara",
+   "dur": 5.0,
+   "titulo": "Si te demoras:",
+   "filas": [
+    [
+     "Del día 6 al 20",
+     "$503.250",
+     false
+    ],
+    [
+     "Después",
+     "$671.000",
+     true
+    ]
+   ],
+   "nota": "Son días hábiles."
+  },
+  {
+   "type": "pasos",
+   "dur": 6.0,
+   "titulo": "Para pagar la mitad:",
+   "pasos": [
+    "Acepta la multa.",
+    "Haz el curso de tránsito.",
+    "Paga en esos 5 días."
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "a": "Mándaselo a quien maneja todos los días.",
+   "b": "¿Sabías lo del curso? Responde sí o no.",
+   "supuestos": "En pesos colombianos. Multa tipo C de 2027, valor aproximado con la UVB de $12.840; cada autoridad publica su tabla. Descuentos con curso: 50 % en los 5 días hábiles siguientes y 25 % hasta el día 20 (Código Nacional de Tránsito, artículo 136). En fotomultas: 11 y 26 días hábiles desde la notificación. No aplica a embriaguez. Si crees que la multa es injusta, puedes impugnarla en vez de aceptarla."
+  }
+ ],
+ "voz": "em_alex",
+ "narracion": "Te pusieron una multa de seiscientos setenta y un mil pesos, y puedes pagar la mitad. Tienes cinco días hábiles para hacer el curso de tránsito y pagar. Si te demoras, hasta el día veinte el descuento baja a veinticinco por ciento. Después, la pagas completa. Si es una fotomulta, son once días desde que te notifican. Síguenos, que mañana hay otra."
+}
